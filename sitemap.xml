@@ -1195,6 +1195,11 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://www.weathertomorrow.website/rockies-winter-storm-return-travel</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://www.weathertomorrow.website/italy/naples</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
