@@ -31,7 +31,8 @@ const CONFIG = {
         { slug: "london", name: "London", lat: 51.5074, lon: -0.1278, region: "Greater London", elevation: "25 m" },
         { slug: "manchester", name: "Manchester", lat: 53.4808, lon: -2.2426, region: "Greater Manchester", elevation: "38 m" },
         { slug: "birmingham", name: "Birmingham", lat: 52.4862, lon: -1.8904, region: "West Midlands", elevation: "140 m" },
-        { slug: "edinburgh", name: "Edinburgh", lat: 55.9533, lon: -3.1883, region: "Scotland", elevation: "47 m" }
+        { slug: "edinburgh", name: "Edinburgh", lat: 55.9533, lon: -3.1883, region: "Scotland", elevation: "47 m" },
+        { slug: "leeds", name: "Leeds", lat: 53.7974, lon: -1.5438, region: "West Yorkshire" }
       ]
     },
     {
@@ -81,7 +82,8 @@ const CONFIG = {
         { slug: "munich", name: "Munich", lat: 48.1351, lon: 11.5820, region: "Bavaria", elevation: "519 m" },
         { slug: "frankfurt", name: "Frankfurt", lat: 50.1109, lon: 8.6821, region: "Hesse", elevation: "112 m" },
         { slug: "hamburg", name: "Hamburg", lat: 53.5511, lon: 9.9937, region: "Hamburg", elevation: "6 m" },
-        { slug: "stuttgart", name: "Stuttgart", lat: 48.7784, lon: 9.18, region: "Baden-Württemberg", elevation: "245 m" }
+        { slug: "stuttgart", name: "Stuttgart", lat: 48.7784, lon: 9.18, region: "Baden-Württemberg", elevation: "245 m" },
+        { slug: "cologne", name: "Cologne", lat: 50.9384, lon: 6.96, region: "North Rhine-Westphalia" }
       ]
     },
     {
@@ -94,7 +96,8 @@ const CONFIG = {
         { slug: "osaka", name: "Osaka", lat: 34.6937, lon: 135.5023, region: "Kansai", elevation: "15 m" },
         { slug: "kyoto", name: "Kyoto", lat: 35.0116, lon: 135.7681, region: "Kansai", elevation: "50 m" },
         { slug: "sapporo", name: "Sapporo", lat: 43.0618, lon: 141.3545, region: "Hokkaido", elevation: "29 m" },
-        { slug: "hiroshima", name: "Hiroshima", lat: 34.3917, lon: 132.4518, region: "Hiroshima Prefecture" }
+        { slug: "hiroshima", name: "Hiroshima", lat: 34.3917, lon: 132.4518, region: "Hiroshima Prefecture" },
+        { slug: "nagoya", name: "Nagoya", lat: 35.1851, lon: 136.8998, region: "Aichi" }
       ]
     },
     {
@@ -120,7 +123,8 @@ const CONFIG = {
         { slug: "melbourne", name: "Melbourne", lat: -37.8136, lon: 144.9631, region: "Victoria", elevation: "31 m" },
         { slug: "brisbane", name: "Brisbane", lat: -27.4698, lon: 153.0251, region: "Queensland", elevation: "28 m" },
         { slug: "perth", name: "Perth", lat: -31.9505, lon: 115.8605, region: "Western Australia", elevation: "20 m" },
-        { slug: "adelaide", name: "Adelaide", lat: -34.9282, lon: 138.5999, region: "South Australia" }
+        { slug: "adelaide", name: "Adelaide", lat: -34.9282, lon: 138.5999, region: "South Australia" },
+        { slug: "canberra", name: "Canberra", lat: -35.2976, lon: 149.1013, region: "Australian Capital Territory" }
       ]
     },
     {
@@ -143,7 +147,8 @@ const CONFIG = {
       cities: [
         { slug: "istanbul", name: "Istanbul", lat: 41.0082, lon: 28.9784, region: "Marmara", elevation: "40 m" },
         { slug: "ankara", name: "Ankara", lat: 39.9334, lon: 32.8597, region: "Central Anatolia", elevation: "938 m" },
-        { slug: "antalya", name: "Antalya", lat: 36.8969, lon: 30.7133, region: "Mediterranean", elevation: "30 m" }
+        { slug: "antalya", name: "Antalya", lat: 36.8969, lon: 30.7133, region: "Mediterranean", elevation: "30 m" },
+        { slug: "izmir", name: "Izmir", lat: 38.4193, lon: 27.1285, region: "Aegean" }
       ]
     },
     {
@@ -156,7 +161,8 @@ const CONFIG = {
         { slug: "milan", name: "Milan", lat: 45.4642, lon: 9.1900, region: "Lombardy", elevation: "120 m" },
         { slug: "florence", name: "Florence", lat: 43.7696, lon: 11.2558, region: "Tuscany", elevation: "50 m" },
         { slug: "venice", name: "Venice", lat: 45.4408, lon: 12.3155, region: "Veneto", elevation: "1 m" },
-        { slug: "naples", name: "Naples", lat: 40.8359, lon: 14.2488, region: "Campania", elevation: "99.8 m" }
+        { slug: "naples", name: "Naples", lat: 40.8359, lon: 14.2488, region: "Campania", elevation: "99.8 m" },
+        { slug: "turin", name: "Turin", lat: 45.0678, lon: 7.6825, region: "Piedmont" }
       ]
     },
     {
@@ -197,7 +203,8 @@ const CONFIG = {
       capital: "Brasília",
       cities: [
         { slug: "sao-paulo", name: "São Paulo", lat: -23.5505, lon: -46.6333, region: "Southeast", elevation: "760 m" },
-        { slug: "rio-de-janeiro", name: "Rio de Janeiro", lat: -22.9068, lon: -43.1729, region: "Southeast", elevation: "2 m" }
+        { slug: "rio-de-janeiro", name: "Rio de Janeiro", lat: -22.9068, lon: -43.1729, region: "Southeast", elevation: "2 m" },
+        { slug: "salvador", name: "Salvador", lat: -12.9822, lon: -38.4813, region: "Bahia" }
       ]
     },
     {
@@ -314,7 +321,8 @@ const CONFIG = {
       capital: "Pretoria",
       cities: [
         { slug: "cape-town", name: "Cape Town", lat: -33.9249, lon: 18.4241, region: "Western Cape", elevation: "25 m" },
-        { slug: "johannesburg", name: "Johannesburg", lat: -26.2041, lon: 28.0473, region: "Gauteng", elevation: "1,753 m" }
+        { slug: "johannesburg", name: "Johannesburg", lat: -26.2041, lon: 28.0473, region: "Gauteng", elevation: "1,753 m" },
+        { slug: "durban", name: "Durban", lat: -29.8618, lon: 31.0099, region: "KwaZulu-Natal" }
       ]
     },
     {
