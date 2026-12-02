@@ -97,7 +97,8 @@ const CONFIG = {
         { slug: "kyoto", name: "Kyoto", lat: 35.0116, lon: 135.7681, region: "Kansai", elevation: "50 m" },
         { slug: "sapporo", name: "Sapporo", lat: 43.0618, lon: 141.3545, region: "Hokkaido", elevation: "29 m" },
         { slug: "hiroshima", name: "Hiroshima", lat: 34.3917, lon: 132.4518, region: "Hiroshima Prefecture" },
-        { slug: "nagoya", name: "Nagoya", lat: 35.1851, lon: 136.8998, region: "Aichi" }
+        { slug: "nagoya", name: "Nagoya", lat: 35.1851, lon: 136.8998, region: "Aichi" },
+        { slug: "kobe", name: "Kobe", lat: 34.6932, lon: 135.1944, region: "Hyogo" }
       ]
     },
     {
@@ -110,7 +111,8 @@ const CONFIG = {
         { slug: "vancouver", name: "Vancouver", lat: 49.2827, lon: -123.1207, region: "British Columbia", elevation: "4 m" },
         { slug: "montreal", name: "Montreal", lat: 45.5017, lon: -73.5673, region: "Quebec", elevation: "36 m" },
         { slug: "calgary", name: "Calgary", lat: 51.0447, lon: -114.0719, region: "Alberta", elevation: "1,045 m" },
-        { slug: "ottawa", name: "Ottawa", lat: 45.4209, lon: -75.6901, region: "Ontario" }
+        { slug: "ottawa", name: "Ottawa", lat: 45.4209, lon: -75.6901, region: "Ontario" },
+        { slug: "edmonton", name: "Edmonton", lat: 53.5462, lon: -113.4912, region: "Alberta" }
       ]
     },
     {
@@ -148,7 +150,8 @@ const CONFIG = {
         { slug: "istanbul", name: "Istanbul", lat: 41.0082, lon: 28.9784, region: "Marmara", elevation: "40 m" },
         { slug: "ankara", name: "Ankara", lat: 39.9334, lon: 32.8597, region: "Central Anatolia", elevation: "938 m" },
         { slug: "antalya", name: "Antalya", lat: 36.8969, lon: 30.7133, region: "Mediterranean", elevation: "30 m" },
-        { slug: "izmir", name: "Izmir", lat: 38.4193, lon: 27.1285, region: "Aegean" }
+        { slug: "izmir", name: "Izmir", lat: 38.4193, lon: 27.1285, region: "Aegean" },
+        { slug: "bursa", name: "Bursa", lat: 40.1826, lon: 29.0675, region: "Marmara" }
       ]
     },
     {
@@ -162,7 +165,8 @@ const CONFIG = {
         { slug: "florence", name: "Florence", lat: 43.7696, lon: 11.2558, region: "Tuscany", elevation: "50 m" },
         { slug: "venice", name: "Venice", lat: 45.4408, lon: 12.3155, region: "Veneto", elevation: "1 m" },
         { slug: "naples", name: "Naples", lat: 40.8359, lon: 14.2488, region: "Campania", elevation: "99.8 m" },
-        { slug: "turin", name: "Turin", lat: 45.0678, lon: 7.6825, region: "Piedmont" }
+        { slug: "turin", name: "Turin", lat: 45.0678, lon: 7.6825, region: "Piedmont" },
+        { slug: "bologna", name: "Bologna", lat: 44.4938, lon: 11.3426, region: "Emilia-Romagna" }
       ]
     },
     {
@@ -311,7 +315,10 @@ const CONFIG = {
       capital: "Bern",
       cities: [
         { slug: "zurich", name: "Zurich", lat: 47.3769, lon: 8.5417, region: "Zurich", elevation: "408 m" },
-        { slug: "geneva", name: "Geneva", lat: 46.2044, lon: 6.1432, region: "Geneva", elevation: "375 m" }
+        { slug: "geneva", name: "Geneva", lat: 46.2044, lon: 6.1432, region: "Geneva", elevation: "375 m" },
+        { slug: "bern", name: "Bern", lat: 46.9485, lon: 7.4522, region: "Bern" },
+        { slug: "basel", name: "Basel", lat: 47.5581, lon: 7.5878, region: "Basel-Stadt" },
+        { slug: "lausanne", name: "Lausanne", lat: 46.5218, lon: 6.6327, region: "Vaud" }
       ]
     },
     {
@@ -322,7 +329,8 @@ const CONFIG = {
       cities: [
         { slug: "cape-town", name: "Cape Town", lat: -33.9249, lon: 18.4241, region: "Western Cape", elevation: "25 m" },
         { slug: "johannesburg", name: "Johannesburg", lat: -26.2041, lon: 28.0473, region: "Gauteng", elevation: "1,753 m" },
-        { slug: "durban", name: "Durban", lat: -29.8618, lon: 31.0099, region: "KwaZulu-Natal" }
+        { slug: "durban", name: "Durban", lat: -29.8618, lon: 31.0099, region: "KwaZulu-Natal" },
+        { slug: "pretoria", name: "Pretoria", lat: -25.7459, lon: 28.1879, region: "Gauteng" }
       ]
     },
     {
@@ -332,7 +340,9 @@ const CONFIG = {
       capital: "Amsterdam",
       cities: [
         { slug: "amsterdam", name: "Amsterdam", lat: 52.3676, lon: 4.9041, region: "North Holland", elevation: "2 m" },
-        { slug: "rotterdam", name: "Rotterdam", lat: 51.9244, lon: 4.4777, region: "South Holland", elevation: "0 m" }
+        { slug: "rotterdam", name: "Rotterdam", lat: 51.9244, lon: 4.4777, region: "South Holland", elevation: "0 m" },
+        { slug: "utrecht", name: "Utrecht", lat: 52.0842, lon: 5.0988, region: "Utrecht" },
+        { slug: "eindhoven", name: "Eindhoven", lat: 51.4393, lon: 5.4786, region: "North Brabant" }
       ]
     }
   ],
