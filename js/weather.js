@@ -44,12 +44,9 @@ const WeatherRenderer = {
     const pressure = Math.round(details.air_pressure_at_sea_level);
     const feelsLike = this._calculateFeelsLike(temp, humidity, windSpeedMs);
 
-    // Visibility estimation
-    const visibilityKm = details.visibility ? Math.round(details.visibility / 1000) : (humidity > 90 ? 5 : 10);
-
-    // UV Index calculation based on daylight condition
-    const isDay = symbolCode.includes('_day') || (!symbolCode.includes('_night') && !symbolCode.includes('_polartwilight'));
-    const uvIndex = isDay ? (symbolCode.includes('clearsky') ? '7 (High)' : '4 (Moderate)') : '0 (Low)';
+    // Visibility: only a real MET Norway value is used. When MET Norway sends
+    // no visibility, the stat is omitted rather than guessed.
+    const visibilityKm = details.visibility ? Math.round(details.visibility / 1000) : null;
 
     // Hourly forecast (at least 24 real hours from timeseries)
     const hourly = [];
@@ -126,7 +123,6 @@ const WeatherRenderer = {
         windDir,
         pressure,
         visibilityKm,
-        uvIndex,
         precipitation: precipAmount
       },
       hourly,
@@ -180,7 +176,6 @@ const WeatherRenderer = {
     const windDirLabel = (typeof I18N !== 'undefined' && I18N.t) ? I18N.t('windDirection') : 'Wind Direction';
     const pressureLabel = (typeof I18N !== 'undefined' && I18N.t) ? I18N.t('pressure') : 'Pressure';
     const visibilityLabel = (typeof I18N !== 'undefined' && I18N.t) ? I18N.t('visibility') : 'Visibility';
-    const uvLabel = (typeof I18N !== 'undefined' && I18N.t) ? I18N.t('uvIndex') : 'UV Index';
     const forecast7DaysLabel = (typeof I18N !== 'undefined' && I18N.t) ? I18N.t('forecast7Days') : '7 Days Forecast';
     const viewAllLabel = (typeof I18N !== 'undefined' && I18N.t) ? I18N.t('viewAll') : 'View All &rarr;';
 
@@ -221,7 +216,6 @@ const WeatherRenderer = {
         + '<div class="wt2-stat"><span class="wt2-stat-top"><span class="wt2-stat-icon">' + ((typeof UI !== 'undefined' && UI.svg) ? UI.svg.thermometer : '') + '</span><span class="wt2-stat-label">' + feelsLikeLabel + '</span></span><span class="wt2-stat-val">' + current.feelsLike + '\u00b0C</span></div>'
         + '<div class="wt2-stat"><span class="wt2-stat-top"><span class="wt2-stat-icon">' + ((typeof UI !== 'undefined' && UI.svg) ? UI.svg.humidity : '') + '</span><span class="wt2-stat-label">' + humidityLabel + '</span></span><span class="wt2-stat-val">' + current.humidity + '%</span></div>'
         + '<div class="wt2-stat"><span class="wt2-stat-top"><span class="wt2-stat-icon">' + ((typeof UI !== 'undefined' && UI.svg) ? UI.svg.wind : '') + '</span><span class="wt2-stat-label">' + windSpeedLabel + '</span></span><span class="wt2-stat-val">' + current.windSpeedKmh + ' km/h</span></div>'
-        + '<div class="wt2-stat"><span class="wt2-stat-top"><span class="wt2-stat-icon">' + ((typeof UI !== 'undefined' && UI.svg) ? UI.svg.uv : '') + '</span><span class="wt2-stat-label">' + uvLabel + '</span></span><span class="wt2-stat-val">' + current.uvIndex + '</span></div>'
         + '</div>'
         + '<div class="wt2-days">'
         + '<div class="wt2-days-head"><span class="wt2-days-title">' + forecast7DaysLabel + '</span><a href="forecast-10day" class="wt2-viewall">' + viewAllLabel + '</a></div>'
@@ -254,7 +248,7 @@ const WeatherRenderer = {
             </div>
           </div>
 
-          <!-- 4 Metrics Grid (reference design: Feels like, Humidity, Wind, UV Index) -->
+          <!-- 3 Metrics Grid (reference design: Feels like, Humidity, Wind) -->
           <div class="metrics-grid">
             <div class="metric-item">
               <span class="metric-icon">${(typeof UI !== 'undefined' && UI.svg) ? UI.svg.thermometer : ''}</span>
@@ -270,11 +264,6 @@ const WeatherRenderer = {
               <span class="metric-icon">${(typeof UI !== 'undefined' && UI.svg) ? UI.svg.wind : ''}</span>
               <span class="metric-label">${windSpeedLabel}</span>
               <span class="metric-val">${current.windSpeedKmh} km/h</span>
-            </div>
-            <div class="metric-item">
-              <span class="metric-icon">${(typeof UI !== 'undefined' && UI.svg) ? UI.svg.uv : ''}</span>
-              <span class="metric-label">${uvLabel}</span>
-              <span class="metric-val">${current.uvIndex}</span>
             </div>
           </div>
         </div>
