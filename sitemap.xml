@@ -1275,6 +1275,11 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://www.weathertomorrow.website/pakistan-warmer-winter-smog-fog-pmd-outlook</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://www.weathertomorrow.website/turkey/ankara</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
