@@ -45,7 +45,17 @@ const CONFIG = {
         { slug: "los-angeles", name: "Los Angeles", lat: 34.0522, lon: -118.2437, region: "California", elevation: "71 m" },
         { slug: "chicago", name: "Chicago", lat: 41.8781, lon: -87.6298, region: "Illinois", elevation: "181 m" },
         { slug: "miami", name: "Miami", lat: 25.7617, lon: -80.1918, region: "Florida", elevation: "2 m" },
-        { slug: "san-francisco", name: "San Francisco", lat: 37.7749, lon: -122.4194, region: "California", elevation: "16 m" }
+        { slug: "san-francisco", name: "San Francisco", lat: 37.7749, lon: -122.4194, region: "California", elevation: "16 m" },
+        { slug: "seattle", name: "Seattle", lat: 47.6062, lon: -122.3321, region: "Washington" },
+        { slug: "atlanta", name: "Atlanta", lat: 33.749, lon: -84.388, region: "Georgia" },
+        { slug: "dallas", name: "Dallas", lat: 32.7767, lon: -96.797, region: "Texas" },
+        { slug: "las-vegas", name: "Las Vegas", lat: 36.1699, lon: -115.1398, region: "Nevada" },
+        { slug: "nashville", name: "Nashville", lat: 36.1627, lon: -86.7816, region: "Tennessee" },
+        { slug: "pittsburgh", name: "Pittsburgh", lat: 40.4406, lon: -79.9959, region: "Pennsylvania" },
+        { slug: "cincinnati", name: "Cincinnati", lat: 39.1031, lon: -84.512, region: "Ohio" },
+        { slug: "san-antonio", name: "San Antonio", lat: 29.4241, lon: -98.4936, region: "Texas" },
+        { slug: "orlando", name: "Orlando", lat: 28.5383, lon: -81.3792, region: "Florida" },
+        { slug: "austin", name: "Austin", lat: 30.2672, lon: -97.7431, region: "Texas" },
       ]
     },
     {
