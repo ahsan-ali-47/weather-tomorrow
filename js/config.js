@@ -32,7 +32,9 @@ const CONFIG = {
         { slug: "manchester", name: "Manchester", lat: 53.4808, lon: -2.2426, region: "Greater Manchester", elevation: "38 m" },
         { slug: "birmingham", name: "Birmingham", lat: 52.4862, lon: -1.8904, region: "West Midlands", elevation: "140 m" },
         { slug: "edinburgh", name: "Edinburgh", lat: 55.9533, lon: -3.1883, region: "Scotland", elevation: "47 m" },
-        { slug: "leeds", name: "Leeds", lat: 53.7974, lon: -1.5438, region: "West Yorkshire" }
+        { slug: "leeds", name: "Leeds", lat: 53.7974, lon: -1.5438, region: "West Yorkshire" },
+        { slug: "glasgow", name: "Glasgow", lat: 55.8611, lon: -4.25, region: "Scotland" },
+        { slug: "liverpool", name: "Liverpool", lat: 53.4072, lon: -2.9917, region: "Merseyside" }
       ]
     },
     {
@@ -56,6 +58,14 @@ const CONFIG = {
         { slug: "san-antonio", name: "San Antonio", lat: 29.4241, lon: -98.4936, region: "Texas" },
         { slug: "orlando", name: "Orlando", lat: 28.5383, lon: -81.3792, region: "Florida" },
         { slug: "austin", name: "Austin", lat: 30.2672, lon: -97.7431, region: "Texas" },
+        { slug: "charlotte", name: "Charlotte", lat: 35.2272, lon: -80.8431, region: "North Carolina" },
+        { slug: "baltimore", name: "Baltimore", lat: 39.2894, lon: -76.6153, region: "Maryland" },
+        { slug: "fresno", name: "Fresno", lat: 36.75, lon: -119.767, region: "California" },
+        { slug: "milwaukee", name: "Milwaukee", lat: 43.05, lon: -87.95, region: "Wisconsin" },
+        { slug: "tucson", name: "Tucson", lat: 32.2219, lon: -110.9714, region: "Arizona" },
+        { slug: "omaha", name: "Omaha", lat: 41.2586, lon: -95.9375, region: "Nebraska" },
+        { slug: "san-jose", name: "San Jose", lat: 37.3361, lon: -121.8906, region: "California" },
+        { slug: "columbus", name: "Columbus", lat: 39.9622, lon: -83.0006, region: "Ohio" },
       ]
     },
     {
