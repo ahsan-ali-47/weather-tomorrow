@@ -34,7 +34,12 @@ const CONFIG = {
         { slug: "edinburgh", name: "Edinburgh", lat: 55.9533, lon: -3.1883, region: "Scotland", elevation: "47 m" },
         { slug: "leeds", name: "Leeds", lat: 53.7974, lon: -1.5438, region: "West Yorkshire" },
         { slug: "glasgow", name: "Glasgow", lat: 55.8611, lon: -4.25, region: "Scotland" },
-        { slug: "liverpool", name: "Liverpool", lat: 53.4072, lon: -2.9917, region: "Merseyside" }
+        { slug: "liverpool", name: "Liverpool", lat: 53.4072, lon: -2.9917, region: "Merseyside" },
+        { slug: "bristol", name: "Bristol", lat: 51.4536, lon: -2.5975, region: "South West" },
+        { slug: "cardiff", name: "Cardiff", lat: 51.4817, lon: -3.1792, region: "Wales" },
+        { slug: "sheffield", name: "Sheffield", lat: 53.3808, lon: -1.4703, region: "South Yorkshire" },
+        { slug: "newcastle", name: "Newcastle", lat: 54.9739, lon: -1.6133, region: "Tyne and Wear" },
+        { slug: "belfast", name: "Belfast", lat: 54.5967, lon: -5.93, region: "Northern Ireland" }
       ]
     },
     {
@@ -66,6 +71,11 @@ const CONFIG = {
         { slug: "omaha", name: "Omaha", lat: 41.2586, lon: -95.9375, region: "Nebraska" },
         { slug: "san-jose", name: "San Jose", lat: 37.3361, lon: -121.8906, region: "California" },
         { slug: "columbus", name: "Columbus", lat: 39.9622, lon: -83.0006, region: "Ohio" },
+        { slug: "buffalo", name: "Buffalo", lat: 42.8864, lon: -78.8781, region: "New York" },
+        { slug: "richmond", name: "Richmond", lat: 37.5408, lon: -77.4367, region: "Virginia" },
+        { slug: "louisville", name: "Louisville", lat: 38.2561, lon: -85.7514, region: "Kentucky" },
+        { slug: "salt-lake-city", name: "Salt Lake City", lat: 40.7608, lon: -111.8911, region: "Utah" },
+        { slug: "knoxville", name: "Knoxville", lat: 35.9617, lon: -83.9232, region: "Tennessee" },
       ]
     },
     {
