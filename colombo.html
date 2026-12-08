@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="/images/logo.png">
+  <link rel="apple-touch-icon" href="/images/logo.png">
+  <title>Colombo Weather Tomorrow — Weather Tomorrow</title>
+  <meta name="description" content="Current Colombo weather: current conditions and 7-day outlook for Colombo from MET Norway. Links to hourly and 10-day forecasts.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.weathertomorrow.website/colombo">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Colombo Weather — Weather Tomorrow">
+  <meta property="og:description" content="Current Colombo (Sri Lanka) weather updates, current conditions, and 7-day outlook from MET Norway.">
+  <meta property="og:url" content="https://www.weathertomorrow.website/colombo">
+  <meta property="og:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Colombo Weather — Weather Tomorrow">
+  <meta name="twitter:description" content="Current Colombo weather forecast, current conditions, and 7-day outlook.">
+  <meta name="twitter:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
+
+  <script>try{var __wt=localStorage.getItem('wt-theme');if(__wt==='dark'||__wt==='light')document.documentElement.setAttribute('data-theme',__wt);}catch(e){}</script>
+  <link rel="stylesheet" href="/css/styles.css?v=blog2">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.weathertomorrow.website/colombo#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.weathertomorrow.website/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Countries",
+          "item": "https://www.weathertomorrow.website/countries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Colombo",
+          "item": "https://www.weathertomorrow.website/colombo"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.weathertomorrow.website/colombo#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the weather like in Colombo today?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The forecast card at the top of this page shows the current forecast for Colombo, including temperature, feels-like temperature, humidity, and wind speed. The data comes from the MET Norway model for the selected forecast coordinates near Colombo city center. Below the card, the 7-day strip shows the week ahead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How good is the Colombo forecast for the next days?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Days one to three are generally the most reliable, with temperature and general rain or storm patterns usually close to what is observed. Days four onwards show the likely trend rather than exact detail, as forecast uncertainty grows further ahead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I see the 10-day forecast for Colombo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The 10-day forecast for Colombo is on the 10-day page, linked from the top menu. It shows a daily high and low, rain in millimetres, average humidity, and a weather symbol for each day, plus a summary of the whole period."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I see the hourly weather for Colombo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The hourly weather for Colombo is on the hourly page, linked from the top menu. It lists temperature, humidity, wind, and rain hour by hour, with a temperature curve that shows how each day rises and falls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it rain a lot in Colombo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Colombo gets rain all year, with the heaviest rain in the monsoon months. Showers often fall in strong bursts and then clear. The dry months from December to March have less rain, but a short shower can still pass through."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When is the monsoon season in Colombo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The south-west monsoon brings rain from about May to September, and the north-east monsoon brings more rain from about October to January. Check the forecast each morning in monsoon season, and keep plans loose when heavy rain is near."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#38BDF8">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Weather Tomorrow">
+  <script src="/pwa.js" defer></script>
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/index" class="brand" aria-label="Weather Tomorrow Home">
+        <div class="brand-icon">
+          <img src="/images/logo.png" alt="Weather Tomorrow logo" width="34" height="34">
+        </div>
+        <div class="brand-text">Weather<span>Tomorrow</span></div>
+      </a>
+
+      <nav class="main-nav" aria-label="Main Navigation">
+        <a href="/index" class="nav-link">Home</a>
+        <a href="/countries" class="nav-link">Countries</a>
+        <a href="/forecast-10day" class="nav-link">10-Day</a>
+        <a href="/hourly" class="nav-link">Hourly</a>
+        <a href="/aqi" class="nav-link">AQI/Smog</a>
+        <a href="/about" class="nav-link">About</a>
+        <a href="/blog" class="nav-link">Blog</a>
+      </nav>
+
+      <div class="header-actions">
+
+        <!-- Language Dropdown Button -->
+        <button id="langTrigger" class="lang-btn" type="button" aria-haspopup="dialog" aria-expanded="false" title="Select Language">
+          <span id="currentLangLabel">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" class="svg-ico"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            <span>English</span>
+          </span>
+          <span class="lang-caret">▼</span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <!-- Theme Toggle (Light / Dark) -->
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Dark mode">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        </button>
+        <button id="mobileMenuToggle" class="mobile-toggle" type="button" aria-label="Toggle navigation menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileDrawer" class="mobile-drawer" role="menu">
+      <a href="/index" class="mobile-nav-link">Home</a>
+      <a href="/countries" class="mobile-nav-link">Countries</a>
+      <a href="/forecast-10day" class="mobile-nav-link">10-Day</a>
+      <a href="/hourly" class="mobile-nav-link">Hourly</a>
+      <a href="/aqi" class="mobile-nav-link">AQI/Smog</a>
+      <a href="/about" class="mobile-nav-link">About</a>
+      <a href="/blog" class="mobile-nav-link">Blog</a>
+    </div>
+
+
+    <!-- Language Searchable Modal -->
+    <div id="langModal" class="lang-modal" role="dialog" aria-label="Select Language">
+      <div class="lang-search-box">
+        <input type="text" id="langSearchInput" placeholder="Search language..." aria-label="Search language">
+      </div>
+      <ul id="langList" class="lang-list"></ul>
+    </div>
+  </header>
+
+  <!-- City Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
+      <h1 class="banner-title">Colombo Weather Tomorrow</h1>
+      <p class="banner-subtitle">Check Colombo weather today. See the current temperature, rain, humidity, and wind for Colombo, Sri Lanka, from MET Norway. The 7-day outlook is on this page, and the hourly and 10-day forecasts are one click away.</p>
+      <p class="banner-subtitle">Colombo • Sri Lanka</p>
+
+      <div class="banner-search-wrap">
+        <div class="search-container" style="max-width: 520px; width: 100%; margin-bottom: 0;">
+          <div class="search-bar">
+            <span class="search-bar-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></span>
+            <input type="text" id="citySearchInput" class="search-input" placeholder="Search another world city..." autocomplete="off">
+            <button type="button" id="citySearchBtn" class="search-btn"><span>Search</span></button>
+          </div>
+          <div id="searchDropdown" class="search-dropdown"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container" style="margin-top: 30px; margin-bottom: 50px;">
+    <!-- Main Weather Card -->
+    <div id="weatherCardContainer">
+      <div class="weather-hero-card">
+        <div class="card-head">
+          <div class="city-title-group">
+            <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
+            <span class="city-name">Colombo, Sri Lanka</span>
+          </div>
+          <div class="updated-time">Loading weather data...</div>
+        </div>
+        <div class="card-body-row">
+          <div class="current-left">
+            <div class="weather-icon-large">
+              <svg viewBox="0 0 64 64" fill="none" class="w-icon"><circle cx="32" cy="32" r="16" fill="#FBBF24" /></svg>
+            </div>
+            <div class="temp-badge">
+              <span class="temp-big">--°C</span>
+              <span class="cond-label">Fetching forecast data...</span>
+              <span class="feels-label">Feels like --°C</span>
+            </div>
+          </div>
+          <div class="metrics-grid">
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val">--%</span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val">-- km/h</span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val">--</span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val">-- hPa</span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val">-- km</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7-Day & 10-Day Projections Container -->
+    <div id="forecastContainer" style="margin-top: 24px;"></div>
+
+    <!-- Air Quality / Smog Block -->
+    <div id="aqiContainer" style="margin-top: 24px;"></div>
+
+    <article class="seo-section" style="margin-top: 40px;">
+      <h2 class="seo-title">Weather Tomorrow Colombo</h2>
+      <div class="seo-prose">
+        <p>
+          Welcome to the weather report for <strong>Colombo</strong>, in Western Province, Sri Lanka (Coordinates: 6.9324°N, 79.8459°E). Colombo sits on the west coast of Sri Lanka, on the Indian Ocean. It is the largest city in the country, with a busy port, the old Fort area, and Beira Lake near the city centre. The city is south-east of <a href="/india/mumbai">Mumbai</a> across the sea, and it is the main gateway for travellers to Sri Lanka.
+        </p>
+        <p>
+          Colombo weather is warm and damp all year, with no cold season. Rain comes in showers, and the wettest times follow the monsoon winds. Sea breezes cool the coast in the late day. This page shows forecast data from the Norwegian Meteorological Institute (<a href="https://www.met.no/" rel="noopener">MET Norway</a>), so the forecast here comes from fresh model data, not guesswork.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Colombo Weather Today</h3>
+        <p>
+          Colombo weather today is shown on the forecast card at the top of this page. It shows the current temperature, what it feels like, humidity, and wind speed. In Colombo, the feels-like number matters because damp air can make warm days feel hotter.
+        </p>
+        <p>
+          If you want to know tomorrow's weather, look at the 7-day strip below the forecast card. It shows each coming day with a high and a low, rain in millimetres, and a weather symbol. Colombo weather tomorrow often means warm sun in the morning and a chance of a sudden shower. For the full ten days, the 10-day page extends the view, and the hourly page shows how each day rises and falls.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather in Colombo in the Dry Season</h3>
+        <p>
+          The dry season in Colombo runs from about December to March, with more sun and less rain than the rest of the year. Days are warm and bright, and the sea breeze helps in the afternoon. Mornings are often the best time for outdoor plans, before the day grows hot.
+        </p>
+        <p>
+          A light shirt and sun cream are often enough in the dry season, with water close through the day. Even in dry weeks, a short shower can still pass through, so a quick check of the card before you leave is a good habit. Evenings stay warm, and outdoor dining suits the cooler hours.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather in Colombo in the Monsoon Season</h3>
+        <p>
+          The south-west monsoon brings rain to Colombo from about May to September, with heavy showers and gusty wind. The north-east monsoon brings more rain from about October to January. Rain often falls in strong bursts and then clears, but roads can flood for a short time.
+        </p>
+        <p>
+          In monsoon weeks, check the forecast each morning and keep plans loose. A rain jacket or umbrella helps, and shoes that can cope with wet paths are a good choice. Do not drive through flood water, and follow local advice when rain is very heavy.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Coast, Sea Breezes and the Indian Ocean</h3>
+        <p>
+          Colombo sits on the coast, so sea air shapes its weather all year. Sea breezes meet warm land air and help showers grow in the afternoon. The sea can be rough in monsoon months, and waves can be strong on open beaches. Mornings are often calmer, with bright light over the water.
+        </p>
+        <p>
+          When the sea is rough, follow local warnings and stay out of the water. On calm days, the coast gives warm breezes and fine views at sunset. Check the forecast each morning in monsoon season, and keep beach plans loose when rain is near.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Warm Days All Year in Colombo</h3>
+        <p>
+          Colombo has little change in temperature through the year. Days stay warm, nights stay warm, and the main change is how much rain falls. December and January can feel a touch cooler, but cold clothes are not needed. The same light clothes suit the city in every month.
+        </p>
+        <p>
+          The weather can still change fast, with a shower or a humid spell. A light rain jacket and a layer for strong air conditioning are good choices all year. A daily check helps before boat trips, beach trips, or a day out in the city.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Best Time to Visit Colombo</h3>
+        <p>
+          December to March is often the best time to visit Colombo for dry days and clear skies. The days are warm, the sea breeze helps, and rain is less common. This is a good time for the coast, the city sights, and day trips out of the city.
+        </p>
+        <p>
+          If your trip is fixed for the monsoon months, plan outdoor time for the morning and keep an indoor plan ready. Travellers heading north-west to <a href="/india/delhi">Delhi</a> should expect drier air inland, with its own hot season and monsoon rains. Check the card each morning before beach or boat plans.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">What to Wear in Colombo</h3>
+        <p>
+          Light, loose clothes suit Colombo all year, with a hat, sun cream, and water for strong sun. Short sleeves work on most days, and sandals suit the beach and the promenade. A light jacket helps in strong air conditioning and on cool, rainy evenings.
+        </p>
+        <p>
+          In monsoon months, add a rain jacket or umbrella for showers, and wear shoes that can cope with wet paths. In dry months, sun protection matters most, with shade breaks through the middle of the day. Check the card each morning, because a shower can change the feel of the day.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Colombo at Night and in the Morning</h3>
+        <p>
+          Nights in Colombo stay warm and damp, with a chance of late showers in monsoon months. Mornings are often bright, with calm air near the coast. Early walks feel quiet on the promenade, while evenings suit outdoor dining near the water.
+        </p>
+        <p>
+          Morning sun is strong, so plan beach and park time early. Check the night forecast before late boat or beach plans. A clear dawn often gives calm water and bright light over the city and the port.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Galle Face Green, Beira Lake and the Old Fort</h3>
+        <p>
+          Galle Face Green is a long open lawn by the sea in the heart of Colombo, and it is best in the morning or in the cool of the evening. Beira Lake sits near the city centre, with walks and boat trips close by. The old Fort area holds offices, shops, and old colonial buildings.
+        </p>
+        <p>
+          On hot days, take breaks in the shade and drink water often. On rainy days, follow local advice and leave open ground at once if lightning is near. A morning start helps you enjoy the sights before afternoon rain.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Forecast Colombo Sri Lanka</h3>
+        <p>
+          The weather forecast Colombo Sri Lanka is built from the MET Norway Locationforecast model. For locations outside the Nordic region, Locationforecast updates forecasts every six hours. The forecast card shows current conditions. The 7-day strip shows the week ahead. The 10-day page and the hourly page add detail, with daily summaries and hour-by-hour values. Rain is shown in millimetres, which is the amount the model expects. Weather symbols show sun, cloud, rain, and storms at a glance. Nothing on this page is typed in by hand, and no value is a guess.
+        </p>
+        <p>
+          Colombo weather is warm, damp, and bright, with monsoon rains and sea breezes. Travellers heading north to <a href="/india/bangalore">Bangalore</a> should expect a similar warm climate, with its own monsoon pattern. Use the 7-day strip to plan the week, the hourly page to plan the day, and the 10-day page to look further ahead. Check the page in the morning, and check it again before you head out, because a shower or a sea breeze can change the day fast.
+        </p>
+        <h4 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Colombo Weather</h4>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">What is the weather like in Colombo today?</p>
+          <p>The forecast card at the top of this page shows the current forecast for Colombo, including temperature, feels-like temperature, humidity, and wind speed. The data comes from the MET Norway model for the selected forecast coordinates near Colombo city center. Below the card, the 7-day strip shows the week ahead.</p>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">How good is the Colombo forecast for the next days?</p>
+          <p>Days one to three are generally the most reliable, with temperature and general rain or storm patterns usually close to what is observed. Days four onwards show the likely trend rather than exact detail, as forecast uncertainty grows further ahead.</p>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where can I see the 10-day forecast for Colombo?</p>
+          <p>The 10-day forecast for Colombo is on the 10-day page, linked from the top menu. It shows a daily high and low, rain in millimetres, average humidity, and a weather symbol for each day, plus a summary of the whole period.</p>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where can I see the hourly weather for Colombo?</p>
+          <p>The hourly weather for Colombo is on the hourly page, linked from the top menu. It lists temperature, humidity, wind, and rain hour by hour, with a temperature curve that shows how each day rises and falls.</p>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Does it rain a lot in Colombo?</p>
+          <p>Colombo gets rain all year, with the heaviest rain in the monsoon months. Showers often fall in strong bursts and then clear. The dry months from December to March have less rain, but a short shower can still pass through.</p>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">When is the monsoon season in Colombo?</p>
+          <p>The south-west monsoon brings rain from about May to September, and the north-east monsoon brings more rain from about October to January. Check the forecast each morning in monsoon season, and keep plans loose when heavy rain is near.</p>
+        </div>
+<!-- Internal Links to Other Major World Cities -->
+        <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-color);">
+          <h4 style="font-size: 16px; font-weight: 700; margin-bottom: 12px;">Explore Other Major World Cities</h4>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+            
+              <a href="/united-kingdom/london" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> London (United Kingdom)
+              </a>
+              <a href="/pakistan/karachi" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Karachi (Pakistan)
+              </a>
+            
+              <a href="/usa/new-york" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> New York (United States)
+              </a>
+            
+              <a href="/japan/tokyo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Tokyo (Japan)
+              </a>
+            
+              <a href="/france/paris" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Paris (France)
+              </a>
+            
+              <a href="/united-arab-emirates/dubai" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Dubai (United Arab Emirates)
+              </a>
+            
+              <a href="/australia/sydney" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Sydney (Australia)
+              </a>
+            
+              <a href="/canada/toronto" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Toronto (Canada)
+              </a>
+            
+              <a href="/germany/berlin" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Berlin (Germany)
+              </a>
+            
+              <a href="/italy/rome" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Rome (Italy)
+              </a>
+            
+              <a href="/singapore/singapore" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Singapore (Singapore)
+              </a>
+            
+              <a href="/turkey/istanbul" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Istanbul (Turkey)
+              </a>
+            
+              <a href="/saudi-arabia/riyadh" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Riyadh (Saudi Arabia)
+              </a>
+            
+              <a href="/egypt/cairo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Cairo (Egypt)
+              </a>
+            
+              <a href="/spain/madrid" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Madrid (Spain)
+              </a>
+            
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
+          <p class="footer-desc">
+            Weather forecasts and multi-day outlooks for countries and cities worldwide.
+          </p>
+          <div class="footer-attribution">
+            Data from MET Norway (api.met.no, CC BY 4.0)
+          </div>
+          <div style="font-size: 11px; color: #64748B; margin-top: 2px;">
+            Search data © OpenStreetMap contributors
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="/index" class="footer-link">Home</a></li>
+            <li><a href="/countries" class="footer-link">Countries</a></li>
+            <li><a href="/forecast-10day" class="footer-link">10-Day Forecast</a></li>
+            <li><a href="/hourly" class="footer-link">Hourly Forecast</a></li>
+            <li><a href="/aqi" class="footer-link">AQI &amp; Smog</a></li>
+            <li><a href="/blog" class="footer-link">Blog</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="/about" class="footer-link">About Us</a></li>
+            <li><a href="/privacy" class="footer-link">Privacy Policy</a></li>
+            <li><a href="/terms" class="footer-link">Terms of Service</a></li>
+            <li><a href="/disclaimer" class="footer-link">Disclaimer</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Worldwide Coverage</h4>
+          <div class="footer-desc" style="font-size: 13px;">
+            Connecting cities worldwide to weather forecast data.
+          </div>
+</div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Weather Tomorrow. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/theme.js"></script>
+  <script src="/js/config.js?v=3"></script>
+  <script src="/js/i18n.js?v=3"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/search.js?v=3"></script>
+  <script src="/js/weather.js?v=4"></script>
+  <script src="/js/countries.js?v=3"></script>
+  <script src="/js/language.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      initLanguage();
+
+      const mobileBtn = document.getElementById('mobileMenuToggle');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      if (mobileBtn && mobileDrawer) {
+        mobileBtn.addEventListener('click', () => mobileDrawer.classList.toggle('is-open'));
+      }
+
+      initSearch('#citySearchInput', '#searchDropdown');
+
+      const cityInfo = {
+        slug: 'colombo',
+        name: 'Colombo',
+        country: 'Sri Lanka',
+        region: 'Western Province',
+        lat: 6.9324,
+        lon: 79.8459
+      };
+
+      const weatherContainer = document.getElementById('weatherCardContainer');
+      const forecastContainer = document.getElementById('forecastContainer');
+      const aqiContainer = document.getElementById('aqiContainer');
+
+      API.getWeather(cityInfo.lat, cityInfo.lon)
+        .then(data => {
+          if (!data) throw new Error('No weather data returned');
+          const parsed = Weather.parseWeatherData(data);
+          Weather.renderHeroCard(weatherContainer, cityInfo, parsed);
+          Weather.render7DayRow(forecastContainer, parsed.daily);
+        })
+        .catch(err => {
+          console.error('Weather load error:', err);
+          if (weatherContainer) {
+            Weather.renderError(weatherContainer, "Weather data could not be loaded, please try again");
+          }
+        });
+
+      API.getAqi(cityInfo.lat, cityInfo.lon)
+        .then(aqiData => {
+          Weather.renderAqiBlock(aqiContainer, aqiData);
+        })
+        .catch(() => {
+          if (aqiContainer) aqiContainer.style.display = 'none';
+        });
+    });
+  </script>
+</body>
+</html>

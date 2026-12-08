@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="/images/logo.png">
+  <link rel="apple-touch-icon" href="/images/logo.png">
+  <title>El Paso Weather Tomorrow — Weather Tomorrow</title>
+  <meta name="description" content="Current El Paso weather: current conditions and 7-day outlook for El Paso from MET Norway. Links to hourly and 10-day forecasts.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.weathertomorrow.website/usa/el-paso">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="El Paso Weather — Weather Tomorrow">
+  <meta property="og:description" content="Current El Paso (United States) weather updates, current conditions, and 7-day outlook from MET Norway.">
+  <meta property="og:url" content="https://www.weathertomorrow.website/usa/el-paso">
+  <meta property="og:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="El Paso Weather — Weather Tomorrow">
+  <meta name="twitter:description" content="Current El Paso weather forecast, current conditions, and 7-day outlook.">
+  <meta name="twitter:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
+
+  <script>try{var __wt=localStorage.getItem('wt-theme');if(__wt==='dark'||__wt==='light')document.documentElement.setAttribute('data-theme',__wt);}catch(e){}</script>
+  <link rel="stylesheet" href="/css/styles.css?v=blog2">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.weathertomorrow.website/usa/el-paso#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.weathertomorrow.website/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Countries",
+          "item": "https://www.weathertomorrow.website/countries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "El Paso",
+          "item": "https://www.weathertomorrow.website/usa/el-paso"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.weathertomorrow.website/usa/el-paso#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the weather like in El Paso today?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The forecast card at the top of this page shows the current forecast for El Paso, including temperature, feels-like temperature, humidity, and wind speed. The data comes from the MET Norway model for the selected forecast coordinates near El Paso city center. Below the card, the 7-day strip shows the week ahead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How good is the El Paso forecast for the next days?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Days one to three are generally the most reliable, with temperature and general rain or storm patterns usually close to what is observed. Days four onwards show the likely trend rather than exact detail, as forecast uncertainty grows further ahead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I see the 10-day forecast for El Paso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The 10-day forecast for El Paso is on the 10-day page, linked from the top menu. It shows a daily high and low, rain in millimetres, average humidity, and a weather symbol for each day, plus a summary of the whole period."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I see the hourly weather for El Paso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The hourly weather for El Paso is on the hourly page, linked from the top menu. It lists temperature, humidity, wind, and rain hour by hour, with a temperature curve that shows how each day rises and falls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it get very hot in El Paso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El Paso gets very hot in summer, with strong sun and dry air. Mornings and evenings are cooler, and shade helps a lot. Drink water through the day, and plan outdoor time for the morning on the hottest days."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it snow in El Paso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Snow is rare in El Paso, and any snow often melts fast. Winter is usually mild and sunny, with cold nights. A cold front can bring a brief cold spell, but long cold spells are not common."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#38BDF8">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Weather Tomorrow">
+  <script src="/pwa.js" defer></script>
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/index" class="brand" aria-label="Weather Tomorrow Home">
+        <div class="brand-icon">
+          <img src="/images/logo.png" alt="Weather Tomorrow logo" width="34" height="34">
+        </div>
+        <div class="brand-text">Weather<span>Tomorrow</span></div>
+      </a>
+
+      <nav class="main-nav" aria-label="Main Navigation">
+        <a href="/index" class="nav-link">Home</a>
+        <a href="/countries" class="nav-link">Countries</a>
+        <a href="/forecast-10day" class="nav-link">10-Day</a>
+        <a href="/hourly" class="nav-link">Hourly</a>
+        <a href="/aqi" class="nav-link">AQI/Smog</a>
+        <a href="/about" class="nav-link">About</a>
+        <a href="/blog" class="nav-link">Blog</a>
+      </nav>
+
+      <div class="header-actions">
+
+        <!-- Language Dropdown Button -->
+        <button id="langTrigger" class="lang-btn" type="button" aria-haspopup="dialog" aria-expanded="false" title="Select Language">
+          <span id="currentLangLabel">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" class="svg-ico"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            <span>English</span>
+          </span>
+          <span class="lang-caret">▼</span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <!-- Theme Toggle (Light / Dark) -->
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Dark mode">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        </button>
+        <button id="mobileMenuToggle" class="mobile-toggle" type="button" aria-label="Toggle navigation menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileDrawer" class="mobile-drawer" role="menu">
+      <a href="/index" class="mobile-nav-link">Home</a>
+      <a href="/countries" class="mobile-nav-link">Countries</a>
+      <a href="/forecast-10day" class="mobile-nav-link">10-Day</a>
+      <a href="/hourly" class="mobile-nav-link">Hourly</a>
+      <a href="/aqi" class="mobile-nav-link">AQI/Smog</a>
+      <a href="/about" class="mobile-nav-link">About</a>
+      <a href="/blog" class="mobile-nav-link">Blog</a>
+    </div>
+
+
+    <!-- Language Searchable Modal -->
+    <div id="langModal" class="lang-modal" role="dialog" aria-label="Select Language">
+      <div class="lang-search-box">
+        <input type="text" id="langSearchInput" placeholder="Search language..." aria-label="Search language">
+      </div>
+      <ul id="langList" class="lang-list"></ul>
+    </div>
+  </header>
+
+  <!-- City Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
+      <h1 class="banner-title">El Paso Weather Tomorrow</h1>
+      <p class="banner-subtitle">Check El Paso weather today. See the current temperature, rain, humidity, and wind for El Paso, United States, from MET Norway. The 7-day outlook is on this page, and the hourly and 10-day forecasts are one click away.</p>
+      <p class="banner-subtitle">El Paso • United States</p>
+
+      <div class="banner-search-wrap">
+        <div class="search-container" style="max-width: 520px; width: 100%; margin-bottom: 0;">
+          <div class="search-bar">
+            <span class="search-bar-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></span>
+            <input type="text" id="citySearchInput" class="search-input" placeholder="Search another world city..." autocomplete="off">
+            <button type="button" id="citySearchBtn" class="search-btn"><span>Search</span></button>
+          </div>
+          <div id="searchDropdown" class="search-dropdown"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container" style="margin-top: 30px; margin-bottom: 50px;">
+    <!-- Main Weather Card -->
+    <div id="weatherCardContainer">
+      <div class="weather-hero-card">
+        <div class="card-head">
+          <div class="city-title-group">
+            <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
+            <span class="city-name">El Paso, United States</span>
+          </div>
+          <div class="updated-time">Loading weather data...</div>
+        </div>
+        <div class="card-body-row">
+          <div class="current-left">
+            <div class="weather-icon-large">
+              <svg viewBox="0 0 64 64" fill="none" class="w-icon"><circle cx="32" cy="32" r="16" fill="#FBBF24" /></svg>
+            </div>
+            <div class="temp-badge">
+              <span class="temp-big">--°C</span>
+              <span class="cond-label">Fetching forecast data...</span>
+              <span class="feels-label">Feels like --°C</span>
+            </div>
+          </div>
+          <div class="metrics-grid">
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val">--%</span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val">-- km/h</span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val">--</span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val">-- hPa</span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val">-- km</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7-Day & 10-Day Projections Container -->
+    <div id="forecastContainer" style="margin-top: 24px;"></div>
+
+    <!-- Air Quality / Smog Block -->
+    <div id="aqiContainer" style="margin-top: 24px;"></div>
+
+    <article class="seo-section" style="margin-top: 40px;">
+      <h2 class="seo-title">Weather Tomorrow El Paso</h2>
+      <div class="seo-prose">
+        <p>
+          Welcome to the weather report for <strong>El Paso</strong>, in Texas, United States (Coordinates: 31.7644°N, 106.4785°W). El Paso sits on the Rio Grande, on the border with Mexico, with the Franklin Mountains running through the city. It is known for desert sun, mountain views, and a busy border crossing. The city is east of <a href="/usa/tucson">Tucson</a> and close to the New Mexico border.
+        </p>
+        <p>
+          El Paso weather is hot and dry for much of the year, with strong sun, low rain, and clear skies. Summers are very hot, winters are mild, and dry air means nights cool down fast. This page shows forecast data from the Norwegian Meteorological Institute (<a href="https://www.met.no/" rel="noopener">MET Norway</a>), so the forecast here comes from fresh model data, not guesswork.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">El Paso Weather Today</h3>
+        <p>
+          El Paso weather today is shown on the forecast card at the top of this page. It shows the current temperature, what it feels like, humidity, and wind speed. In El Paso, dry air means the feels-like number is often close to the real temperature, but strong sun can still make shade feel much cooler.
+        </p>
+        <p>
+          If you want to know tomorrow's weather, look at the 7-day strip below the forecast card. It shows each coming day with a high and a low, rain in millimetres, and a weather symbol. El Paso weather tomorrow often means bright sun and dry air, with a chance of a summer storm in the monsoon months. For the full ten days, the 10-day page extends the view, and the hourly page shows how each day rises and falls.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather in El Paso in Winter</h3>
+        <p>
+          Winter in El Paso is mild and sunny, with cool mornings and warm, bright days. Frost can form on cold nights, and a cold front can bring a few cool, windy days, but long cold spells are not common. Snow is rare, and any snow often melts fast.
+        </p>
+        <p>
+          A jacket is often enough in El Paso in winter, with a warmer layer for cold mornings in the mountains. Check the card before you leave, because a front can drop the day temperature for a short time. Rain is not common in winter, but a shower can still pass through.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">El Paso Weather in Summer</h3>
+        <p>
+          Summer in El Paso is very hot and dry, with strong sun and warm nights. Thunderstorms build in the monsoon months, with heavy rain, lightning, and gusty wind. Mornings are often the best time for outdoor plans, before the heat peaks in the afternoon.
+        </p>
+        <p>
+          El Paso weather tomorrow in summer needs a quick check before plans are fixed. Plan walks and park trips for the morning, and keep an indoor plan ready for the afternoon. Drink water through the day, and use shade and sun cream. The hourly page helps you see when rain may arrive.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Desert, Mountains and the Rio Grande</h3>
+        <p>
+          El Paso sits in the Chihuahuan Desert, so dry air and clear skies shape its weather all year. The Franklin Mountains rise through the city and give cooler air and strong wind on high ground. The Rio Grande marks the border and brings a strip of green through the desert.
+        </p>
+        <p>
+          When a storm is near, follow local warnings at once and do not drive through flood water, because desert washes can flood fast. On calm days, the desert gives bright skies and wide views. Check the forecast each morning in storm season, and keep plans loose when a storm track is not yet clear.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">El Paso Weather in Spring and Autumn</h3>
+        <p>
+          Spring in El Paso is warm and bright, with strong wind on some days and more dust in the air. Flowers bloom in the desert, and days grow longer. Autumn stays warm, with hot days at first and cooler, dry air later in the season. Both seasons suit mountain trails and river walks.
+        </p>
+        <p>
+          The weather can still change fast in spring and autumn, with a shower or a cool front. A light rain jacket and a layer for evenings are good choices. A daily check helps before mountain trips, river trips, or a day out in the desert.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Best Time to Visit El Paso</h3>
+        <p>
+          Autumn and spring are often the best times to visit El Paso for warm days and clear skies. The days are warm, the nights are cool, and the desert light is at its best. Winter can also be good, with mild air and bright sun.
+        </p>
+        <p>
+          If your trip is fixed for summer, plan outdoor time for the morning and keep water close. Travellers heading east to <a href="/usa/san-antonio">San Antonio</a> should expect more damp air and more rain than in El Paso. Check the card each morning before mountain or river plans.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">What to Wear in El Paso</h3>
+        <p>
+          Light, loose clothes suit El Paso for most of the year, with a hat, sun cream, and water for strong sun. Short sleeves work on most days, and strong shoes suit mountain trails. A light jacket helps on cool winter mornings and in strong air conditioning.
+        </p>
+        <p>
+          In summer, add a rain jacket for monsoon showers, and wear shoes that can cope with dusty paths. In winter, add a warmer layer for mornings in the mountains. Check the card each morning, because a front can change the feel of the day.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">El Paso at Night and in the Morning</h3>
+        <p>
+          Nights in El Paso cool down fast in dry air, even after very hot days. Winter nights can be cold, and mornings can start fresh in the mountains. Early walks feel quiet on the trails, while evenings suit outdoor dining in the city.
+        </p>
+        <p>
+          Morning sun is strong, so plan desert and mountain time early in summer. Check the night forecast before late outdoor plans. A clear dawn often gives calm air and bright light over the mountains and the river.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Franklin Mountains, Downtown and the River</h3>
+        <p>
+          The Franklin Mountains run through El Paso, with trails, viewpoints, and the tramway to the top. Downtown holds shops, museums, and the border crossing, and the river walk runs by the Rio Grande. The mountains are best in the morning or in the cool of the evening.
+        </p>
+        <p>
+          On hot days, take breaks in the shade and drink water often. On storm days, leave high ground at once if lightning is near. A morning start helps you enjoy the trails before afternoon heat or rain.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Forecast El Paso United States</h3>
+        <p>
+          The weather forecast El Paso United States is built from the MET Norway Locationforecast model. For locations outside the Nordic region, Locationforecast updates forecasts every six hours. The forecast card shows current conditions. The 7-day strip shows the week ahead. The 10-day page and the hourly page add detail, with daily summaries and hour-by-hour values. Rain is shown in millimetres, which is the amount the model expects. Weather symbols show sun, cloud, rain, and storms at a glance. Nothing on this page is typed in by hand, and no value is a guess.
+        </p>
+        <p>
+          El Paso weather is hot, dry, and bright, with summer storms and mild winters. Travellers heading east to <a href="/usa/austin">Austin</a> should expect more damp air and more rain than in the desert. Use the 7-day strip to plan the week, the hourly page to plan the day, and the 10-day page to look further ahead. Check the page in the morning, and check it again before you head out, because a front or a storm can change the day fast.
+        </p>
+        <h4 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About El Paso Weather</h4>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">What is the weather like in El Paso today?</p>
+          <p>The forecast card at the top of this page shows the current forecast for El Paso, including temperature, feels-like temperature, humidity, and wind speed. The data comes from the MET Norway model for the selected forecast coordinates near El Paso city center. Below the card, the 7-day strip shows the week ahead.</p>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">How good is the El Paso forecast for the next days?</p>
+          <p>Days one to three are generally the most reliable, with temperature and general rain or storm patterns usually close to what is observed. Days four onwards show the likely trend rather than exact detail, as forecast uncertainty grows further ahead.</p>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where can I see the 10-day forecast for El Paso?</p>
+          <p>The 10-day forecast for El Paso is on the 10-day page, linked from the top menu. It shows a daily high and low, rain in millimetres, average humidity, and a weather symbol for each day, plus a summary of the whole period.</p>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where can I see the hourly weather for El Paso?</p>
+          <p>The hourly weather for El Paso is on the hourly page, linked from the top menu. It lists temperature, humidity, wind, and rain hour by hour, with a temperature curve that shows how each day rises and falls.</p>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Does it get very hot in El Paso?</p>
+          <p>El Paso gets very hot in summer, with strong sun and dry air. Mornings and evenings are cooler, and shade helps a lot. Drink water through the day, and plan outdoor time for the morning on the hottest days.</p>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Does it snow in El Paso?</p>
+          <p>Snow is rare in El Paso, and any snow often melts fast. Winter is usually mild and sunny, with cold nights. A cold front can bring a brief cold spell, but long cold spells are not common.</p>
+        </div>
+<!-- Internal Links to Other Major World Cities -->
+        <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-color);">
+          <h4 style="font-size: 16px; font-weight: 700; margin-bottom: 12px;">Explore Other Major World Cities</h4>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+            
+              <a href="/united-kingdom/london" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> London (United Kingdom)
+              </a>
+              <a href="/pakistan/karachi" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Karachi (Pakistan)
+              </a>
+            
+              <a href="/usa/new-york" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> New York (United States)
+              </a>
+            
+              <a href="/japan/tokyo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Tokyo (Japan)
+              </a>
+            
+              <a href="/france/paris" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Paris (France)
+              </a>
+            
+              <a href="/united-arab-emirates/dubai" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Dubai (United Arab Emirates)
+              </a>
+            
+              <a href="/australia/sydney" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Sydney (Australia)
+              </a>
+            
+              <a href="/canada/toronto" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Toronto (Canada)
+              </a>
+            
+              <a href="/germany/berlin" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Berlin (Germany)
+              </a>
+            
+              <a href="/italy/rome" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Rome (Italy)
+              </a>
+            
+              <a href="/singapore/singapore" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Singapore (Singapore)
+              </a>
+            
+              <a href="/turkey/istanbul" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Istanbul (Turkey)
+              </a>
+            
+              <a href="/saudi-arabia/riyadh" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Riyadh (Saudi Arabia)
+              </a>
+            
+              <a href="/egypt/cairo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Cairo (Egypt)
+              </a>
+            
+              <a href="/spain/madrid" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Madrid (Spain)
+              </a>
+            
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
+          <p class="footer-desc">
+            Weather forecasts and multi-day outlooks for countries and cities worldwide.
+          </p>
+          <div class="footer-attribution">
+            Data from MET Norway (api.met.no, CC BY 4.0)
+          </div>
+          <div style="font-size: 11px; color: #64748B; margin-top: 2px;">
+            Search data © OpenStreetMap contributors
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="/index" class="footer-link">Home</a></li>
+            <li><a href="/countries" class="footer-link">Countries</a></li>
+            <li><a href="/forecast-10day" class="footer-link">10-Day Forecast</a></li>
+            <li><a href="/hourly" class="footer-link">Hourly Forecast</a></li>
+            <li><a href="/aqi" class="footer-link">AQI &amp; Smog</a></li>
+            <li><a href="/blog" class="footer-link">Blog</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="/about" class="footer-link">About Us</a></li>
+            <li><a href="/privacy" class="footer-link">Privacy Policy</a></li>
+            <li><a href="/terms" class="footer-link">Terms of Service</a></li>
+            <li><a href="/disclaimer" class="footer-link">Disclaimer</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Worldwide Coverage</h4>
+          <div class="footer-desc" style="font-size: 13px;">
+            Connecting cities worldwide to weather forecast data.
+          </div>
+</div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Weather Tomorrow. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/theme.js"></script>
+  <script src="/js/config.js?v=3"></script>
+  <script src="/js/i18n.js?v=3"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/search.js?v=3"></script>
+  <script src="/js/weather.js?v=4"></script>
+  <script src="/js/countries.js?v=3"></script>
+  <script src="/js/language.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      initLanguage();
+
+      const mobileBtn = document.getElementById('mobileMenuToggle');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      if (mobileBtn && mobileDrawer) {
+        mobileBtn.addEventListener('click', () => mobileDrawer.classList.toggle('is-open'));
+      }
+
+      initSearch('#citySearchInput', '#searchDropdown');
+
+      const cityInfo = {
+        slug: 'el-paso',
+        name: 'El Paso',
+        country: 'United States',
+        region: 'Texas',
+        lat: 31.7644,
+        lon: -106.4785
+      };
+
+      const weatherContainer = document.getElementById('weatherCardContainer');
+      const forecastContainer = document.getElementById('forecastContainer');
+      const aqiContainer = document.getElementById('aqiContainer');
+
+      API.getWeather(cityInfo.lat, cityInfo.lon)
+        .then(data => {
+          if (!data) throw new Error('No weather data returned');
+          const parsed = Weather.parseWeatherData(data);
+          Weather.renderHeroCard(weatherContainer, cityInfo, parsed);
+          Weather.render7DayRow(forecastContainer, parsed.daily);
+        })
+        .catch(err => {
+          console.error('Weather load error:', err);
+          if (weatherContainer) {
+            Weather.renderError(weatherContainer, "Weather data could not be loaded, please try again");
+          }
+        });
+
+      API.getAqi(cityInfo.lat, cityInfo.lon)
+        .then(aqiData => {
+          Weather.renderAqiBlock(aqiContainer, aqiData);
+        })
+        .catch(() => {
+          if (aqiContainer) aqiContainer.style.display = 'none';
+        });
+    });
+  </script>
+</body>
+</html>
