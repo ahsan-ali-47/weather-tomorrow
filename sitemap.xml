@@ -1619,4 +1619,34 @@
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/colombo</loc>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/el-paso</loc>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/virginia-beach</loc>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/spokane</loc>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/bakersfield</loc>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/chandler</loc>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/scottsdale</loc>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/plano</loc>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/irving</loc>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/chesapeake</loc>
+  </url>
 </urlset>
