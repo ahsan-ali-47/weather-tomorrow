@@ -1654,4 +1654,34 @@
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/norfolk</loc>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/lexington</loc>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/stockton</loc>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/riverside</loc>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/greensboro</loc>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/anchorage</loc>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/lincoln</loc>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/modesto</loc>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/durham</loc>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/usa/st-petersburg</loc>
+  </url>
 </urlset>
