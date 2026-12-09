@@ -1649,4 +1649,9 @@
   <url>
     <loc>https://www.weathertomorrow.website/usa/chesapeake</loc>
   </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/pacific-northwest-atmospheric-rivers-flood-snow</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
 </urlset>
