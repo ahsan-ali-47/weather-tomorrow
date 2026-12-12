@@ -1684,4 +1684,14 @@
   <url>
     <loc>https://www.weathertomorrow.website/usa/st-petersburg</loc>
   </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/pakistan-rain-snow-december-10-11</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.weathertomorrow.website/us-storm-rain-flood-snow-december-12</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
 </urlset>
