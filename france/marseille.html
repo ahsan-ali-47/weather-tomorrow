@@ -61,7 +61,7 @@
           "name": "What is the weather in Marseille today?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This page shows the live weather for Marseille, with the current temperature, wind speed and direction, dampness, and pressure, plus a 7-day outlook and a link to the 10-day forecast. The data comes from MET Norway and is updated every hour."
+            "text": "This page shows the current weather for Marseille, with the current temperature, wind speed and direction, dampness, and pressure, plus a 7-day outlook and a link to the 10-day forecast. The data comes from MET Norway and is brought up to date every six hours."
           }
         },
         {
@@ -69,7 +69,7 @@
           "name": "How accurate is the Marseille forecast?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Days 1 to 3 are generally the most reliable. Days 4 to 10 are ensemble model projections, which means the model is run more than once with small changes. They are a good guide for planning, and they are refreshed every hour."
+            "text": "Days 1 to 3 are generally the most reliable. Days 4 to 10 are forecast model projections, which means the model is run more than once with small changes. They are a good guide for planning, and they are brought up to date every six hours."
           }
         },
         {
@@ -109,7 +109,7 @@
           "name": "Where does the Marseille weather data come from?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The data comes from MET Norway, the weather service of Norway, which runs a world weather model. It is free to use, it is updated every hour, and it covers the exact spot where Marseille stands."
+            "text": "The data comes from MET Norway, the weather service of Norway, which runs a world weather model. It is free to use, it is brought up to date every six hours, and it covers the exact spot where Marseille stands."
           }
         },
         {
@@ -203,7 +203,7 @@
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
       <h1 class="banner-title">Marseille Weather</h1>
-      <p class="banner-subtitle">Check the weather in Marseille today — live temperature, current conditions, the 7-day outlook, and the 10-day forecast for Marseille, France. See rain in Marseille, humidity and wind speed, powered by MET Norway.</p>
+      <p class="banner-subtitle">Check the weather in Marseille today — current temperature, current conditions, the 7-day outlook, and the 10-day forecast for Marseille, France. See rain in Marseille, humidity and wind speed, powered by MET Norway.</p>
       <p class="banner-subtitle">Marseille • France • Elevation: 12 m</p>
 
       <div class="banner-search-wrap">
@@ -228,7 +228,7 @@
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Marseille, France</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
+          <div class="updated-time">Connecting to MET Norway latest model data...</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
@@ -237,7 +237,7 @@
             </div>
             <div class="temp-badge">
               <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching live data...</span>
+              <span class="cond-label">Fetching the latest forecast data...</span>
               <span class="feels-label">Feels like --°C</span>
             </div>
           </div>
@@ -260,12 +260,12 @@
     <div id="aqiContainer" style="margin-top: 24px;"></div>
 
     <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Live Weather Radar for Marseille">
+    <section class="radar-visual-card" aria-label="Weather Radar for Marseille">
       <div class="radar-card-header">
         <div style="display: flex; align-items: center; gap: 10px;">
           <span class="live-pulse-dot" aria-hidden="true"></span>
           <div>
-            <p style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Live Doppler Weather Radar — Marseille</p>
+            <p style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Doppler Weather Radar — Marseille</p>
             <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Continuous satellite telemetry, precipitation reflectivity &amp; storm tracking</p>
           </div>
         </div>
@@ -278,7 +278,7 @@
       </div>
 
       <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for Marseille" width="1200" height="340" loading="lazy">
+        <img src="/images/maps-radar.webp" alt="Doppler Weather Radar and Satellite Cloud Imagery for Marseille" width="1200" height="340" loading="lazy">
         <div class="radar-badge-active">
           <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
           <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
@@ -293,7 +293,7 @@
       <div class="radar-card-footer">
         <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Continuous real-time sweep • Live MET Norway location telemetry
+          Updated forecast data • MET Norway location forecast
         </span>
         <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
           Explore Worldwide Radar Stations &rarr;
@@ -306,7 +306,7 @@
       <h2 class="seo-title">Weather Forecast for Marseille France</h2>
       <div class="seo-prose">
         <p>
-          Welcome to the weather page for <strong>Marseille</strong>, in Provence, France (Coordinates: 43.2965°N, 5.3698°E; elevation: 12 m). Marseille is a large port city on the Mediterranean Sea, and it is the oldest city in France. Greek traders built it long ago, and ships have come and gone from its old port ever since. The city spreads around a curved bay, with white limestone hills behind it and the rocky inlets of the Calanques to the east. A church with a tall statue stands on a hill above the port and can be seen from far out at sea. This page shows live weather data for the exact location of Marseille, from the MET Norway weather model, updated every hour.
+          Welcome to the weather page for <strong>Marseille</strong>, in Provence, France (Coordinates: 43.2965°N, 5.3698°E; elevation: 12 m). Marseille is a large port city on the Mediterranean Sea, and it is the oldest city in France. Greek traders built it long ago, and ships have come and gone from its old port ever since. The city spreads around a curved bay, with white limestone hills behind it and the rocky inlets of the Calanques to the east. A church with a tall statue stands on a hill above the port and can be seen from far out at sea. This page shows current weather data for the exact location of Marseille, from the MET Norway weather model, brought up to date every six hours.
         </p>
         <p>
           Marseille has a Mediterranean climate. Summers are hot and dry, with strong sun and very little rain. Winters are mild and wet, with most of the year's rain falling in short bursts. The most famous wind here is the Mistral, a strong cold wind from the north-west that can blow for days, clear the sky, and make the air feel sharp. Spring and autumn are often the most pleasant seasons, with warm days and fresh breezes from the sea. The rest of this page explains each season in simple words, and shows how to use the 7-day outlook and the 10-day forecast.
@@ -314,7 +314,7 @@
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Marseille Weather</h3>
         <p>
-          Marseille weather is shaped by the sea, the hills, and the Mistral wind. The Mediterranean Sea keeps the winters mild, because the water holds warmth from the summer and gives it back slowly. The hills behind the city shelter it from some storms, but they also squeeze extra rain out of wet winds. When the Mistral blows, the sky turns a deep blue, the air dries out, and the wind can be strong enough to make walking hard near the port. The card at the top of this page shows the live temperature, wind speed and direction, dampness, and pressure for Marseille right now.
+          Marseille weather is shaped by the sea, the hills, and the Mistral wind. The Mediterranean Sea keeps the winters mild, because the water holds warmth from the summer and gives it back slowly. The hills behind the city shelter it from some storms, but they also squeeze extra rain out of wet winds. When the Mistral blows, the sky turns a deep blue, the air dries out, and the wind can be strong enough to make walking hard near the port. The card at the top of this page shows the current temperature, wind speed and direction, dampness, and pressure for Marseille right now.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather in Marseille</h3>
@@ -324,7 +324,7 @@
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Marseille France Weather</h3>
         <p>
-          Marseille France weather is warmer and drier than the weather in the north of the country. Paris and the north get more cloud and more rain through the year, while Marseille gets more sun and longer dry spells. In the south of France, the sea and the hills make the weather local: one side of the city can be sunny while the other side catches a shower. That is why a live forecast for the exact spot matters more here than a broad regional outlook. This page uses the MET Norway model for the exact place where Marseille stands.
+          Marseille France weather is warmer and drier than the weather in the north of the country. Paris and the north get more cloud and more rain through the year, while Marseille gets more sun and longer dry spells. In the south of France, the sea and the hills make the weather local: one side of the city can be sunny while the other side catches a shower. That is why a forecast for the exact spot matters more here than a broad regional outlook. This page uses the MET Norway model for the exact place where Marseille stands.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Marseille France</h3>
@@ -344,12 +344,12 @@
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Marseille</h3>
         <p>
-          Weather Marseille data on this page is live, not a long-term average. The top card shows the present conditions, and the 7-day outlook below it shows the expected high and low for each day, with rain in millimetres. If you need more days, the 10-day forecast page gives ten full days with a short summary. All of the numbers come from the MET Norway model, which is run every hour. That means a change in the weather, like the start of a Mistral or the arrival of a storm, shows up here fast.
+          Weather Marseille data on this page is a forecast, not a long-term average. The top card shows the present conditions, and the 7-day outlook below it shows the expected high and low for each day, with rain in millimetres. If you need more days, the 10-day forecast page gives ten full days with a short summary. All of the numbers come from the MET Norway model, which is run every six hours. That means a change in the weather, like the start of a Mistral or the arrival of a storm, shows up here fast.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Marseille Weather Today</h3>
         <p>
-          For Marseille weather today, start with the card at the top of this page. It shows the live temperature, what it feels like when the wind blows, the dampness in the air, and how far you can see. The 7-day outlook below shows how today fits with the days around it. If the Mistral is blowing, the wind speed and direction on the card will show it at once. If rain is due, the outlook shows it in millimetres, so you can see how much is expected. For hour-by-hour detail, open the hourly page, which lists each hour of the day.
+          For Marseille weather today, start with the card at the top of this page. It shows the current temperature, what it feels like when the wind blows, the dampness in the air, and how far you can see. The 7-day outlook below shows how today fits with the days around it. If the Mistral is blowing, the wind speed and direction on the card will show it at once. If rain is due, the outlook shows it in millimetres, so you can see how much is expected. For hour-by-hour detail, open the hourly page, which lists each hour of the day.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Marseille Weather by Month</h3>
@@ -359,19 +359,19 @@
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Marseille Weather 10 Days</h3>
         <p>
-          The Marseille weather 10 days outlook is on the 10-day forecast page, linked from this page. It covers ten full days, with a high and a low, rain in millimetres, and average dampness for each day. The first three days are the most reliable. Days four to ten come from ensemble model projections, which are runs of the model with small changes, refreshed every hour. They are a good guide for planning a trip or a sailing day, but they are not a promise. For the days that are close, use the 7-day outlook on this page, which is the most solid view.
+          The Marseille weather 10 days outlook is on the 10-day forecast page, linked from this page. It covers ten full days, with a high and a low, rain in millimetres, and average dampness for each day. The first three days are the most reliable. Days four to ten come from forecast model projections, which are runs of the model with small changes, brought up to date every six hours. They are a good guide for planning a trip or a sailing day, but they are not a promise. For the days that are close, use the 7-day outlook on this page, which is the most solid view.
         </p>
 
         <h4 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Marseille Weather</h4>
 
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">What is the weather in Marseille today?</p>
-          <p>This page shows the live weather for Marseille, with the current temperature, wind speed and direction, dampness, and pressure, plus a 7-day outlook and a link to the 10-day forecast. The data comes from MET Norway and is updated every hour.</p>
+          <p>This page shows the current weather for Marseille, with the current temperature, wind speed and direction, dampness, and pressure, plus a 7-day outlook and a link to the 10-day forecast. The data comes from MET Norway and is brought up to date every six hours.</p>
         </div>
 
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">How accurate is the Marseille forecast?</p>
-          <p>Days 1 to 3 are generally the most reliable. Days 4 to 10 are ensemble model projections, which means the model is run more than once with small changes. They are a good guide for planning, and they are refreshed every hour.</p>
+          <p>Days 1 to 3 are generally the most reliable. Days 4 to 10 are forecast model projections, which means the model is run more than once with small changes. They are a good guide for planning, and they are brought up to date every six hours.</p>
         </div>
 
         <div style="margin-bottom: 14px;">
@@ -396,7 +396,7 @@
 
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where does the Marseille weather data come from?</p>
-          <p>The data comes from MET Norway, the weather service of Norway, which runs a world weather model. It is free to use, it is updated every hour, and it covers the exact spot where Marseille stands.</p>
+          <p>The data comes from MET Norway, the weather service of Norway, which runs a world weather model. It is free to use, it is brought up to date every six hours, and it covers the exact spot where Marseille stands.</p>
         </div>
 
         <div style="margin-bottom: 14px;">
@@ -480,7 +480,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">
-            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
+            Current meteorological forecasts and multi-day outlooks for countries and cities worldwide.
           </p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
@@ -515,7 +515,7 @@
         <div>
           <h4 class="footer-col-title">Worldwide Coverage</h4>
           <div class="footer-desc" style="font-size: 13px;">
-            Connecting cities worldwide to live meteorological telemetry.
+            Connecting cities worldwide to the latest MET Norway forecast data.
           </div>
 </div>
       </div>

@@ -133,7 +133,7 @@
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
       <h1 class="banner-title">Weather Delhi</h1>
-      <p class="banner-subtitle">Check the weather Delhi today — live temperature and 7-day outlook for Delhi, Delhi, India. See rain in Delhi, humidity, wind speed and air quality, powered by MET Norway.</p>
+      <p class="banner-subtitle">Check the weather Delhi today — temperature at the moment and 7-day outlook for Delhi, Delhi, India. See rain in Delhi, humidity, wind speed and air quality, powered by MET Norway.</p>
       <p class="banner-subtitle">Delhi • Delhi, India • Elevation: 214 m</p>
 
       <div class="banner-search-wrap">
@@ -158,7 +158,7 @@
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Delhi, India</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
+          <div class="updated-time">Connecting to MET Norway model data...</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
@@ -167,7 +167,7 @@
             </div>
             <div class="temp-badge">
               <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching live data...</span>
+              <span class="cond-label">Fetching model data...</span>
               <span class="feels-label">Feels like --°C</span>
             </div>
           </div>
@@ -190,7 +190,7 @@
     <div id="aqiContainer" style="margin-top: 24px;"></div>
 
     <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Live Weather Radar for Delhi">
+    <section class="radar-visual-card" aria-label="Weather Radar for Delhi">
       <div class="radar-card-header">
         <div style="display: flex; align-items: center; gap: 10px;">
           <span class="live-pulse-dot" aria-hidden="true"></span>
@@ -208,7 +208,7 @@
       </div>
 
       <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for Delhi" width="1200" height="340" loading="lazy">
+        <img src="/images/maps-radar.webp" alt="Doppler Weather Radar and Satellite Cloud Imagery for Delhi" width="1200" height="340" loading="lazy">
         <div class="radar-badge-active">
           <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
           <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
@@ -223,7 +223,7 @@
       <div class="radar-card-footer">
         <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Continuous real-time sweep • Live MET Norway location telemetry
+          Forecast updates from MET Norway • location forecast data
         </span>
         <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
           Explore Worldwide Radar Stations &rarr;
@@ -250,16 +250,16 @@
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Hourly Breakdown &amp; 10-Day Extended Projections</h3>
         <p>
-          Whether you are visiting India Gate, walking through the lanes of Old Delhi, or heading to the Red Fort, the hourly breakdown above is the view to check first. It tracks temperature, humidity, wind, and precipitation hour by hour, so you can spot the coolest part of the night, the warmest part of the afternoon, and any rain window in between. The 10-day outlook stretches that horizon further with ensemble model runs refreshed every hour.
+          Whether you are visiting India Gate, walking through the lanes of Old Delhi, or heading to the Red Fort, the hourly breakdown above is the view to check first. It tracks temperature, humidity, wind, and precipitation hour by hour, so you can spot the coolest part of the night, the warmest part of the afternoon, and any rain window in between. The 10-day outlook stretches that horizon further with forecast model runs updated every six hours.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Delhi Weather Tomorrow</h3>
         <p>
-          Whether you are visiting India Gate, walking through the lanes of Old Delhi, or heading to the Red Fort, tomorrow's forecast is already waiting in the 7-day strip on this page, with the full 10-day forecast on the 10-day page. It lists the expected high and low, how much rain may fall, the humidity, and the wind, all from the newest MET Norway model run. Because the model refreshes every hour, the figures for tomorrow keep updating as the day gets closer, so what you see in the morning is still accurate by evening.
+          Whether you are visiting India Gate, walking through the lanes of Old Delhi, or heading to the Red Fort, tomorrow's forecast is already waiting in the 7-day strip on this page, with the full 10-day forecast on the 10-day page. It lists the expected high and low, how much rain may fall, the humidity, and the wind, all from the newest MET Norway model run. Because the model updates every six hours, the figures for tomorrow keep updating as the day gets closer, so what you see in the morning is still accurate by evening.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Delhi Weather 10 Days — Extended Forecast</h3>
         <p>
-          Ten full days of forecast for Delhi are on this page, one row per day, each with a high and low temperature, expected rain in millimetres, average humidity, and a weather symbol. Days one to five are the most reliable; days six to ten come from ensemble runs that are recalculated every hour. Whether you are visiting India Gate, walking through the lanes of Old Delhi, or heading to the Red Fort, the summary line at the top of the 10-day view gives the whole period at a glance — the hottest day, the coldest night, the average humidity, and the total rain.
+          Ten full days of forecast for Delhi are on this page, one row per day, each with a high and low temperature, expected rain in millimetres, average humidity, and a weather symbol. Days one to five are the most reliable; days six to ten come from forecast model runs that are worked out again every six hours. Whether you are visiting India Gate, walking through the lanes of Old Delhi, or heading to the Red Fort, the summary line at the top of the 10-day view gives the whole period at a glance — the hottest day, the coldest night, the average humidity, and the total rain.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Delhi Weather Hourly</h3>
         <p>
@@ -275,28 +275,28 @@
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Delhi weather today — Current Conditions</h3>
         <p>
-          The current conditions card at the top of this page is the delhi weather today view: live temperature for Delhi, what it feels like, humidity, wind speed and direction, pressure, and visibility, all in one place. Whether you are visiting India Gate, walking through the lanes of Old Delhi, or heading to the Red Fort, the card's weather symbol and the four tiles below it — feels-like, humidity, wind, and UV index — tell you the present conditions at a glance, and the line underneath gives today's high and low. Every value comes from the MET Norway model for the exact coordinates of Delhi and refreshes on each page load.
+          The current conditions card at the top of this page is the delhi weather today view: temperature at the moment for Delhi, what it feels like, humidity, wind speed and direction, pressure, and visibility, all in one place. Whether you are visiting India Gate, walking through the lanes of Old Delhi, or heading to the Red Fort, the card's weather symbol and the four tiles below it — feels-like, humidity, wind, and UV index — tell you the present conditions at a glance, and the line underneath gives today's high and low. Every value comes from the MET Norway model for the exact coordinates of Delhi and refreshes on each page load.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Delhi Weather</h3>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Delhi weather today?</p>
-          <p>This page shows the live forecast for Delhi, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
+          <p>This page shows the current forecast for Delhi, with current conditions and a 7-day strip from the MET Norway model, updated every six hours. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather in delhi?</p>
-          <p>This page shows the live forecast for Delhi, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
+          <p>This page shows the current forecast for Delhi, with current conditions and a 7-day strip from the MET Norway model, updated every six hours. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Delhi weather forecast?</p>
-          <p>This page shows the live forecast for Delhi, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
+          <p>This page shows the current forecast for Delhi, with current conditions and a 7-day strip from the MET Norway model, updated every six hours. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather today delhi?</p>
-          <p>This page shows the live forecast for Delhi, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
+          <p>This page shows the current forecast for Delhi, with current conditions and a 7-day strip from the MET Norway model, updated every six hours. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Delhi weather tomorrow?</p>
-          <p>Tomorrow's forecast for Delhi is in the 7-day strip on this page, with the expected high and low, rain in millimetres, humidity, and wind. The full 10-day forecast is on the 10-day page, linked from the top menu. It updates every hour from the latest MET Norway model run.</p>
+          <p>Tomorrow's forecast for Delhi is in the 7-day strip on this page, with the expected high and low, rain in millimetres, humidity, and wind. The full 10-day forecast is on the 10-day page, linked from the top menu. It refreshes every six hours from the latest MET Norway model run.</p>
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Delhi weather hourly?</p>
@@ -425,7 +425,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">
-            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
+            Up-to-date meteorological forecasts and multi-day outlooks for countries and cities worldwide.
           </p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
@@ -460,7 +460,7 @@
         <div>
           <h4 class="footer-col-title">Worldwide Coverage</h4>
           <div class="footer-desc" style="font-size: 13px;">
-            Connecting millions of cities worldwide to live meteorological telemetry.
+            Connecting millions of cities worldwide to MET Norway forecast data.
           </div>
 </div>
       </div>

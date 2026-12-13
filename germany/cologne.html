@@ -61,7 +61,7 @@
             "name": "What is the weather like in Cologne today?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The card at the top of this page shows the live weather for Cologne, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. The values come from the MET Norway model for the exact spot of Cologne, and they refresh when the page loads."
+              "text": "The card at the top of this page shows the current weather for Cologne, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. The values come from the MET Norway model for the exact spot of Cologne, and they refresh when the page loads."
             }
           },
           {
@@ -69,7 +69,7 @@
             "name": "How good is the Cologne forecast for the next days?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from ensemble model runs that are refreshed every hour, so they show the likely trend rather than exact detail."
+              "text": "Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from forecast model runs that are brought up to date every six hours, so they show the likely trend rather than exact detail."
             }
           },
           {
@@ -117,7 +117,7 @@
             "name": "Where does the Cologne weather data come from?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The data comes from MET Norway and its Locationforecast model, which is refreshed every hour. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand."
+              "text": "The data comes from MET Norway and its Locationforecast model, which is brought up to date every six hours. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand."
             }
           }
         ]
@@ -203,7 +203,7 @@
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
       <h1 class="banner-title">Cologne Weather Tomorrow</h1>
-      <p class="banner-subtitle">Check Cologne weather today. See the live temperature, rain, humidity, and wind for Cologne, Germany, from MET Norway. The 7-day outlook is on this page, and the hourly and 10-day forecasts are one click away.</p>
+      <p class="banner-subtitle">Check Cologne weather today. See the current temperature, rain, humidity, and wind for Cologne, Germany, from MET Norway. The 7-day outlook is on this page, and the hourly and 10-day forecasts are one click away.</p>
       <p class="banner-subtitle">Cologne • Germany</p>
 
       <div class="banner-search-wrap">
@@ -228,7 +228,7 @@
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Cologne, Germany</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
+          <div class="updated-time">Connecting to MET Norway latest model data...</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
@@ -237,7 +237,7 @@
             </div>
             <div class="temp-badge">
               <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching live data...</span>
+              <span class="cond-label">Fetching the latest forecast data...</span>
               <span class="feels-label">Feels like --°C</span>
             </div>
           </div>
@@ -260,12 +260,12 @@
     <div id="aqiContainer" style="margin-top: 24px;"></div>
 
     <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Live Weather Radar for Cologne">
+    <section class="radar-visual-card" aria-label="Weather Radar for Cologne">
       <div class="radar-card-header">
         <div style="display: flex; align-items: center; gap: 10px;">
           <span class="live-pulse-dot" aria-hidden="true"></span>
           <div>
-            <p style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Live Doppler Weather Radar — Cologne</p>
+            <p style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Doppler Weather Radar — Cologne</p>
             <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Continuous satellite telemetry, precipitation reflectivity &amp; storm tracking</p>
           </div>
         </div>
@@ -278,7 +278,7 @@
       </div>
 
       <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for Cologne" width="1200" height="340" loading="lazy">
+        <img src="/images/maps-radar.webp" alt="Doppler Weather Radar and Satellite Cloud Imagery for Cologne" width="1200" height="340" loading="lazy">
         <div class="radar-badge-active">
           <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
           <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
@@ -293,7 +293,7 @@
       <div class="radar-card-footer">
         <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Continuous real-time sweep • Live MET Norway location telemetry
+          Updated forecast data • MET Norway location forecast
         </span>
         <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
           Explore Worldwide Radar Stations &rarr;
@@ -306,15 +306,15 @@
       <h2 class="seo-title">Weather Tomorrow Cologne</h2>
       <div class="seo-prose">
         <p>
-          Welcome to the weather report for <strong>Cologne</strong>, in North Rhine-Westphalia, Germany (Coordinates: 50.9384°N, 6.9600°E). Cologne sits on the Rhine River in the west of Germany, and its great cathedral rises over the old town by the water. The city is one of the oldest in Germany, and its river, bridges, and carnival are known far beyond the country. Cologne has an oceanic climate, which means mild winters, warm summers, and rain in every season. This page shows live data from the Norwegian Meteorological Institute (MET Norway), so the forecast here comes from fresh model data, not guesswork.
+          Welcome to the weather report for <strong>Cologne</strong>, in North Rhine-Westphalia, Germany (Coordinates: 50.9384°N, 6.9600°E). Cologne sits on the Rhine River in the west of Germany, and its great cathedral rises over the old town by the water. The city is one of the oldest in Germany, and its river, bridges, and carnival are known far beyond the country. Cologne has an oceanic climate, which means mild winters, warm summers, and rain in every season. This page shows forecast data from the Norwegian Meteorological Institute (MET Norway), so the forecast here comes from fresh model data, not guesswork.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Cologne Weather Today</h3>
         <p>
-          Cologne weather today is shown on the live card at the top of this page. It shows the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. In Cologne, the feels-like number matters on windy days, when air off the river can make mild temperatures feel cold. The card follows the MET Norway model for the exact spot of Cologne, and it refreshes each time the page loads.
+          Cologne weather today is shown on the conditions card at the top of this page. It shows the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. In Cologne, the feels-like number matters on windy days, when air off the river can make mild temperatures feel cold. The card follows the MET Norway model for the exact spot of Cologne, and it refreshes each time the page loads.
         </p>
         <p>
-          If you want to know the Cologne weather tomorrow, look at the 7-day strip below the live card. It shows each coming day with a high and a low, rain in millimetres, and a weather symbol. For the full ten days, the 10-day page extends the view, and the hourly page shows how each day rises and falls. All three views use the same model, so they agree with each other. Weather tomorrow Cologne is often mild and changeable, so check the hourly page for the driest hours.
+          If you want to know the Cologne weather tomorrow, look at the 7-day strip below the conditions card at the top. It shows each coming day with a high and a low, rain in millimetres, and a weather symbol. For the full ten days, the 10-day page extends the view, and the hourly page shows how each day rises and falls. All three views use the same model, so they agree with each other. Weather tomorrow Cologne is often mild and changeable, so check the hourly page for the driest hours.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather in Cologne in Winter</h3>
@@ -322,7 +322,7 @@
           Winter in Cologne is mild and damp, with rain on many days and grey skies that can last a while. Hard frost is rare, and snow falls only now and then, melting fast on the wet streets. The wind off the river can feel raw, most of all on the bridges. Days are short, but mild spells bring sun and soft air, and the Christmas markets fill the squares with lights and warmth.
         </p>
         <p>
-          A waterproof coat with a hood covers most winter days, with layers for the wind. The 7-day strip shows which days look wettest, and the hourly page shows when the rain should start and stop. If a storm is due, allow more time for travel, and watch for delays on trains. The live card shows wind speed and direction, so you can see when the weather is at its worst.
+          A waterproof coat with a hood covers most winter days, with layers for the wind. The 7-day strip shows which days look wettest, and the hourly page shows when the rain should start and stop. If a storm is due, allow more time for travel, and watch for delays on trains. The conditions card at the top shows wind speed and direction, so you can see when the weather is at its worst.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Cologne Weather in Summer</h3>
@@ -338,7 +338,7 @@
           Rain falls in every month in Cologne, with summer the wettest season in terms of heavy showers. Thunderstorms build on warm days, with heavy rain and lightning, then clear fast. The Rhine can rise after long rain, and fog can form over the river on calm, cold mornings. The forecast shows rain in millimetres, which is the amount the model expects.
         </p>
         <p>
-          Fog over the Rhine usually lifts by late morning, but it can linger on still winter days. The live card shows visibility, so you can see how thick the fog is. If you plan a river trip, the hourly page shows wind and rain hour by hour, which helps you pick the calmest time. On fine days, the river light is beautiful, with sun on the water and the cathedral reflected in the river.
+          Fog over the Rhine usually lifts by late morning, but it can linger on still winter days. The conditions card at the top shows visibility, so you can see how thick the fog is. If you plan a river trip, the hourly page shows wind and rain hour by hour, which helps you pick the calmest time. On fine days, the river light is beautiful, with sun on the water and the cathedral reflected in the river.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Cologne Weather in Spring and Autumn</h3>
@@ -362,7 +362,7 @@
           What you wear in Cologne should handle rain first, and cold second. A waterproof coat with a hood is the most useful item in every season. Layers work best: a warm top under a waterproof shell, so you can adjust as the day changes. In winter, add gloves and a hat for the river wind. In summer, light clothes plus a light waterproof jacket cover most days.
         </p>
         <p>
-          Shoes should handle wet streets, so firm soles with grip are better than smooth ones. The old town has cobbled streets, so flat shoes are more comfortable than heels. The live card shows wind, rain, and the feels-like temperature, so you can dress for the day before you leave. In every season, keep a small umbrella in your bag.
+          Shoes should handle wet streets, so firm soles with grip are better than smooth ones. The old town has cobbled streets, so flat shoes are more comfortable than heels. The conditions card at the top shows wind, rain, and the feels-like temperature, so you can dress for the day before you leave. In every season, keep a small umbrella in your bag.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Wind and Storms in Cologne</h3>
@@ -370,7 +370,7 @@
           Wind is a regular part of Cologne weather, because Atlantic air moves in from the west all year. Gusts are strongest in autumn and winter storms, and they can be felt most on the bridges over the Rhine. Thunderstorms are the main summer risk, with heavy rain, lightning, and sudden gusts. They usually pass fast, but they can flood low streets for a short time.
         </p>
         <p>
-          If a storm is due, stay indoors during lightning, and avoid the riverfront in high wind. The live card shows wind speed and pressure, and falling pressure often means a storm is near. The hourly page shows the stormiest hours, so you can plan around them. After a storm passes, the air often clears fast, with bright skies and a fresh breeze.
+          If a storm is due, stay indoors during lightning, and avoid the riverfront in high wind. The conditions card at the top shows wind speed and pressure, and falling pressure often means a storm is near. The hourly page shows the stormiest hours, so you can plan around them. After a storm passes, the air often clears fast, with bright skies and a fresh breeze.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Fog and Cloud in Cologne</h3>
@@ -383,18 +383,18 @@
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Forecast Cologne Germany</h3>
         <p>
-          The weather forecast Cologne Germany is built from the MET Norway Locationforecast model, refreshed every hour. The live card shows current conditions. The 7-day strip shows the week ahead. The 10-day page and the hourly page add detail, with daily summaries and hour-by-hour values. Rain is shown in millimetres, which is the amount the model expects. Weather symbols show sun, cloud, rain, and storms at a glance. Nothing on this page is typed in by hand, and no value is a guess. When a new model run arrives, the page shows it as soon as it loads.
+          The weather forecast Cologne Germany is built from the MET Norway Locationforecast model, brought up to date every six hours. The conditions card at the top shows current conditions. The 7-day strip shows the week ahead. The 10-day page and the hourly page add detail, with daily summaries and hour-by-hour values. Rain is shown in millimetres, which is the amount the model expects. Weather symbols show sun, cloud, rain, and storms at a glance. Nothing on this page is typed in by hand, and no value is a guess. When a new model run arrives, the page shows it as soon as it loads.
         </p>
 
         <h4 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Cologne Weather</h4>
 
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">What is the weather like in Cologne today?</p>
-          <p>The card at the top of this page shows the live weather for Cologne, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. The values come from the MET Norway model for the exact spot of Cologne, and they refresh when the page loads.</p>
+          <p>The card at the top of this page shows the current weather for Cologne, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. The values come from the MET Norway model for the exact spot of Cologne, and they refresh when the page loads.</p>
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">How good is the Cologne forecast for the next days?</p>
-          <p>Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from ensemble model runs that are refreshed every hour, so they show the likely trend rather than exact detail.</p>
+          <p>Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from forecast model runs that are brought up to date every six hours, so they show the likely trend rather than exact detail.</p>
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where can I see the 10-day forecast for Cologne?</p>
@@ -418,7 +418,7 @@
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where does the Cologne weather data come from?</p>
-          <p>The data comes from MET Norway and its Locationforecast model, which is refreshed every hour. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand.</p>
+          <p>The data comes from MET Norway and its Locationforecast model, which is brought up to date every six hours. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand.</p>
         </div>
 <!-- Internal Links to Other Major World Cities -->
         <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-color);">
@@ -497,7 +497,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">
-            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
+            Current meteorological forecasts and multi-day outlooks for countries and cities worldwide.
           </p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
@@ -532,7 +532,7 @@
         <div>
           <h4 class="footer-col-title">Worldwide Coverage</h4>
           <div class="footer-desc" style="font-size: 13px;">
-            Connecting cities worldwide to live meteorological telemetry.
+            Connecting cities worldwide to the latest MET Norway forecast data.
           </div>
 </div>
       </div>

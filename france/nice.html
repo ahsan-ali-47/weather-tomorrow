@@ -61,7 +61,7 @@
           "name": "What is the weather in Nice today?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This page shows the live weather for Nice, with the current temperature, wind, dampness, and pressure, plus a 7-day outlook and a link to the 10-day forecast. The data comes from MET Norway and is updated every hour."
+            "text": "This page shows the current weather for Nice, with the current temperature, wind, dampness, and pressure, plus a 7-day outlook and a link to the 10-day forecast. The data comes from MET Norway and is updated every six hours."
           }
         },
         {
@@ -69,7 +69,7 @@
           "name": "How accurate is the Nice forecast?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Days 1 to 3 are generally the most reliable. Days 4 to 10 are ensemble model projections, which means the model is run more than once with small changes. They are a good guide for planning, and they are refreshed every hour."
+            "text": "Days 1 to 3 are generally the most reliable. Days 4 to 10 are model projections, which means the model is run more than once with small changes. They are a good guide for planning, and they are refreshed every six hours."
           }
         },
         {
@@ -109,7 +109,7 @@
           "name": "Where does the Nice weather data come from?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The data comes from MET Norway, the weather service of Norway, which runs a world weather model. It is free to use, it is updated every hour, and it covers the exact spot where Nice stands."
+            "text": "The data comes from MET Norway, the weather service of Norway, which runs a world weather model. It is free to use, it is updated every six hours, and it covers the exact spot where Nice stands."
           }
         },
         {
@@ -203,7 +203,7 @@
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
       <h1 class="banner-title">Nice Weather</h1>
-      <p class="banner-subtitle">Check the weather in Nice today — live temperature, current conditions, the 7-day outlook, and the 10-day forecast for Nice, France. See rain in Nice, humidity and wind speed, powered by MET Norway.</p>
+      <p class="banner-subtitle">Check the weather in Nice today — current temperature, current conditions, the 7-day outlook, and the 10-day forecast for Nice, France. See rain in Nice, humidity and wind speed, powered by MET Norway.</p>
       <p class="banner-subtitle">Nice • France • Elevation: 10 m</p>
 
       <div class="banner-search-wrap">
@@ -228,7 +228,7 @@
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Nice, France</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
+          <div class="updated-time">Connecting to MET Norway forecast data...</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
@@ -237,7 +237,7 @@
             </div>
             <div class="temp-badge">
               <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching live data...</span>
+              <span class="cond-label">Fetching forecast data...</span>
               <span class="feels-label">Feels like --°C</span>
             </div>
           </div>
@@ -260,12 +260,12 @@
     <div id="aqiContainer" style="margin-top: 24px;"></div>
 
     <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Live Weather Radar for Nice">
+    <section class="radar-visual-card" aria-label="Weather Radar for Nice">
       <div class="radar-card-header">
         <div style="display: flex; align-items: center; gap: 10px;">
           <span class="live-pulse-dot" aria-hidden="true"></span>
           <div>
-            <p style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Live Doppler Weather Radar — Nice</p>
+            <p style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Doppler Weather Radar — Nice</p>
             <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Continuous satellite telemetry, precipitation reflectivity &amp; storm tracking</p>
           </div>
         </div>
@@ -278,7 +278,7 @@
       </div>
 
       <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for Nice" width="1200" height="340" loading="lazy">
+        <img src="/images/maps-radar.webp" alt="Doppler Weather Radar and Satellite Cloud Imagery for Nice" width="1200" height="340" loading="lazy">
         <div class="radar-badge-active">
           <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
           <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
@@ -293,7 +293,7 @@
       <div class="radar-card-footer">
         <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Continuous real-time sweep • Live MET Norway location telemetry
+          Regular forecast updates • MET Norway location forecast
         </span>
         <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
           Explore Worldwide Radar Stations &rarr;
@@ -306,7 +306,7 @@
       <h2 class="seo-title">Weather Forecast in Nice</h2>
       <div class="seo-prose">
         <p>
-          Welcome to the weather page for <strong>Nice</strong>, on the French Riviera, France (Coordinates: 43.7102°N, 7.2620°E; elevation: 10 m). Nice sits on a curved bay called the Bay of Angels, with the sea in front and green hills behind. A wide seaside walk, the Promenade des Anglais, runs along the shore, and the old town with its flower market sits at one end of the bay. The city is close to the border with Italy, and its mild climate has drawn visitors for a very long time. This page shows live weather data for the exact location of Nice, from the MET Norway weather model, updated every hour.
+          Welcome to the weather page for <strong>Nice</strong>, on the French Riviera, France (Coordinates: 43.7102°N, 7.2620°E; elevation: 10 m). Nice sits on a curved bay called the Bay of Angels, with the sea in front and green hills behind. A wide seaside walk, the Promenade des Anglais, runs along the shore, and the old town with its flower market sits at one end of the bay. The city is close to the border with Italy, and its mild climate has drawn visitors for a very long time. This page shows current weather data for the exact location of Nice, from the MET Norway weather model, updated every six hours.
         </p>
         <p>
           Nice has a mild Mediterranean climate. The sun shines on most days of the year, summers are warm, and winters are mild. The sea keeps the nights soft, and the hills behind the city shelter it from cold north winds. Rain falls mostly in the autumn and winter, often in short heavy showers, while the summer months stay dry. The Mistral wind can reach the city at times, but the hills break its force. The rest of this page explains each season in simple words, and shows how to use the 7-day outlook and the 10-day forecast.
@@ -314,12 +314,12 @@
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Nice Weather</h3>
         <p>
-          Nice weather is mild for most of the year, and that is why the city is famous as a place to enjoy the outdoors. The sea holds warmth through the autumn, so the air near the shore stays soft even when the hills turn cool. In the summer, the sun is strong, but a breeze from the sea keeps the seafront pleasant. In the winter, the days are often bright, and you can sit outside in the sun even in the cold months. The card at the top of this page shows the live temperature, wind, dampness, and pressure for Nice right now.
+          Nice weather is mild for most of the year, and that is why the city is famous as a place to enjoy the outdoors. The sea holds warmth through the autumn, so the air near the shore stays soft even when the hills turn cool. In the summer, the sun is strong, but a breeze from the sea keeps the seafront pleasant. In the winter, the days are often bright, and you can sit outside in the sun even in the cold months. The card at the top of this page shows the current temperature, wind, dampness, and pressure for Nice right now.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Nice France Weather</h3>
         <p>
-          Nice France weather is warmer and sunnier than the weather in the north of the country. The south of France gets more sun and less rain through the year, and Nice is one of the sunniest cities on the whole coast. The hills behind the city catch clouds at times, so a shower can fall on the hills while the seafront stays dry. In the autumn, storms from the sea can bring heavy rain in a short time, and the dry river beds can fill fast. A live forecast for the exact spot, like the one on this page, is the best way to know what is coming.
+          Nice France weather is warmer and sunnier than the weather in the north of the country. The south of France gets more sun and less rain through the year, and Nice is one of the sunniest cities on the whole coast. The hills behind the city catch clouds at times, so a shower can fall on the hills while the seafront stays dry. In the autumn, storms from the sea can bring heavy rain in a short time, and the dry river beds can fill fast. A forecast for the exact spot, like the one on this page, is the best way to know what is coming.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Nice France</h3>
@@ -339,7 +339,7 @@
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Nice</h3>
         <p>
-          Weather Nice data on this page is live, not a long-term average. The top card shows the present conditions, and the 7-day outlook below it shows the expected high and low for each day, with rain in millimetres. If you need more days, the 10-day forecast page gives ten full days with a short summary. All of the numbers come from the MET Norway model, which is run every hour. That means a change in the weather, like a storm coming in from the sea, shows up here fast, often before you can see it in the sky.
+          Weather Nice data on this page is a forecast, not a long-term average. The top card shows the present conditions, and the 7-day outlook below it shows the expected high and low for each day, with rain in millimetres. If you need more days, the 10-day forecast page gives ten full days with a short summary. All of the numbers come from the MET Norway model, which is run every six hours. That means a change in the weather, like a storm coming in from the sea, shows up here fast, often before you can see it in the sky.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Nice France Weather by Month</h3>
@@ -349,29 +349,29 @@
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">10 Day Weather for Nice France</h3>
         <p>
-          The 10 day weather for Nice France is on the 10-day forecast page, linked from this page. It covers ten full days, with a high and a low, rain in millimetres, and average dampness for each day. The first three days are the most reliable. Days four to ten come from ensemble model projections, which are runs of the model with small changes, refreshed every hour. They are a good guide for planning a beach day or a trip, but they are not a promise. For the days that are close, use the 7-day outlook on this page, which is the most solid view.
+          The 10 day weather for Nice France is on the 10-day forecast page, linked from this page. It covers ten full days, with a high and a low, rain in millimetres, and average dampness for each day. The first three days are the most reliable. Days four to ten come from model projections, which are runs of the model with small changes, refreshed every six hours. They are a good guide for planning a beach day or a trip, but they are not a promise. For the days that are close, use the 7-day outlook on this page, which is the most solid view.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather in Nice France 10 Day Forecast</h3>
         <p>
-          The weather in Nice France 10 day forecast gives you the whole ten-day picture in one place. A short summary at the top shows the warmest day, the coolest day, the average dampness, and the total rain for the period. Each day has its own weather sign, so you can spot the sunny days and the wet days at a glance. The forecast is refreshed every hour from the newest MET Norway model run. If you are planning a wedding, a boat trip, or a long walk on the seafront, check the 10-day view first, then check the 7-day outlook again as the day gets near.
+          The weather in Nice France 10 day forecast gives you the whole ten-day picture in one place. A short summary at the top shows the warmest day, the coolest day, the average dampness, and the total rain for the period. Each day has its own weather sign, so you can spot the sunny days and the wet days at a glance. The forecast is refreshed every six hours from the newest MET Norway model run. If you are planning a wedding, a boat trip, or a long walk on the seafront, check the 10-day view first, then check the 7-day outlook again as the day gets near.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Report Nice France</h3>
         <p>
-          The weather report Nice France on this page is built from live model data. The top card shows the present conditions for Nice right now. The 7-day outlook below it shows each coming day with a high, a low, a weather sign, and rain in millimetres. For a longer view, the 10-day forecast page adds three more days. The report is refreshed every time the MET Norway model runs, which is every hour. That means the report you read in the morning is already the newest one for that day, and a storm moving in from the sea will show up here early.
+          The weather report Nice France on this page is built from forecast model data. The top card shows the present conditions for Nice right now. The 7-day outlook below it shows each coming day with a high, a low, a weather sign, and rain in millimetres. For a longer view, the 10-day forecast page adds three more days. The report is refreshed every time the MET Norway model runs, which is every six hours. That means the report you read in the morning is already the newest one for that day, and a storm moving in from the sea will show up here early.
         </p>
 
         <h4 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Nice Weather</h4>
 
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">What is the weather in Nice today?</p>
-          <p>This page shows the live weather for Nice, with the current temperature, wind, dampness, and pressure, plus a 7-day outlook and a link to the 10-day forecast. The data comes from MET Norway and is updated every hour.</p>
+          <p>This page shows the current weather for Nice, with the current temperature, wind, dampness, and pressure, plus a 7-day outlook and a link to the 10-day forecast. The data comes from MET Norway and is updated every six hours.</p>
         </div>
 
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">How accurate is the Nice forecast?</p>
-          <p>Days 1 to 3 are generally the most reliable. Days 4 to 10 are ensemble model projections, which means the model is run more than once with small changes. They are a good guide for planning, and they are refreshed every hour.</p>
+          <p>Days 1 to 3 are generally the most reliable. Days 4 to 10 are model projections, which means the model is run more than once with small changes. They are a good guide for planning, and they are refreshed every six hours.</p>
         </div>
 
         <div style="margin-bottom: 14px;">
@@ -396,7 +396,7 @@
 
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where does the Nice weather data come from?</p>
-          <p>The data comes from MET Norway, the weather service of Norway, which runs a world weather model. It is free to use, it is updated every hour, and it covers the exact spot where Nice stands.</p>
+          <p>The data comes from MET Norway, the weather service of Norway, which runs a world weather model. It is free to use, it is updated every six hours, and it covers the exact spot where Nice stands.</p>
         </div>
 
         <div style="margin-bottom: 14px;">
@@ -480,7 +480,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">
-            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
+            Accurate, up-to-date meteorological forecasts and multi-day outlooks for countries and cities worldwide.
           </p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
@@ -515,7 +515,7 @@
         <div>
           <h4 class="footer-col-title">Worldwide Coverage</h4>
           <div class="footer-desc" style="font-size: 13px;">
-            Connecting cities worldwide to live meteorological telemetry.
+            Connecting cities worldwide to forecast data from MET Norway.
           </div>
 </div>
       </div>
