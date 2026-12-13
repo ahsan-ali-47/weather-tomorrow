@@ -61,7 +61,7 @@
             "name": "What is the weather like in Perth today?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The card at the top of this page shows the live weather for Perth, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. Watch the wind, because the afternoon sea breeze can change the feel of the day fast."
+              "text": "The card at the top of this page shows the current weather for Perth, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. Watch the wind, because the afternoon sea breeze can change the feel of the day fast."
             }
           },
           {
@@ -69,7 +69,7 @@
             "name": "How good is the Perth forecast for the next days?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from ensemble model runs that are refreshed every hour, so they show the likely trend rather than exact detail."
+              "text": "Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from model runs that are refreshed every six hours, so they show the likely trend rather than exact detail."
             }
           },
           {
@@ -117,7 +117,7 @@
             "name": "Where does the Perth weather data come from?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The data comes from MET Norway and its Locationforecast model, which is refreshed every hour. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand."
+              "text": "The data comes from MET Norway and its Locationforecast model, which is refreshed every six hours. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand."
             }
           }
         ]
@@ -203,7 +203,7 @@
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
       <h1 class="banner-title">Perth Weather</h1>
-      <p class="banner-subtitle">Check Perth weather today. See the live temperature, rain, humidity, and wind for Perth, Australia, from MET Norway. The 7-day outlook is on this page, and the hourly and 10-day forecasts are one click away.</p>
+      <p class="banner-subtitle">Check Perth weather today. See the current temperature, rain, humidity, and wind for Perth, Australia, from MET Norway. The 7-day outlook is on this page, and the hourly and 10-day forecasts are one click away.</p>
       <p class="banner-subtitle">Perth • Australia • Elevation: 20 m</p>
 
       <div class="banner-search-wrap">
@@ -228,7 +228,7 @@
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Perth, Australia</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
+          <div class="updated-time">Connecting to MET Norway forecast data...</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
@@ -237,7 +237,7 @@
             </div>
             <div class="temp-badge">
               <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching live data...</span>
+              <span class="cond-label">Fetching forecast data...</span>
               <span class="feels-label">Feels like --°C</span>
             </div>
           </div>
@@ -260,12 +260,12 @@
     <div id="aqiContainer" style="margin-top: 24px;"></div>
 
     <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Live Weather Radar for Perth">
+    <section class="radar-visual-card" aria-label="Weather Radar for Perth">
       <div class="radar-card-header">
         <div style="display: flex; align-items: center; gap: 10px;">
           <span class="live-pulse-dot" aria-hidden="true"></span>
           <div>
-            <p style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Live Doppler Weather Radar — Perth</p>
+            <p style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Doppler Weather Radar — Perth</p>
             <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Continuous satellite telemetry, precipitation reflectivity &amp; storm tracking</p>
           </div>
         </div>
@@ -278,7 +278,7 @@
       </div>
 
       <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for Perth" width="1200" height="340" loading="lazy">
+        <img src="/images/maps-radar.webp" alt="Doppler Weather Radar and Satellite Cloud Imagery for Perth" width="1200" height="340" loading="lazy">
         <div class="radar-badge-active">
           <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
           <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
@@ -293,7 +293,7 @@
       <div class="radar-card-footer">
         <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Continuous real-time sweep • Live MET Norway location telemetry
+          Regular forecast updates • MET Norway location forecast
         </span>
         <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
           Explore Worldwide Radar Stations &rarr;
@@ -306,7 +306,7 @@
       <h2 class="seo-title">Australian Perth Weather</h2>
       <div class="seo-prose">
         <p>
-          Welcome to the weather report for <strong>Perth</strong>, in Western Australia, Australia (Coordinates: 31.9505°S, 115.8605°E; approximate elevation: 20 m). Perth sits on the Swan River, a short way from the Indian Ocean, with the port of Fremantle at the river mouth and Kings Park on a hill above the city. It is one of the most remote large cities in the world, closer to Southeast Asia than to Sydney. Perth has a Mediterranean climate, which means hot, dry summers and mild, wet winters. The ocean and the river shape the weather, with a famous afternoon sea breeze that cools the city on hot days. This page shows live data from the Norwegian Meteorological Institute (<a href="https://www.met.no/" rel="noopener">MET Norway</a>), so the forecast here comes from fresh model data, not guesswork.
+          Welcome to the weather report for <strong>Perth</strong>, in Western Australia, Australia (Coordinates: 31.9505°S, 115.8605°E; approximate elevation: 20 m). Perth sits on the Swan River, a short way from the Indian Ocean, with the port of Fremantle at the river mouth and Kings Park on a hill above the city. It is one of the most remote large cities in the world, closer to Southeast Asia than to Sydney. Perth has a Mediterranean climate, which means hot, dry summers and mild, wet winters. The ocean and the river shape the weather, with a famous afternoon sea breeze that cools the city on hot days. This page shows forecast data from the Norwegian Meteorological Institute (<a href="https://www.met.no/" rel="noopener">MET Norway</a>), so the forecast here comes from fresh model data, not guesswork.
         </p>
 
         <p>
@@ -315,7 +315,7 @@
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Perth Oz Weather</h3>
         <p>
-          Perth Oz weather is ruled by the sea breeze, known as the Fremantle Doctor. On hot days, cool air flows in from the Indian Ocean in the afternoon and drops the temperature fast, most of all near the coast and the river. Mornings can be still and hot, then the breeze arrives and the city breathes again. Oz is a short, fond name for Australia, and Perth is its sunniest large city, with clear skies on most days of the year. The live card at the top of this page follows the breeze hour by hour, with wind speed and direction from the MET Norway model for the exact spot of Perth.
+          Perth Oz weather is ruled by the sea breeze, known as the Fremantle Doctor. On hot days, cool air flows in from the Indian Ocean in the afternoon and drops the temperature fast, most of all near the coast and the river. Mornings can be still and hot, then the breeze arrives and the city breathes again. Oz is a short, fond name for Australia, and Perth is its sunniest large city, with clear skies on most days of the year. The card at the top of this page follows the breeze hour by hour, with wind speed and direction from the MET Norway model for the exact spot of Perth.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Perth W A Weather</h3>
         <p>
@@ -327,11 +327,11 @@
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Perth Weather Perth</h3>
         <p>
-          Perth weather Perth on this page starts with the live card at the top. It shows the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. Below the card, the 7-day strip shows each coming day with a high and a low, rain in millimetres, and a weather symbol. The strip is the fast way to plan the week. For more detail, the 10-day page extends the view, and the hourly page shows how each day rises and falls. All three views use the same MET Norway model, so they agree with each other, and the data refreshes every hour.
+          Perth weather Perth on this page starts with the card at the top. It shows the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. Below the card, the 7-day strip shows each coming day with a high and a low, rain in millimetres, and a weather symbol. The strip is the fast way to plan the week. For more detail, the 10-day page extends the view, and the hourly page shows how each day rises and falls. All three views use the same MET Norway model, so they agree with each other, and the data refreshes every six hours.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Perth Weather Weather</h3>
         <p>
-          Perth weather weather for the next ten days lives on the 10-day page, one click from here. It shows a daily high and low, rain in millimetres, average humidity, and a weather symbol for each day, plus a short summary of the whole period. Days one to three are the most reliable. Days four to ten come from ensemble model runs, which show a range of likely outcomes, and they are refreshed every hour. Use the 10-day view to plan a trip or a week of work, and the 7-day strip on this page for the days just ahead. In summer, watch for heat build-up, and in winter, watch for rain fronts.
+          Perth weather for the next ten days lives on the 10-day page, one click from here. It shows a daily high and low, rain in millimetres, average humidity, and a weather symbol for each day, plus a short summary of the whole period. Days one to three are the most reliable. Days four to ten come from model runs, which show a range of likely outcomes, and they are refreshed every six hours. Use the 10-day view to plan a trip or a week of work, and the 7-day strip on this page for the days just ahead. In summer, watch for heat build-up, and in winter, watch for rain fronts.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Perth West Australia Weather</h3>
         <p>
@@ -351,18 +351,18 @@
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Western Australia Perth Weather</h3>
         <p>
-          Western Australia Perth weather across the year runs from hot, dry summers to mild, wet winters, with two fine seasons in between. Spring is fresh and full of flowers. Autumn is warm and settled. The best weather for most visitors comes in spring and autumn, when days are mild and the air is clear. Summer suits beaches and the river, for people who love heat. Winter suits green parks and city walks. Whatever the season, the forecast on this page, the 10-day page, and the hourly page give the same live picture, refreshed every hour from MET Norway.
+          Western Australia Perth weather across the year runs from hot, dry summers to mild, wet winters, with two fine seasons in between. Spring is fresh and full of flowers. Autumn is warm and settled. The best weather for most visitors comes in spring and autumn, when days are mild and the air is clear. Summer suits beaches and the river, for people who love heat. Winter suits green parks and city walks. Whatever the season, the forecast on this page, the 10-day page, and the hourly page give the same forecast picture, refreshed every six hours from MET Norway.
         </p>
 
         <h4 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Perth Weather</h4>
 
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">What is the weather like in Perth today?</p>
-          <p>The card at the top of this page shows the live weather for Perth, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. Watch the wind, because the afternoon sea breeze can change the feel of the day fast.</p>
+          <p>The card at the top of this page shows the current weather for Perth, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. Watch the wind, because the afternoon sea breeze can change the feel of the day fast.</p>
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">How good is the Perth forecast for the next days?</p>
-          <p>Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from ensemble model runs that are refreshed every hour, so they show the likely trend rather than exact detail.</p>
+          <p>Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from model runs that are refreshed every six hours, so they show the likely trend rather than exact detail.</p>
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where can I see the 10-day forecast for Perth?</p>
@@ -386,7 +386,7 @@
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where does the Perth weather data come from?</p>
-          <p>The data comes from MET Norway and its Locationforecast model, which is refreshed every hour. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand.</p>
+          <p>The data comes from MET Norway and its Locationforecast model, which is refreshed every six hours. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand.</p>
         </div>
 <!-- Internal Links to Other Major World Cities -->
         <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-color);">
@@ -465,7 +465,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">
-            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
+            Accurate, up-to-date meteorological forecasts and multi-day outlooks for countries and cities worldwide.
           </p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
@@ -500,7 +500,7 @@
         <div>
           <h4 class="footer-col-title">Worldwide Coverage</h4>
           <div class="footer-desc" style="font-size: 13px;">
-            Connecting cities worldwide to live meteorological telemetry.
+            Connecting cities worldwide to forecast data from MET Norway.
           </div>
 </div>
       </div>

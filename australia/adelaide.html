@@ -61,7 +61,7 @@
             "name": "What is the weather like in Adelaide today?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The card at the top of this page shows the live weather for Adelaide, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. Watch the wind, because the afternoon sea breeze can change the feel of the day fast."
+              "text": "The card at the top of this page shows the current weather for Adelaide, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. Watch the wind, because the afternoon sea breeze can change the feel of the day fast."
             }
           },
           {
@@ -69,7 +69,7 @@
             "name": "How good is the Adelaide forecast for the next days?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from ensemble model runs that are refreshed every hour, so they show the likely trend rather than exact detail."
+              "text": "Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from model runs that are refreshed every six hours, so they show the likely trend rather than exact detail."
             }
           },
           {
@@ -117,7 +117,7 @@
             "name": "Where does the Adelaide weather data come from?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The data comes from MET Norway and its Locationforecast model, which is refreshed every hour. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand."
+              "text": "The data comes from MET Norway and its Locationforecast model, which is refreshed every six hours. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand."
             }
           }
         ]
@@ -203,7 +203,7 @@
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
       <h1 class="banner-title">Adelaide Weather</h1>
-      <p class="banner-subtitle">Check Adelaide weather today. See the live temperature, rain, humidity, and wind for Adelaide, Australia, from MET Norway. The 7-day outlook is on this page, and the hourly and 10-day forecasts are one click away.</p>
+      <p class="banner-subtitle">Check Adelaide weather today. See the current temperature, rain, humidity, and wind for Adelaide, Australia, from MET Norway. The 7-day outlook is on this page, and the hourly and 10-day forecasts are one click away.</p>
       <p class="banner-subtitle">Adelaide • Australia</p>
 
       <div class="banner-search-wrap">
@@ -228,7 +228,7 @@
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Adelaide, Australia</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
+          <div class="updated-time">Connecting to MET Norway forecast data...</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
@@ -237,7 +237,7 @@
             </div>
             <div class="temp-badge">
               <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching live data...</span>
+              <span class="cond-label">Fetching forecast data...</span>
               <span class="feels-label">Feels like --°C</span>
             </div>
           </div>
@@ -260,12 +260,12 @@
     <div id="aqiContainer" style="margin-top: 24px;"></div>
 
     <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Live Weather Radar for Adelaide">
+    <section class="radar-visual-card" aria-label="Weather Radar for Adelaide">
       <div class="radar-card-header">
         <div style="display: flex; align-items: center; gap: 10px;">
           <span class="live-pulse-dot" aria-hidden="true"></span>
           <div>
-            <p style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Live Doppler Weather Radar — Adelaide</p>
+            <p style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Doppler Weather Radar — Adelaide</p>
             <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Continuous satellite telemetry, precipitation reflectivity &amp; storm tracking</p>
           </div>
         </div>
@@ -278,7 +278,7 @@
       </div>
 
       <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for Adelaide" width="1200" height="340" loading="lazy">
+        <img src="/images/maps-radar.webp" alt="Doppler Weather Radar and Satellite Cloud Imagery for Adelaide" width="1200" height="340" loading="lazy">
         <div class="radar-badge-active">
           <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
           <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
@@ -293,7 +293,7 @@
       <div class="radar-card-footer">
         <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Continuous real-time sweep • Live MET Norway location telemetry
+          Regular forecast updates • MET Norway location forecast
         </span>
         <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
           Explore Worldwide Radar Stations &rarr;
@@ -306,20 +306,20 @@
       <h2 class="seo-title">Adelaide City Weather</h2>
       <div class="seo-prose">
         <p>
-          Welcome to the weather report for <strong>Adelaide</strong>, in South Australia, Australia (Coordinates: 34.9282°S, 138.5999°E). Adelaide sits on a coastal plain between the Gulf St Vincent and the Mount Lofty Ranges, with parklands ringing the city center and the sea a short drive west. It is the capital of South Australia, a city of wide streets, gardens, and festivals. Adelaide has a Mediterranean climate, which means hot, dry summers and cool, wet winters. The gulf and the hills shape the weather, with sea breezes in summer and rain fronts in winter. This page shows live data from the Norwegian Meteorological Institute (MET Norway), so the forecast here comes from fresh model data, not guesswork.
+          Welcome to the weather report for <strong>Adelaide</strong>, in South Australia, Australia (Coordinates: 34.9282°S, 138.5999°E). Adelaide sits on a coastal plain between the Gulf St Vincent and the Mount Lofty Ranges, with parklands ringing the city center and the sea a short drive west. It is the capital of South Australia, a city of wide streets, gardens, and festivals. Adelaide has a Mediterranean climate, which means hot, dry summers and cool, wet winters. The gulf and the hills shape the weather, with sea breezes in summer and rain fronts in winter. This page shows forecast data from the Norwegian Meteorological Institute (MET Norway), so the forecast here comes from fresh model data, not guesswork.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Sa Adelaide Weather</h3>
         <p>
-          Sa Adelaide weather is coastal weather with hills close by. Sa is short for South Australia, the state where Adelaide sits. In summer, the sea breeze cools the city in the afternoon, most of all near the coast. In winter, cold fronts sweep in from the ocean and bring rain, and the hills catch extra rain while the plain stays drier. The Mount Lofty Ranges shelter the city from some easterly winds, but hot air from the interior can still reach Adelaide on summer days. The live card at the top of this page follows all of this hour by hour, with values from the MET Norway model for the exact spot of Adelaide.
+          Sa Adelaide weather is coastal weather with hills close by. Sa is short for South Australia, the state where Adelaide sits. In summer, the sea breeze cools the city in the afternoon, most of all near the coast. In winter, cold fronts sweep in from the ocean and bring rain, and the hills catch extra rain while the plain stays drier. The Mount Lofty Ranges shelter the city from some easterly winds, but hot air from the interior can still reach Adelaide on summer days. The card at the top of this page follows all of this hour by hour, with values from the MET Norway model for the exact spot of Adelaide.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Sa Weather Adelaide</h3>
         <p>
-          Sa weather Adelaide on this page starts with the live card at the top. It shows the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. In summer, the feels-like number matters, because dry heat and wind can make the air feel hotter than the temperature alone. Below the card, the 7-day strip shows each coming day with a high and a low, rain in millimetres, and a weather symbol. For more detail, the 10-day page extends the view, and the hourly page shows how each day rises and falls. All three views use the same model, so they agree with each other.
+          Sa weather Adelaide on this page starts with the card at the top. It shows the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. In summer, the feels-like number matters, because dry heat and wind can make the air feel hotter than the temperature alone. Below the card, the 7-day strip shows each coming day with a high and a low, rain in millimetres, and a weather symbol. For more detail, the 10-day page extends the view, and the hourly page shows how each day rises and falls. All three views use the same model, so they agree with each other.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Forecast Adelaide Sa</h3>
         <p>
-          The weather forecast Adelaide Sa for the next ten days lives on the 10-day page, one click from here. It shows a daily high and low, rain in millimetres, average humidity, and a weather symbol for each day, plus a short summary of the whole period. Days one to three are the most reliable. Days four to ten come from ensemble model runs, which show a range of likely outcomes, and they are refreshed every hour. Use the 10-day view to plan a trip or a week of work, and the 7-day strip on this page for the days just ahead. In summer, watch for heat build-up, and in winter, watch for rain fronts.
+          The weather forecast Adelaide Sa for the next ten days lives on the 10-day page, one click from here. It shows a daily high and low, rain in millimetres, average humidity, and a weather symbol for each day, plus a short summary of the whole period. Days one to three are the most reliable. Days four to ten come from model runs, which show a range of likely outcomes, and they are refreshed every six hours. Use the 10-day view to plan a trip or a week of work, and the 7-day strip on this page for the days just ahead. In summer, watch for heat build-up, and in winter, watch for rain fronts.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">South Australia Adelaide Weather</h3>
         <p>
@@ -331,7 +331,7 @@
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Report Adelaide</h3>
         <p>
-          The weather report Adelaide on this page is built from the MET Norway Locationforecast model, refreshed every hour. The live card shows current conditions. The 7-day strip shows the week ahead. The 10-day page and the hourly page add detail, with daily summaries and hour-by-hour values. Rain is shown in millimetres, which is the amount the model expects. Weather symbols show sun, cloud, rain, and wind at a glance. Nothing on this page is typed in by hand, and no value is a guess. When a new model run arrives, the page shows it as soon as it loads.
+          The weather report Adelaide on this page is built from the MET Norway Locationforecast model, refreshed every six hours. The card at the top shows current conditions. The 7-day strip shows the week ahead. The 10-day page and the hourly page add detail, with daily summaries and hour-by-hour values. Rain is shown in millimetres, which is the amount the model expects. Weather symbols show sun, cloud, rain, and wind at a glance. Nothing on this page is typed in by hand, and no value is a guess. When a new model run arrives, the page shows it as soon as it loads.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather South Australia Adelaide</h3>
         <p>
@@ -347,18 +347,18 @@
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Forecast In Adelaide</h3>
         <p>
-          The weather forecast in Adelaide is built from the MET Norway Locationforecast model, refreshed every hour. The live card shows current conditions. The 7-day strip shows the week ahead. The 10-day page and the hourly page add detail, with daily summaries and hour-by-hour values. Rain is shown in millimetres. Weather symbols show sun, cloud, rain, and storms at a glance. Nothing on this page is typed in by hand, and no value is a guess. When a new model run arrives, the page shows it as soon as it loads, so the forecast stays current through every season.
+          The weather forecast in Adelaide is built from the MET Norway Locationforecast model, refreshed every six hours. The card at the top shows current conditions. The 7-day strip shows the week ahead. The 10-day page and the hourly page add detail, with daily summaries and hour-by-hour values. Rain is shown in millimetres. Weather symbols show sun, cloud, rain, and storms at a glance. Nothing on this page is typed in by hand, and no value is a guess. When a new model run arrives, the page shows it as soon as it loads, so the forecast stays current through every season.
         </p>
 
         <h4 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Adelaide Weather</h4>
 
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">What is the weather like in Adelaide today?</p>
-          <p>The card at the top of this page shows the live weather for Adelaide, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. Watch the wind, because the afternoon sea breeze can change the feel of the day fast.</p>
+          <p>The card at the top of this page shows the current weather for Adelaide, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. Watch the wind, because the afternoon sea breeze can change the feel of the day fast.</p>
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">How good is the Adelaide forecast for the next days?</p>
-          <p>Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from ensemble model runs that are refreshed every hour, so they show the likely trend rather than exact detail.</p>
+          <p>Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from model runs that are refreshed every six hours, so they show the likely trend rather than exact detail.</p>
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where can I see the 10-day forecast for Adelaide?</p>
@@ -382,7 +382,7 @@
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where does the Adelaide weather data come from?</p>
-          <p>The data comes from MET Norway and its Locationforecast model, which is refreshed every hour. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand.</p>
+          <p>The data comes from MET Norway and its Locationforecast model, which is refreshed every six hours. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand.</p>
         </div>
 <!-- Internal Links to Other Major World Cities -->
         <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-color);">
@@ -461,7 +461,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">
-            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
+            Accurate, up-to-date meteorological forecasts and multi-day outlooks for countries and cities worldwide.
           </p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
@@ -496,7 +496,7 @@
         <div>
           <h4 class="footer-col-title">Worldwide Coverage</h4>
           <div class="footer-desc" style="font-size: 13px;">
-            Connecting cities worldwide to live meteorological telemetry.
+            Connecting cities worldwide to forecast data from MET Norway.
           </div>
 </div>
       </div>

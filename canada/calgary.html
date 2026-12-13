@@ -133,7 +133,7 @@
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
       <h1 class="banner-title">Weather Calgary</h1>
-      <p class="banner-subtitle">Check the weather Calgary today — live temperature and 7-day outlook for Calgary, Alberta, Canada. See rain in Calgary, humidity and wind speed, powered by MET Norway.</p>
+      <p class="banner-subtitle">Check the weather Calgary today — temperature at the moment and 7-day outlook for Calgary, Alberta, Canada. See rain in Calgary, humidity and wind speed, powered by MET Norway.</p>
       <p class="banner-subtitle">Calgary • Alberta, Canada • Elevation: 1,045 m</p>
 
       <div class="banner-search-wrap">
@@ -158,7 +158,7 @@
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Calgary, Canada</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
+          <div class="updated-time">Connecting to MET Norway model data...</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
@@ -167,7 +167,7 @@
             </div>
             <div class="temp-badge">
               <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching live data...</span>
+              <span class="cond-label">Fetching model data...</span>
               <span class="feels-label">Feels like --°C</span>
             </div>
           </div>
@@ -190,7 +190,7 @@
     <div id="aqiContainer" style="margin-top: 24px;"></div>
 
     <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Live Weather Radar for Calgary">
+    <section class="radar-visual-card" aria-label="Weather Radar for Calgary">
       <div class="radar-card-header">
         <div style="display: flex; align-items: center; gap: 10px;">
           <span class="live-pulse-dot" aria-hidden="true"></span>
@@ -208,7 +208,7 @@
       </div>
 
       <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for Calgary" width="1200" height="340" loading="lazy">
+        <img src="/images/maps-radar.webp" alt="Doppler Weather Radar and Satellite Cloud Imagery for Calgary" width="1200" height="340" loading="lazy">
         <div class="radar-badge-active">
           <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
           <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
@@ -223,7 +223,7 @@
       <div class="radar-card-footer">
         <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Continuous real-time sweep • Live MET Norway location telemetry
+          Forecast updates from MET Norway • location forecast data
         </span>
         <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
           Explore Worldwide Radar Stations &rarr;
@@ -249,17 +249,17 @@
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Hourly Breakdown &amp; 10-Day Extended Projections</h3>
         <p>
-          To plan daily outdoor schedules, travel, or logistics in Calgary, consult the hourly page, linked from the top menu. Temperatures follow a clear diurnal cycle, cooling between midnight and dawn before climbing after sunrise, and the hourly view shows exactly when rain is expected. The 10-day forecast extends your planning horizon with ensemble forecasts that track frontal transitions. Whether you are walking along Stephen Avenue, crossing the Bow River, or heading to the Stampede grounds, the hourly curve is the fastest way to see how the day will unfold.
+          To plan daily outdoor schedules, travel, or logistics in Calgary, consult the hourly page, linked from the top menu. Temperatures follow a clear diurnal cycle, cooling between midnight and dawn before climbing after sunrise, and the hourly view shows exactly when rain is expected. The 10-day forecast extends your planning horizon with model forecasts that track frontal transitions. Whether you are walking along Stephen Avenue, crossing the Bow River, or heading to the Stampede grounds, the hourly curve is the fastest way to see how the day will unfold.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Calgary Weather Tomorrow</h3>
         <p>
-          For Calgary weather tomorrow, this page shows tomorrow's forecast for Calgary as soon as the latest MET Norway model run is available. The 10-day page includes tomorrow's expected high and low temperatures, rain in millimetres, humidity, and wind, so you can plan the next day without guessing. The forecast is recalculated every hour from fresh model data, which means the numbers you see for tomorrow stay current as the day approaches.
+          For Calgary weather tomorrow, this page shows tomorrow's forecast for Calgary as soon as the latest MET Norway model run is available. The 10-day page includes tomorrow's expected high and low temperatures, rain in millimetres, humidity, and wind, so you can plan the next day without guessing. The forecast is worked out again every six hours from fresh model data, which means the numbers you see for tomorrow stay current as the day approaches.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Calgary Weather 10 Days — Extended Forecast</h3>
         <p>
-          The calgary weather 10 days outlook on the 10-day page covers ten full days for Calgary, with a daily high and low temperature, expected rain in millimetres, average humidity, and the weather symbol for each day. The first three to five days carry the highest confidence, while days six to ten come from ensemble model runs that are refreshed hourly. A summary at the top of the 10-day view shows the period's maximum temperature, minimum temperature, average humidity, and total rain, so the whole stretch is visible at a glance.
+          The calgary weather 10 days outlook on the 10-day page covers ten full days for Calgary, with a daily high and low temperature, expected rain in millimetres, average humidity, and the weather symbol for each day. The first three to five days carry the highest confidence, while days six to ten come from forecast model runs that are updated every six hours. A summary at the top of the 10-day view shows the period's maximum temperature, minimum temperature, average humidity, and total rain, so the whole stretch is visible at a glance.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Calgary Weather Hourly</h3>
@@ -279,34 +279,34 @@
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Calgary weather today — Current Conditions</h3>
         <p>
-          For calgary weather today, the current conditions card at the top of this page shows the live temperature for Calgary, what it feels like, humidity, wind speed and direction, atmospheric pressure, and visibility. The card also shows the current weather symbol, so the present conditions are clear in one glance without reading a table. Below the card, four tiles summarise feels-like temperature, humidity, wind, and the UV index, and the line underneath gives the day's high and low. Every value comes from the MET Norway model for the exact coordinates of Calgary, and the card refreshes whenever the page loads with the newest model run. Summers are warm and sunny with afternoon thunderstorms, and winters are cold and dry, with chinook winds that can turn a freezing morning into a mild afternoon.
+          For calgary weather today, the current conditions card at the top of this page shows the temperature at the moment for Calgary, what it feels like, humidity, wind speed and direction, atmospheric pressure, and visibility. The card also shows the current weather symbol, so the present conditions are clear in one glance without reading a table. Below the card, four tiles summarise feels-like temperature, humidity, wind, and the UV index, and the line underneath gives the day's high and low. Every value comes from the MET Norway model for the exact coordinates of Calgary, and the card refreshes whenever the page loads with the newest model run. Summers are warm and sunny with afternoon thunderstorms, and winters are cold and dry, with chinook winds that can turn a freezing morning into a mild afternoon.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Calgary Weather</h3>
 
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Calgary weather today?</p>
-          <p>This page shows the live forecast for Calgary, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
+          <p>This page shows the current forecast for Calgary, with current conditions and a 7-day strip from the MET Norway model, updated every six hours. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
         </div>
 
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather in Calgary?</p>
-          <p>This page shows the live forecast for Calgary, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
+          <p>This page shows the current forecast for Calgary, with current conditions and a 7-day strip from the MET Norway model, updated every six hours. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
         </div>
 
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Calgary weather forecast?</p>
-          <p>This page shows the live forecast for Calgary, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
+          <p>This page shows the current forecast for Calgary, with current conditions and a 7-day strip from the MET Norway model, updated every six hours. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
         </div>
 
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather today Calgary?</p>
-          <p>This page shows the live forecast for Calgary, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
+          <p>This page shows the current forecast for Calgary, with current conditions and a 7-day strip from the MET Norway model, updated every six hours. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
         </div>
 
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Calgary weather tomorrow?</p>
-          <p>Tomorrow's forecast for Calgary is in the 7-day strip on this page, with the expected high and low, rain in millimetres, humidity, and wind. The full 10-day forecast is on the 10-day page, linked from the top menu. It updates every hour from the latest MET Norway model run.</p>
+          <p>Tomorrow's forecast for Calgary is in the 7-day strip on this page, with the expected high and low, rain in millimetres, humidity, and wind. The full 10-day forecast is on the 10-day page, linked from the top menu. It refreshes every six hours from the latest MET Norway model run.</p>
         </div>
 
         <div style="margin-bottom: 14px;">
@@ -400,7 +400,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">
-            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
+            Up-to-date meteorological forecasts and multi-day outlooks for countries and cities worldwide.
           </p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
@@ -435,7 +435,7 @@
         <div>
           <h4 class="footer-col-title">Worldwide Coverage</h4>
           <div class="footer-desc" style="font-size: 13px;">
-            Connecting millions of cities worldwide to live meteorological telemetry.
+            Connecting millions of cities worldwide to MET Norway forecast data.
           </div>
 </div>
       </div>

@@ -61,7 +61,7 @@
             "name": "What is the weather like in Canberra today?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The card at the top of this page shows the live weather for Canberra, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. The values come from the MET Norway model for the exact spot of Canberra, and they refresh when the page loads."
+              "text": "The card at the top of this page shows the forecast weather for Canberra, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. The values come from the MET Norway model for the exact spot of Canberra, and they refresh when the page loads."
             }
           },
           {
@@ -69,7 +69,7 @@
             "name": "How good is the Canberra forecast for the next days?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from ensemble model runs that are refreshed every hour, so they show the likely trend rather than exact detail."
+              "text": "Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from model runs that are refreshed once every six hours, so they show the likely trend rather than exact detail."
             }
           },
           {
@@ -117,7 +117,7 @@
             "name": "Where does the Canberra weather data come from?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The data comes from MET Norway and its Locationforecast model, which is refreshed every hour. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand."
+              "text": "The data comes from MET Norway and its Locationforecast model, which is refreshed once every six hours. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand."
             }
           }
         ]
@@ -203,7 +203,7 @@
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
       <h1 class="banner-title">Canberra Weather Tomorrow</h1>
-      <p class="banner-subtitle">Check Canberra weather today. See the live temperature, rain, humidity, and wind for Canberra, Australia, from MET Norway. The 7-day outlook is on this page, and the hourly and 10-day forecasts are one click away.</p>
+      <p class="banner-subtitle">Check Canberra weather today. See the latest temperature, rain, humidity, and wind for Canberra, Australia, from MET Norway. The 7-day outlook is on this page, and the hourly and 10-day forecasts are one click away.</p>
       <p class="banner-subtitle">Canberra • Australia</p>
 
       <div class="banner-search-wrap">
@@ -228,7 +228,7 @@
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Canberra, Australia</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
+          <div class="updated-time">Connecting to MET Norway forecast data...</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
@@ -237,7 +237,7 @@
             </div>
             <div class="temp-badge">
               <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching live data...</span>
+              <span class="cond-label">Fetching forecast data...</span>
               <span class="feels-label">Feels like --°C</span>
             </div>
           </div>
@@ -260,12 +260,12 @@
     <div id="aqiContainer" style="margin-top: 24px;"></div>
 
     <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Live Weather Radar for Canberra">
+    <section class="radar-visual-card" aria-label="Weather Radar for Canberra">
       <div class="radar-card-header">
         <div style="display: flex; align-items: center; gap: 10px;">
           <span class="live-pulse-dot" aria-hidden="true"></span>
           <div>
-            <p style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Live Doppler Weather Radar — Canberra</p>
+            <p style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Doppler Weather Radar — Canberra</p>
             <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Continuous satellite telemetry, precipitation reflectivity &amp; storm tracking</p>
           </div>
         </div>
@@ -278,7 +278,7 @@
       </div>
 
       <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for Canberra" width="1200" height="340" loading="lazy">
+        <img src="/images/maps-radar.webp" alt="Doppler Weather Radar and Satellite Cloud Imagery for Canberra" width="1200" height="340" loading="lazy">
         <div class="radar-badge-active">
           <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
           <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
@@ -293,7 +293,7 @@
       <div class="radar-card-footer">
         <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Continuous real-time sweep • Live MET Norway location telemetry
+          Regular model updates • MET Norway location forecast
         </span>
         <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
           Explore Worldwide Radar Stations &rarr;
@@ -306,15 +306,15 @@
       <h2 class="seo-title">Weather Tomorrow Canberra</h2>
       <div class="seo-prose">
         <p>
-          Welcome to the weather report for <strong>Canberra</strong>, in the Australian Capital Territory, Australia (Coordinates: 35.2976°S, 149.1013°E). Canberra is the capital of Australia, a planned city built around Lake Burley Griffin, with Parliament House, national museums, and bushland all close by. The city sits inland, between Sydney and the Snowy Mountains, on a high plain ringed by hills. Canberra has four clear seasons, with hot, dry summers, cold winters with frost and fog, and mild, settled springs and autumns. This page shows live data from the Norwegian Meteorological Institute (MET Norway), so the forecast here comes from fresh model data, not guesswork.
+          Welcome to the weather report for <strong>Canberra</strong>, in the Australian Capital Territory, Australia (Coordinates: 35.2976°S, 149.1013°E). Canberra is the capital of Australia, a planned city built around Lake Burley Griffin, with Parliament House, national museums, and bushland all close by. The city sits inland, between Sydney and the Snowy Mountains, on a high plain ringed by hills. Canberra has four clear seasons, with hot, dry summers, cold winters with frost and fog, and mild, settled springs and autumns. This page shows fresh model data from the Norwegian Meteorological Institute (MET Norway), so the forecast here comes from fresh model data, not guesswork.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Canberra Weather Today</h3>
         <p>
-          Canberra weather today is shown on the live card at the top of this page. It shows the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. In Canberra, the range between day and night matters a lot. A day can start with frost and end warm and sunny, so the hourly page is the best guide to how the day will unfold. The card follows the MET Norway model for the exact spot of Canberra, and it refreshes each time the page loads.
+          Canberra weather today is shown on the forecast card at the top of this page. It shows the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. In Canberra, the range between day and night matters a lot. A day can start with frost and end warm and sunny, so the hourly page is the best guide to how the day will unfold. The card follows the MET Norway model for the exact spot of Canberra, and it refreshes each time the page loads.
         </p>
         <p>
-          If you want to know the Canberra weather tomorrow, look at the 7-day strip below the live card. It shows each coming day with a high and a low, rain in millimetres, and a weather symbol. For the full ten days, the 10-day page extends the view, and the hourly page shows how each day rises and falls. All three views use the same model, so they agree with each other. Weather tomorrow Canberra can change fast in spring, so check the hourly page for the coldest and hottest hours.
+          If you want to know the Canberra weather tomorrow, look at the 7-day strip below the forecast card at the top. It shows each coming day with a high and a low, rain in millimetres, and a weather symbol. For the full ten days, the 10-day page extends the view, and the hourly page shows how each day rises and falls. All three views use the same model, so they agree with each other. Weather tomorrow Canberra can change fast in spring, so check the hourly page for the coldest and hottest hours.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather in Canberra in Winter</h3>
@@ -322,7 +322,7 @@
           Winter in Canberra is cold, with frost on most mornings and fog in the valleys. Night temperatures often fall below zero, and ice can form on cars and roofs. Days are usually sunny and crisp, with clear skies and bright light, warming up by midday. Snow is rare in the city, though it falls on the nearby mountains, and a light dusting can reach the outer suburbs in a cold snap. A warm coat, gloves, and a scarf cover most winter days.
         </p>
         <p>
-          The 7-day strip shows which days look frosty, and the hourly page shows the coldest hours, usually just before sunrise. If you drive early, watch for ice and fog, and allow more time. The live card shows visibility, so you can see how thick the fog is. Winter is a good time to visit the museums and galleries, with quiet streets and clear mountain views.
+          The 7-day strip shows which days look frosty, and the hourly page shows the coldest hours, usually just before sunrise. If you drive early, watch for ice and fog, and allow more time. The forecast card at the top shows visibility, so you can see how thick the fog is. Winter is a good time to visit the museums and galleries, with quiet streets and clear mountain views.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Canberra Weather in Summer</h3>
@@ -338,7 +338,7 @@
           Frost is a normal part of Canberra winter. Clear, still nights let heat escape fast, and the low spots fill with cold air. Frost can be heavy, with ice on grass and cars, and it usually melts by mid-morning once the sun rises. Fog forms in the same conditions, most of all near the lake and in the valleys, and it can last until late morning on still days.
         </p>
         <p>
-          The live card shows temperature and visibility, so you can see how cold and how foggy the morning is. If you drive early, slow down in fog and watch for ice on bridges. The hourly page shows when the fog should lift and when the temperature should rise above zero. On frosty mornings, the city looks beautiful, with white grass and mist over the lake, and the sun soon warms the day.
+          The forecast card at the top shows temperature and visibility, so you can see how cold and how foggy the morning is. If you drive early, slow down in fog and watch for ice on bridges. The hourly page shows when the fog should lift and when the temperature should rise above zero. On frosty mornings, the city looks beautiful, with white grass and mist over the lake, and the sun soon warms the day.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Canberra Weather in Spring and Autumn</h3>
@@ -362,7 +362,7 @@
           What you wear in Canberra should handle big day-night ranges. Layers are the key in every season: a warm top in the morning, light clothes by afternoon, and a jacket again in the evening. In winter, you need a warm coat, gloves, a scarf, and shoes with grip for frost. In summer, light clothes, a hat, and sun cream are a must, with a water bottle always in hand.
         </p>
         <p>
-          Shoes should handle walks in parks and around the lake, so firm, comfortable shoes are best. The live card shows temperature, wind, and the feels-like number, so you can dress for the day before you leave. In every season, carry a small umbrella or a waterproof layer, because storms can arrive fast in summer and showers can pass through in spring.
+          Shoes should handle walks in parks and around the lake, so firm, comfortable shoes are best. The forecast card at the top shows temperature, wind, and the feels-like number, so you can dress for the day before you leave. In every season, carry a small umbrella or a waterproof layer, because storms can arrive fast in summer and showers can pass through in spring.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Rain and Storms in Canberra</h3>
@@ -370,7 +370,7 @@
           Rain in Canberra falls most in spring and summer, with winter the driest season. Summer storms are short and heavy, with lightning and sudden downpours. The forecast shows rain in millimetres, which is the amount the model expects. Hail can fall in strong storms, so take cover if the sky turns dark green and the wind rises fast.
         </p>
         <p>
-          If a storm is due, stay indoors during lightning, and keep away from trees in high wind. The live card shows pressure and wind, and falling pressure often means a storm is near. The hourly page shows the stormiest hours, so you can plan around them. After a storm passes, the air often feels fresher, with clear skies and views of the hills.
+          If a storm is due, stay indoors during lightning, and keep away from trees in high wind. The forecast card at the top shows pressure and wind, and falling pressure often means a storm is near. The hourly page shows the stormiest hours, so you can plan around them. After a storm passes, the air often feels fresher, with clear skies and views of the hills.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">The Lake and the Hills in Canberra</h3>
@@ -383,18 +383,18 @@
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Forecast Canberra Australia</h3>
         <p>
-          The weather forecast Canberra Australia is built from the MET Norway Locationforecast model, refreshed every hour. The live card shows current conditions. The 7-day strip shows the week ahead. The 10-day page and the hourly page add detail, with daily summaries and hour-by-hour values. Rain is shown in millimetres, which is the amount the model expects. Weather symbols show sun, cloud, rain, frost, and storms at a glance. Nothing on this page is typed in by hand, and no value is a guess. When a new model run arrives, the page shows it as soon as it loads.
+          The weather forecast Canberra Australia is built from the MET Norway Locationforecast model, refreshed once every six hours. The forecast card at the top shows current conditions. The 7-day strip shows the week ahead. The 10-day page and the hourly page add detail, with daily summaries and hour-by-hour values. Rain is shown in millimetres, which is the amount the model expects. Weather symbols show sun, cloud, rain, frost, and storms at a glance. Nothing on this page is typed in by hand, and no value is a guess. When a new model run arrives, the page shows it as soon as it loads.
         </p>
 
         <h4 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Canberra Weather</h4>
 
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">What is the weather like in Canberra today?</p>
-          <p>The card at the top of this page shows the live weather for Canberra, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. The values come from the MET Norway model for the exact spot of Canberra, and they refresh when the page loads.</p>
+          <p>The card at the top of this page shows the forecast weather for Canberra, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. The values come from the MET Norway model for the exact spot of Canberra, and they refresh when the page loads.</p>
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">How good is the Canberra forecast for the next days?</p>
-          <p>Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from ensemble model runs that are refreshed every hour, so they show the likely trend rather than exact detail.</p>
+          <p>Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from model runs that are refreshed once every six hours, so they show the likely trend rather than exact detail.</p>
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where can I see the 10-day forecast for Canberra?</p>
@@ -418,7 +418,7 @@
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where does the Canberra weather data come from?</p>
-          <p>The data comes from MET Norway and its Locationforecast model, which is refreshed every hour. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand.</p>
+          <p>The data comes from MET Norway and its Locationforecast model, which is refreshed once every six hours. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand.</p>
         </div>
 <!-- Internal Links to Other Major World Cities -->
         <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-color);">
@@ -497,7 +497,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">
-            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
+            Accurate meteorological forecasts and multi-day outlooks for countries and cities worldwide.
           </p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
@@ -532,7 +532,7 @@
         <div>
           <h4 class="footer-col-title">Worldwide Coverage</h4>
           <div class="footer-desc" style="font-size: 13px;">
-            Connecting cities worldwide to live meteorological telemetry.
+            Connecting cities worldwide to forecast data from MET Norway.
           </div>
 </div>
       </div>

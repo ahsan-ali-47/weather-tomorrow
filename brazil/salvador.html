@@ -61,7 +61,7 @@
             "name": "What is the weather like in Salvador today?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The card at the top of this page shows the live weather for Salvador, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. The values come from the MET Norway model for the exact spot of Salvador, and they refresh when the page loads."
+              "text": "The card at the top of this page shows the current weather for Salvador, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. The values come from the MET Norway model for the exact spot of Salvador, and they refresh when the page loads."
             }
           },
           {
@@ -69,7 +69,7 @@
             "name": "How good is the Salvador forecast for the next days?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from ensemble model runs that are refreshed every hour, so they show the likely trend rather than exact detail."
+              "text": "Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from forecast model runs that are brought up to date every six hours, so they show the likely trend rather than exact detail."
             }
           },
           {
@@ -117,7 +117,7 @@
             "name": "Where does the Salvador weather data come from?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The data comes from MET Norway and its Locationforecast model, which is refreshed every hour. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand."
+              "text": "The data comes from MET Norway and its Locationforecast model, which is brought up to date every six hours. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand."
             }
           }
         ]
@@ -203,7 +203,7 @@
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
       <h1 class="banner-title">Salvador Weather Tomorrow</h1>
-      <p class="banner-subtitle">Check Salvador weather today. See the live temperature, rain, humidity, and wind for Salvador, Brazil, from MET Norway. The 7-day outlook is on this page, and the hourly and 10-day forecasts are one click away.</p>
+      <p class="banner-subtitle">Check Salvador weather today. See the current temperature, rain, humidity, and wind for Salvador, Brazil, from MET Norway. The 7-day outlook is on this page, and the hourly and 10-day forecasts are one click away.</p>
       <p class="banner-subtitle">Salvador • Brazil</p>
 
       <div class="banner-search-wrap">
@@ -228,7 +228,7 @@
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Salvador, Brazil</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
+          <div class="updated-time">Connecting to MET Norway latest model data...</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
@@ -237,7 +237,7 @@
             </div>
             <div class="temp-badge">
               <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching live data...</span>
+              <span class="cond-label">Fetching the latest forecast data...</span>
               <span class="feels-label">Feels like --°C</span>
             </div>
           </div>
@@ -260,12 +260,12 @@
     <div id="aqiContainer" style="margin-top: 24px;"></div>
 
     <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Live Weather Radar for Salvador">
+    <section class="radar-visual-card" aria-label="Weather Radar for Salvador">
       <div class="radar-card-header">
         <div style="display: flex; align-items: center; gap: 10px;">
           <span class="live-pulse-dot" aria-hidden="true"></span>
           <div>
-            <p style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Live Doppler Weather Radar — Salvador</p>
+            <p style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Doppler Weather Radar — Salvador</p>
             <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Continuous satellite telemetry, precipitation reflectivity &amp; storm tracking</p>
           </div>
         </div>
@@ -278,7 +278,7 @@
       </div>
 
       <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for Salvador" width="1200" height="340" loading="lazy">
+        <img src="/images/maps-radar.webp" alt="Doppler Weather Radar and Satellite Cloud Imagery for Salvador" width="1200" height="340" loading="lazy">
         <div class="radar-badge-active">
           <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
           <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
@@ -293,7 +293,7 @@
       <div class="radar-card-footer">
         <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Continuous real-time sweep • Live MET Norway location telemetry
+          Updated forecast data • MET Norway location forecast
         </span>
         <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
           Explore Worldwide Radar Stations &rarr;
@@ -306,15 +306,15 @@
       <h2 class="seo-title">Weather Tomorrow Salvador</h2>
       <div class="seo-prose">
         <p>
-          Welcome to the weather report for <strong>Salvador</strong>, in Bahia, Brazil (Coordinates: 12.9822°S, 38.4813°W). Salvador is a historic port city on the Atlantic coast of north-east Brazil, built on hills above the Bay of All Saints. The city is known for its colourful old town, its Afro-Brazilian culture, its music, and its beaches, and it is one of the warmest large cities in Brazil. Salvador has a tropical climate, which means hot, humid weather all year, with rain in every month and a wetter spell in the middle of the year. This page shows live data from the Norwegian Meteorological Institute (MET Norway), so the forecast here comes from fresh model data, not guesswork.
+          Welcome to the weather report for <strong>Salvador</strong>, in Bahia, Brazil (Coordinates: 12.9822°S, 38.4813°W). Salvador is a historic port city on the Atlantic coast of north-east Brazil, built on hills above the Bay of All Saints. The city is known for its colourful old town, its Afro-Brazilian culture, its music, and its beaches, and it is one of the warmest large cities in Brazil. Salvador has a tropical climate, which means hot, humid weather all year, with rain in every month and a wetter spell in the middle of the year. This page shows forecast data from the Norwegian Meteorological Institute (MET Norway), so the forecast here comes from fresh model data, not guesswork.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Salvador Weather Today</h3>
         <p>
-          Salvador weather today is shown on the live card at the top of this page. It shows the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. In Salvador, humidity matters as much as temperature. Humid air can make the day feel much hotter than the thermometer says, so the feels-like number is the one to watch. The card follows the MET Norway model for the exact spot of Salvador, and it refreshes each time the page loads.
+          Salvador weather today is shown on the conditions card at the top of this page. It shows the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. In Salvador, humidity matters as much as temperature. Humid air can make the day feel much hotter than the thermometer says, so the feels-like number is the one to watch. The card follows the MET Norway model for the exact spot of Salvador, and it refreshes each time the page loads.
         </p>
         <p>
-          If you want to know the Salvador weather tomorrow, look at the 7-day strip below the live card. It shows each coming day with a high and a low, rain in millimetres, and a weather symbol. For the full ten days, the 10-day page extends the view, and the hourly page shows how each day rises and falls. All three views use the same model, so they agree with each other. Weather tomorrow Salvador usually means more heat and humidity, with a chance of a shower.
+          If you want to know the Salvador weather tomorrow, look at the 7-day strip below the conditions card at the top. It shows each coming day with a high and a low, rain in millimetres, and a weather symbol. For the full ten days, the 10-day page extends the view, and the hourly page shows how each day rises and falls. All three views use the same model, so they agree with each other. Weather tomorrow Salvador usually means more heat and humidity, with a chance of a shower.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather in Salvador in Summer</h3>
@@ -330,7 +330,7 @@
           Winter in Salvador, from June to August, is still warm by most standards, with mild days and cooler nights. This is the wetter season, with more cloud and rain than the rest of the year. Heavy rain can fall for hours, and the streets can flood in low areas. Still, sunny days come often, and the air feels fresh after rain. A light waterproof layer covers most winter days, with a light jacket for the evening.
         </p>
         <p>
-          The 7-day strip shows which days look wettest, and the hourly page shows when the rain should start and stop. If heavy rain is due, avoid low roads and rivers, and allow more time for travel. The live card shows rain and wind, so you can see when the weather is at its worst. Winter is a good time to see the old town without the summer crowds, as long as you pack for rain.
+          The 7-day strip shows which days look wettest, and the hourly page shows when the rain should start and stop. If heavy rain is due, avoid low roads and rivers, and allow more time for travel. The conditions card at the top shows rain and wind, so you can see when the weather is at its worst. Winter is a good time to see the old town without the summer crowds, as long as you pack for rain.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Rain and Storms in Salvador</h3>
@@ -338,7 +338,7 @@
           Rain falls through the year in Salvador, with a wetter spell from April to July, when moist Atlantic air brings steady rain. The rain can be heavy, with downpours that flood streets in a short time. Thunderstorms are common in the warm months, with lightning and sudden gusts. The forecast shows rain in millimetres, which is the amount the model expects.
         </p>
         <p>
-          If a storm is due, stay indoors during lightning, and keep away from rivers and low bridges in heavy rain. The live card shows pressure and wind, and falling pressure often means a storm is near. The hourly page shows the stormiest hours. After a storm passes, the air often feels fresher, with clear skies and a cool breeze from the sea.
+          If a storm is due, stay indoors during lightning, and keep away from rivers and low bridges in heavy rain. The conditions card at the top shows pressure and wind, and falling pressure often means a storm is near. The hourly page shows the stormiest hours. After a storm passes, the air often feels fresher, with clear skies and a cool breeze from the sea.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Salvador Weather in Spring and Autumn</h3>
@@ -362,7 +362,7 @@
           What you wear in Salvador should handle heat and humidity first. Light, loose clothes, a hat, and sun cream are a must in every season, with a bottle of water always in hand. In the wetter months, add a light waterproof layer and shoes that handle wet streets. Evenings are warm all year, so a jacket is rarely needed, though air conditioning indoors can feel cold.
         </p>
         <p>
-          Beach wear is normal on the beaches, but cover up in the old town and in churches and shops. The live card shows humidity, wind, and the feels-like temperature, so you can dress for the day before you leave. In every season, carry a folding umbrella, because showers can arrive with little warning.
+          Beach wear is normal on the beaches, but cover up in the old town and in churches and shops. The conditions card at the top shows humidity, wind, and the feels-like temperature, so you can dress for the day before you leave. In every season, carry a folding umbrella, because showers can arrive with little warning.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">The Sea and the Beaches in Salvador</h3>
@@ -378,23 +378,23 @@
           Humidity is the main feature of Salvador weather all year. Moist air from the ocean sits over the city, and the feels-like temperature can rise well above the real temperature. Heat illness is a real risk on the hottest days, so rest often, drink water, and avoid hard work at noon. The elderly and small children need extra care in heat waves.
         </p>
         <p>
-          The live card shows humidity and the feels-like temperature, so you can judge the day before you go out. If the humidity is high and the wind is low, the air will feel heavy all day. The hourly page shows the hottest hours, usually early to mid-afternoon. Shade, water, and rest are the best tools on hot days, and the sea breeze helps in the late afternoon.
+          The conditions card at the top shows humidity and the feels-like temperature, so you can judge the day before you go out. If the humidity is high and the wind is low, the air will feel heavy all day. The hourly page shows the hottest hours, usually early to mid-afternoon. Shade, water, and rest are the best tools on hot days, and the sea breeze helps in the late afternoon.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Forecast Salvador Brazil</h3>
         <p>
-          The weather forecast Salvador Brazil is built from the MET Norway Locationforecast model, refreshed every hour. The live card shows current conditions. The 7-day strip shows the week ahead. The 10-day page and the hourly page add detail, with daily summaries and hour-by-hour values. Rain is shown in millimetres, which is the amount the model expects. Weather symbols show sun, cloud, rain, and storms at a glance. Nothing on this page is typed in by hand, and no value is a guess. When a new model run arrives, the page shows it as soon as it loads.
+          The weather forecast Salvador Brazil is built from the MET Norway Locationforecast model, brought up to date every six hours. The conditions card at the top shows current conditions. The 7-day strip shows the week ahead. The 10-day page and the hourly page add detail, with daily summaries and hour-by-hour values. Rain is shown in millimetres, which is the amount the model expects. Weather symbols show sun, cloud, rain, and storms at a glance. Nothing on this page is typed in by hand, and no value is a guess. When a new model run arrives, the page shows it as soon as it loads.
         </p>
 
         <h4 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Salvador Weather</h4>
 
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">What is the weather like in Salvador today?</p>
-          <p>The card at the top of this page shows the live weather for Salvador, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. The values come from the MET Norway model for the exact spot of Salvador, and they refresh when the page loads.</p>
+          <p>The card at the top of this page shows the current weather for Salvador, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. The values come from the MET Norway model for the exact spot of Salvador, and they refresh when the page loads.</p>
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">How good is the Salvador forecast for the next days?</p>
-          <p>Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from ensemble model runs that are refreshed every hour, so they show the likely trend rather than exact detail.</p>
+          <p>Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from forecast model runs that are brought up to date every six hours, so they show the likely trend rather than exact detail.</p>
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where can I see the 10-day forecast for Salvador?</p>
@@ -418,7 +418,7 @@
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where does the Salvador weather data come from?</p>
-          <p>The data comes from MET Norway and its Locationforecast model, which is refreshed every hour. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand.</p>
+          <p>The data comes from MET Norway and its Locationforecast model, which is brought up to date every six hours. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand.</p>
         </div>
 <!-- Internal Links to Other Major World Cities -->
         <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-color);">
@@ -497,7 +497,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">
-            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
+            Current meteorological forecasts and multi-day outlooks for countries and cities worldwide.
           </p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
@@ -532,7 +532,7 @@
         <div>
           <h4 class="footer-col-title">Worldwide Coverage</h4>
           <div class="footer-desc" style="font-size: 13px;">
-            Connecting cities worldwide to live meteorological telemetry.
+            Connecting cities worldwide to the latest MET Norway forecast data.
           </div>
 </div>
       </div>

@@ -61,7 +61,7 @@
             "name": "What is the weather like in Brisbane today?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The card at the top of this page shows the live weather for Brisbane, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. In summer, watch the feels-like value, because humidity can make the air feel hotter."
+              "text": "The card at the top of this page shows the weather right now for Brisbane, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. In summer, watch the feels-like value, because humidity can make the air feel hotter."
             }
           },
           {
@@ -69,7 +69,7 @@
             "name": "How good is the Brisbane forecast for the next days?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from ensemble model runs that are refreshed every hour, so they show the likely trend rather than exact detail."
+              "text": "Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from forecast model runs that are updated every six hours, so they show the likely trend rather than exact detail."
             }
           },
           {
@@ -117,7 +117,7 @@
             "name": "Where does the Brisbane weather data come from?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The data comes from MET Norway and its Locationforecast model, which is refreshed every hour. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand."
+              "text": "The data comes from MET Norway and its Locationforecast model, which is updated every six hours. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand."
             }
           }
         ]
@@ -203,7 +203,7 @@
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
       <h1 class="banner-title">Brisbane Weather</h1>
-      <p class="banner-subtitle">Check Brisbane weather today. See the live temperature, rain, humidity, and wind for Brisbane, Australia, from MET Norway. The 7-day outlook is on this page, and the hourly and 10-day forecasts are one click away.</p>
+      <p class="banner-subtitle">Check Brisbane weather today. See the temperature at the moment, rain, humidity, and wind for Brisbane, Australia, from MET Norway. The 7-day outlook is on this page, and the hourly and 10-day forecasts are one click away.</p>
       <p class="banner-subtitle">Brisbane • Australia • Elevation: 28 m</p>
 
       <div class="banner-search-wrap">
@@ -228,7 +228,7 @@
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Brisbane, Australia</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
+          <div class="updated-time">Connecting to MET Norway model data...</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
@@ -237,7 +237,7 @@
             </div>
             <div class="temp-badge">
               <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching live data...</span>
+              <span class="cond-label">Fetching model data...</span>
               <span class="feels-label">Feels like --°C</span>
             </div>
           </div>
@@ -260,12 +260,12 @@
     <div id="aqiContainer" style="margin-top: 24px;"></div>
 
     <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Live Weather Radar for Brisbane">
+    <section class="radar-visual-card" aria-label="Weather Radar for Brisbane">
       <div class="radar-card-header">
         <div style="display: flex; align-items: center; gap: 10px;">
           <span class="live-pulse-dot" aria-hidden="true"></span>
           <div>
-            <p style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Live Doppler Weather Radar — Brisbane</p>
+            <p style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Doppler Weather Radar — Brisbane</p>
             <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Continuous satellite telemetry, precipitation reflectivity &amp; storm tracking</p>
           </div>
         </div>
@@ -278,7 +278,7 @@
       </div>
 
       <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for Brisbane" width="1200" height="340" loading="lazy">
+        <img src="/images/maps-radar.webp" alt="Doppler Weather Radar and Satellite Cloud Imagery for Brisbane" width="1200" height="340" loading="lazy">
         <div class="radar-badge-active">
           <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
           <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
@@ -293,7 +293,7 @@
       <div class="radar-card-footer">
         <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Continuous real-time sweep • Live MET Norway location telemetry
+          Forecast updates from MET Norway • location forecast data
         </span>
         <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
           Explore Worldwide Radar Stations &rarr;
@@ -306,7 +306,7 @@
       <h2 class="seo-title">Weather Report For Brisbane</h2>
       <div class="seo-prose">
         <p>
-          Welcome to the weather report for <strong>Brisbane</strong>, in Queensland, Australia (Coordinates: 27.4698°S, 153.0251°E; approximate elevation: 28 m). Brisbane sits on the Brisbane River, a short way inland from Moreton Bay, with the river winding through the city past parks, bridges, and the South Bank. It is the third-largest city in Australia, a warm, outdoor city where people eat outside all year. Brisbane has a subtropical climate, which means hot, humid summers and mild, dry winters. The river and the bay shape the weather, with storms in summer and clear, sunny days in winter. This page shows live data from the Norwegian Meteorological Institute (<a href="https://www.met.no/" rel="noopener">MET Norway</a>), so the forecast here comes from fresh model data, not guesswork.
+          Welcome to the weather report for <strong>Brisbane</strong>, in Queensland, Australia (Coordinates: 27.4698°S, 153.0251°E; approximate elevation: 28 m). Brisbane sits on the Brisbane River, a short way inland from Moreton Bay, with the river winding through the city past parks, bridges, and the South Bank. It is the third-largest city in Australia, a warm, outdoor city where people eat outside all year. Brisbane has a subtropical climate, which means hot, humid summers and mild, dry winters. The river and the bay shape the weather, with storms in summer and clear, sunny days in winter. This page shows model data from the Norwegian Meteorological Institute (<a href="https://www.met.no/" rel="noopener">MET Norway</a>), so the forecast here comes from fresh model data, not guesswork.
         </p>
 
         <p>
@@ -315,11 +315,11 @@
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Conditions Brisbane</h3>
         <p>
-          Weather conditions Brisbane depend on the river, the bay, and the season. In summer, warm, wet air moves in from the sea, and afternoon storms build fast, with heavy rain, lightning, and gusty wind. In winter, dry air takes over, and the days turn sunny and mild, with cool nights. The bay breeze cools the city in the afternoon, most of all near the river. Because Brisbane is low and flat, floods can follow very heavy rain, and the river can rise fast after a big storm. The live card at the top of this page follows all of this hour by hour, with values from the MET Norway model for the exact spot of Brisbane.
+          Weather conditions Brisbane depend on the river, the bay, and the season. In summer, warm, wet air moves in from the sea, and afternoon storms build fast, with heavy rain, lightning, and gusty wind. In winter, dry air takes over, and the days turn sunny and mild, with cool nights. The bay breeze cools the city in the afternoon, most of all near the river. Because Brisbane is low and flat, floods can follow very heavy rain, and the river can rise fast after a big storm. The weather card at the top of this page follows all of this hour by hour, with values from the MET Norway model for the exact spot of Brisbane.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Brisbane Australia Weather</h3>
         <p>
-          The Brisbane Australia weather on this page starts with the live card at the top. It shows the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. In summer, the feels-like number matters, because humidity can make the air feel hotter than the temperature alone. Below the card, the 7-day strip shows each coming day with a high and a low, rain in millimetres, and a weather symbol. For more detail, the 10-day page extends the view, and the hourly page shows how each day rises and falls. All three views use the same model, so they agree with each other.
+          The Brisbane Australia weather on this page starts with the weather card at the top. It shows the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. In summer, the feels-like number matters, because humidity can make the air feel hotter than the temperature alone. Below the card, the 7-day strip shows each coming day with a high and a low, rain in millimetres, and a weather symbol. For more detail, the 10-day page extends the view, and the hourly page shows how each day rises and falls. All three views use the same model, so they agree with each other.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather In Brisbane Australia</h3>
         <p>
@@ -335,11 +335,11 @@
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Australia Weather In Brisbane</h3>
         <p>
-          Australia weather in Brisbane for the next ten days lives on the 10-day page, one click from here. It shows a daily high and low, rain in millimetres, average humidity, and a weather symbol for each day, plus a short summary of the whole period. Days one to three are the most reliable. Days four to ten come from ensemble model runs, which show a range of likely outcomes, and they are refreshed every hour. Use the 10-day view to plan a trip or a week of work, and the 7-day strip on this page for the days just ahead.
+          Australia weather in Brisbane for the next ten days lives on the 10-day page, one click from here. It shows a daily high and low, rain in millimetres, average humidity, and a weather symbol for each day, plus a short summary of the whole period. Days one to three are the most reliable. Days four to ten come from forecast model runs, which show a range of likely outcomes, and they are updated every six hours. Use the 10-day view to plan a trip or a week of work, and the 7-day strip on this page for the days just ahead.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather At Brisbane Australia</h3>
         <p>
-          The weather at Brisbane Australia suits river walks, the South Bank, and the Story Bridge, with one caution: summer storms. A clear morning can end with a fast, heavy storm, so check the hourly page before a long walk or a ferry trip. The river paths are best in the morning in summer, when the air is calmer and cooler. In winter, any hour suits a walk, with sun and mild air most days. The live card shows the wind, which matters on the river, where gusts can pick up fast ahead of a storm.
+          The weather at Brisbane Australia suits river walks, the South Bank, and the Story Bridge, with one caution: summer storms. A clear morning can end with a fast, heavy storm, so check the hourly page before a long walk or a ferry trip. The river paths are best in the morning in summer, when the air is calmer and cooler. In winter, any hour suits a walk, with sun and mild air most days. The weather card at the top shows the wind, which matters on the river, where gusts can pick up fast ahead of a storm.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather In Brisbane Queensland Australia</h3>
         <p>
@@ -347,22 +347,22 @@
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Of Brisbane Australia</h3>
         <p>
-          The weather of Brisbane Australia feels humid in summer and fresh in winter. Humidity is the key difference. In summer, damp air off the sea makes the heat feel stronger, and sweat dries slowly. In winter, dry air makes the same temperature feel cooler and fresher. The feels-like value on the live card folds humidity and wind into one number, so it is the best guide for what the day will feel like. The sea breeze from Moreton Bay helps on summer afternoons, most of all near the river mouth and the bay side of the city.
+          The weather of Brisbane Australia feels humid in summer and fresh in winter. Humidity is the key difference. In summer, damp air off the sea makes the heat feel stronger, and sweat dries slowly. In winter, dry air makes the same temperature feel cooler and fresher. The feels-like value on the weather card at the top folds humidity and wind into one number, so it is the best guide for what the day will feel like. The sea breeze from Moreton Bay helps on summer afternoons, most of all near the river mouth and the bay side of the city.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Forecast In Brisbane</h3>
         <p>
-          The weather forecast in Brisbane is built from the MET Norway Locationforecast model, refreshed every hour. The live card shows current conditions. The 7-day strip shows the week ahead. The 10-day page and the hourly page add detail, with daily summaries and hour-by-hour values. Rain is shown in millimetres. Weather symbols show sun, cloud, rain, and storms at a glance. Nothing on this page is typed in by hand, and no value is a guess. When a new model run arrives, the page shows it as soon as it loads, so the forecast stays current.
+          The weather forecast in Brisbane is built from the MET Norway Locationforecast model, updated every six hours. The weather card at the top shows current conditions. The 7-day strip shows the week ahead. The 10-day page and the hourly page add detail, with daily summaries and hour-by-hour values. Rain is shown in millimetres. Weather symbols show sun, cloud, rain, and storms at a glance. Nothing on this page is typed in by hand, and no value is a guess. When a new model run arrives, the page shows it as soon as it loads, so the forecast stays current.
         </p>
 
         <h4 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Brisbane Weather</h4>
 
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">What is the weather like in Brisbane today?</p>
-          <p>The card at the top of this page shows the live weather for Brisbane, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. In summer, watch the feels-like value, because humidity can make the air feel hotter.</p>
+          <p>The card at the top of this page shows the weather right now for Brisbane, with the current temperature, what it feels like, humidity, wind speed and direction, pressure, and visibility. In summer, watch the feels-like value, because humidity can make the air feel hotter.</p>
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">How good is the Brisbane forecast for the next days?</p>
-          <p>Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from ensemble model runs that are refreshed every hour, so they show the likely trend rather than exact detail.</p>
+          <p>Days one to three are generally the most reliable, with temperature and general rain patterns usually close to what is observed. Days four to ten come from forecast model runs that are updated every six hours, so they show the likely trend rather than exact detail.</p>
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where can I see the 10-day forecast for Brisbane?</p>
@@ -386,7 +386,7 @@
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where does the Brisbane weather data come from?</p>
-          <p>The data comes from MET Norway and its Locationforecast model, which is refreshed every hour. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand.</p>
+          <p>The data comes from MET Norway and its Locationforecast model, which is updated every six hours. The search box uses OpenStreetMap data to find places. No values on this page are typed in by hand.</p>
         </div>
 <!-- Internal Links to Other Major World Cities -->
         <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-color);">
@@ -465,7 +465,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">
-            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
+            Up-to-date meteorological forecasts and multi-day outlooks for countries and cities worldwide.
           </p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
@@ -500,7 +500,7 @@
         <div>
           <h4 class="footer-col-title">Worldwide Coverage</h4>
           <div class="footer-desc" style="font-size: 13px;">
-            Connecting cities worldwide to live meteorological telemetry.
+            Connecting cities worldwide to MET Norway forecast data.
           </div>
 </div>
       </div>
