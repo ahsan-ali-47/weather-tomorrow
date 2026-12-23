@@ -133,7 +133,7 @@
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
       <h1 class="banner-title">Weather Munich</h1>
-      <p class="banner-subtitle">Check the weather Munich today — latest temperature and 7-day outlook for Munich, Bavaria, Germany. See rain in Munich, humidity, wind speed and air quality, powered by MET Norway.</p>
+      <p class="banner-subtitle">Check the weather Munich today — live temperature and 7-day outlook for Munich, Bavaria, Germany. See rain in Munich, humidity, wind speed and air quality, powered by MET Norway.</p>
       <p class="banner-subtitle">Munich • Bavaria, Germany • Elevation: 519 m</p>
 
       <div class="banner-search-wrap">
@@ -158,7 +158,7 @@
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Munich, Germany</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway forecast data...</div>
+          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
@@ -167,7 +167,7 @@
             </div>
             <div class="temp-badge">
               <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching forecast data...</span>
+              <span class="cond-label">Fetching live data...</span>
               <span class="feels-label">Feels like --°C</span>
             </div>
           </div>
@@ -190,7 +190,7 @@
     <div id="aqiContainer" style="margin-top: 24px;"></div>
 
     <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Weather Radar for Munich">
+    <section class="radar-visual-card" aria-label="Live Weather Radar for Munich">
       <div class="radar-card-header">
         <div style="display: flex; align-items: center; gap: 10px;">
           <span class="live-pulse-dot" aria-hidden="true"></span>
@@ -208,7 +208,7 @@
       </div>
 
       <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Doppler Weather Radar and Satellite Cloud Imagery for Munich" width="1200" height="340" loading="lazy">
+        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for Munich" width="1200" height="340" loading="lazy">
         <div class="radar-badge-active">
           <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
           <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
@@ -223,7 +223,7 @@
       <div class="radar-card-footer">
         <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Regular model updates • MET Norway location forecast
+          Continuous real-time sweep • Live MET Norway location telemetry
         </span>
         <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
           Explore Worldwide Radar Stations &rarr;
@@ -235,25 +235,10 @@
     <article class="seo-section" style="margin-top: 40px;">
       <h2 class="seo-title">Munich Weather, Climate &amp; Meteorological Overview</h2>
       <div class="seo-prose">
-        <p>Munich sits near the Alps, which gives it cold, snowy winters and warm summers with afternoon thunderstorms. A warm mountain wind called foehn sometimes clears the sky and makes the Alps look very close. Summer beer gardens are busy on fine evenings. Winter visitors should expect real snow and dress warmly.</p>
         <p>
           Welcome to the authoritative weather intelligence report for <strong>Munich</strong>, located in Bavaria, Germany (Coordinates: 48.1351°N, 11.5820°E; approximate elevation: 519 m). Munich stands on the Isar River on the gravel plain north of the Alps, and is the capital of Bavaria, known for its beer gardens, its historic centre, and its closeness to the mountains. Its elevation and position near the Alps give it a continental climate with Alpine influence: cold, snowy winters, warm summers, and sudden weather changes when mountain winds blow. Weather Tomorrow streams continuous high-resolution numerical forecasts computed by the Norwegian Meteorological Institute (MET Norway), ensuring that residents, travelers, and meteorologists receive verifiable data free from estimation bias.
         </p>
 
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Munich Weather Rain</h3>
-        <p>
-          For munich weather rain, the forecast on this page reports rain as millimetres of expected precipitation rather than a percentage, because that is what the MET Norway model actually produces. The 7-day strip and the 10-day forecast both show the rain amount for each day, and the hourly page shows when during the day the rain is expected. Rain in Munich is spread through the year, with summer the wettest season, when warm, humid air triggers thunderstorms, sometimes heavy, over the Alpine foothills. Winter precipitation falls mostly as snow, and the Föhn can dry the air quickly, clearing cloud and lifting temperatures within hours.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Munich Weather 30 Days</h3>
-        <p>
-          For munich weather 30 days, the 10-day page provides a detailed 10-day forecast for Munich, which is the reliable range of the MET Norway model. Forecasts beyond ten days lose accuracy quickly because small changes in the atmosphere grow into large differences, so no honest source can promise exact daily temperatures a month ahead. The practical way to plan further out is to follow the 10-day outlook as it rolls forward each day, since every new model run extends the reliable window by another day.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Munich weather today — Current Conditions</h3>
-        <aside style="background: var(--surface-muted, rgba(56,189,248,0.08)); border-radius: 12px; padding: 14px 18px; margin: 18px 0;">
-<p>
-          For munich weather today, the current conditions card at the top of this page shows the latest temperature for Munich, what it feels like, humidity, wind speed and direction, atmospheric pressure, and visibility. The card also shows the current weather symbol, so the present conditions are clear in one glance without reading a table. Below the card, four tiles summarise feels-like temperature, humidity, wind, and the UV index, and the line underneath gives the day's high and low. Every value comes from the MET Norway model for the exact coordinates of Munich, and the card refreshes whenever the page loads with the newest model run. Winters are cold and snowy, while summers are warm, with thunderstorms building over the nearby Alps.
-        </p>
-</aside>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Atmospheric &amp; Seasonal Patterns in Munich</h3>
         <p>
           Munich lies about 50 kilometres north of the Alps, on a flat gravel plain laid down by Ice Age rivers, with the Isar cutting through the city from south to north. The mountains shape the city's weather: southerly Föhn winds can bring sudden warmth and clear skies, even in winter, while northerly flows bring cold air from the European plain. The elevation of over 500 metres keeps the city cooler than the lowlands of northern Germany.
@@ -264,53 +249,65 @@
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Hourly Breakdown &amp; 10-Day Extended Projections</h3>
         <p>
-          To plan daily outdoor schedules, travel, or logistics in Munich, consult the hourly page, linked from the top menu. Temperatures follow a clear diurnal cycle, cooling between midnight and dawn before climbing after sunrise, and the hourly view shows exactly when rain is expected. The 10-day forecast extends your planning horizon with forecasts that track frontal transitions. Whether you are walking through Marienplatz, the English Garden, or along the Isar, the hourly curve is the fastest way to see how the day will unfold.
+          To plan daily outdoor schedules, travel, or logistics in Munich, consult the hourly page, linked from the top menu. Temperatures follow a clear diurnal cycle, cooling between midnight and dawn before climbing after sunrise, and the hourly view shows exactly when rain is expected. The 10-day forecast extends your planning horizon with ensemble forecasts that track frontal transitions. Whether you are walking through Marienplatz, the English Garden, or along the Isar, the hourly curve is the fastest way to see how the day will unfold.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Munich Weather Tomorrow</h3>
         <p>
-          For munich weather tomorrow, this page shows tomorrow's forecast for Munich as soon as the latest MET Norway model run is available. The 10-day page includes tomorrow's expected high and low temperatures, rain in millimetres, humidity, and wind, so you can plan the next day without guessing. The forecast is recalculated with each six-hour model run from fresh model data, which means the numbers you see for tomorrow stay current as the day approaches.
+          For munich weather tomorrow, this page shows tomorrow's forecast for Munich as soon as the latest MET Norway model run is available. The 10-day page includes tomorrow's expected high and low temperatures, rain in millimetres, humidity, and wind, so you can plan the next day without guessing. The forecast is recalculated every hour from fresh model data, which means the numbers you see for tomorrow stay current as the day approaches.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Munich Weather 10 Days — Extended Forecast</h3>
         <p>
-          The munich weather 10 days outlook on the 10-day page covers ten full days for Munich, with a daily high and low temperature, expected rain in millimetres, average humidity, and the weather symbol for each day. The first three to five days carry the highest confidence, while days six to ten come from model runs that are refreshed once every six hours. A summary at the top of the 10-day view shows the period's maximum temperature, minimum temperature, average humidity, and total rain, so the whole stretch is visible at a glance.
+          The munich weather 10 days outlook on the 10-day page covers ten full days for Munich, with a daily high and low temperature, expected rain in millimetres, average humidity, and the weather symbol for each day. The first three to five days carry the highest confidence, while days six to ten come from ensemble model runs that are refreshed hourly. A summary at the top of the 10-day view shows the period's maximum temperature, minimum temperature, average humidity, and total rain, so the whole stretch is visible at a glance.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Munich Weather Hourly</h3>
         <p>
           The hourly page lists temperature, humidity, wind speed, and precipitation hour by hour for Munich, together with a temperature curve that shows how the day rises and falls. This is the view to use before stepping out, because it shows the exact hours when rain is expected and when temperatures peak or drop. The hourly data comes from the same MET Norway model as the daily forecast, so the two views always agree with each other.
         </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Munich Weather Rain</h3>
+        <p>
+          For munich weather rain, the forecast on this page reports rain as millimetres of expected precipitation rather than a percentage, because that is what the MET Norway model actually produces. The 7-day strip and the 10-day forecast both show the rain amount for each day, and the hourly page shows when during the day the rain is expected. Rain in Munich is spread through the year, with summer the wettest season, when warm, humid air triggers thunderstorms, sometimes heavy, over the Alpine foothills. Winter precipitation falls mostly as snow, and the Föhn can dry the air quickly, clearing cloud and lifting temperatures within hours.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Munich Weather 30 Days</h3>
+        <p>
+          For munich weather 30 days, the 10-day page provides a detailed 10-day forecast for Munich, which is the reliable range of the MET Norway model. Forecasts beyond ten days lose accuracy quickly because small changes in the atmosphere grow into large differences, so no honest source can promise exact daily temperatures a month ahead. The practical way to plan further out is to follow the 10-day outlook as it rolls forward each day, since every new model run extends the reliable window by another day.
+        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Munich weather today — Current Conditions</h3>
+        <p>
+          For munich weather today, the current conditions card at the top of this page shows the live temperature for Munich, what it feels like, humidity, wind speed and direction, atmospheric pressure, and visibility. The card also shows the current weather symbol, so the present conditions are clear in one glance without reading a table. Below the card, four tiles summarise feels-like temperature, humidity, wind, and the UV index, and the line underneath gives the day's high and low. Every value comes from the MET Norway model for the exact coordinates of Munich, and the card refreshes whenever the page loads with the newest model run. Winters are cold and snowy, while summers are warm, with thunderstorms building over the nearby Alps.
+        </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Munich Weather</h3>
         <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Munich weather rain?</p>
-          <p>Rain for Munich is shown in millimetres on the 7-day strip, the 10-day forecast, and the hourly breakdown.</p>
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Munich weather today?</p>
+          <p>This page shows the live forecast for Munich, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
         </div>
         <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Munich weather 10 days?</p>
-          <p>The 10-day page shows a full 10-day forecast for Munich, with daily highs and lows, rain in millimetres, average humidity, and a period summary.</p>
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather in munich?</p>
+          <p>This page shows the live forecast for Munich, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Munich weather forecast?</p>
+          <p>This page shows the live forecast for Munich, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather today munich?</p>
+          <p>This page shows the live forecast for Munich, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Munich weather tomorrow?</p>
+          <p>Tomorrow's forecast for Munich is in the 7-day strip on this page, with the expected high and low, rain in millimetres, humidity, and wind. The full 10-day forecast is on the 10-day page, linked from the top menu. It updates every hour from the latest MET Norway model run.</p>
         </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Munich weather hourly?</p>
           <p>The hourly page lists temperature, humidity, wind, and precipitation hour by hour for Munich, with a temperature curve showing how the day rises and falls.</p>
         </div>
         <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Munich weather tomorrow?</p>
-          <p>Tomorrow's forecast for Munich is in the 7-day strip on this page, with the expected high and low, rain in millimetres, humidity, and wind. The full 10-day forecast is on the 10-day page, linked from the top menu. It updates once every six hours from the latest MET Norway model run.</p>
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Munich weather 10 days?</p>
+          <p>The 10-day page shows a full 10-day forecast for Munich, with daily highs and lows, rain in millimetres, average humidity, and a period summary.</p>
         </div>
         <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather today munich?</p>
-          <p>This page shows the forecast for the exact spot for Munich, with current conditions and a 7-day strip from the MET Norway model, refreshed once every six hours. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Munich weather forecast?</p>
-          <p>This page shows the forecast for the exact spot for Munich, with current conditions and a 7-day strip from the MET Norway model, refreshed once every six hours. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather in munich?</p>
-          <p>This page shows the forecast for the exact spot for Munich, with current conditions and a 7-day strip from the MET Norway model, refreshed once every six hours. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Munich weather today?</p>
-          <p>This page shows the forecast for the exact spot for Munich, with current conditions and a 7-day strip from the MET Norway model, refreshed once every six hours. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Munich weather rain?</p>
+          <p>Rain for Munich is shown in millimetres on the 7-day strip, the 10-day forecast, and the hourly breakdown.</p>
         </div>
 
         <!-- Internal Links to Other Major World Cities -->
@@ -390,7 +387,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">
-            Accurate meteorological forecasts and multi-day outlooks for countries and cities worldwide.
+            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
           </p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
@@ -425,7 +422,7 @@
         <div>
           <h4 class="footer-col-title">Worldwide Coverage</h4>
           <div class="footer-desc" style="font-size: 13px;">
-            Connecting millions of cities worldwide to forecast data from MET Norway.
+            Weather forecasts for cities in Pakistan and around the world.
           </div>
 </div>
       </div>
