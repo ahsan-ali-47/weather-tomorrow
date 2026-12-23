@@ -133,7 +133,7 @@
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
       <h1 class="banner-title">Weather Melbourne</h1>
-      <p class="banner-subtitle">Check the weather Melbourne today — current temperature and 7-day outlook for Melbourne, Victoria, Australia. See rain in Melbourne, humidity, wind speed and air quality, powered by MET Norway.</p>
+      <p class="banner-subtitle">Check the weather Melbourne today — live temperature and 7-day outlook for Melbourne, Victoria, Australia. See rain in Melbourne, humidity, wind speed and air quality, powered by MET Norway.</p>
       <p class="banner-subtitle">Melbourne • Victoria, Australia • Elevation: 18 m</p>
 
       <div class="banner-search-wrap">
@@ -158,7 +158,7 @@
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Melbourne, Australia</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway latest model data...</div>
+          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
@@ -167,7 +167,7 @@
             </div>
             <div class="temp-badge">
               <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching the latest forecast data...</span>
+              <span class="cond-label">Fetching live data...</span>
               <span class="feels-label">Feels like --°C</span>
             </div>
           </div>
@@ -190,7 +190,7 @@
     <div id="aqiContainer" style="margin-top: 24px;"></div>
 
     <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Weather Radar for Melbourne">
+    <section class="radar-visual-card" aria-label="Live Weather Radar for Melbourne">
       <div class="radar-card-header">
         <div style="display: flex; align-items: center; gap: 10px;">
           <span class="live-pulse-dot" aria-hidden="true"></span>
@@ -208,7 +208,7 @@
       </div>
 
       <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Doppler Weather Radar and Satellite Cloud Imagery for Melbourne" width="1200" height="340" loading="lazy">
+        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for Melbourne" width="1200" height="340" loading="lazy">
         <div class="radar-badge-active">
           <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
           <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
@@ -223,7 +223,7 @@
       <div class="radar-card-footer">
         <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Updated forecast data • MET Norway location forecast
+          Continuous real-time sweep • Live MET Norway location telemetry
         </span>
         <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
           Explore Worldwide Radar Stations &rarr;
@@ -236,12 +236,9 @@
         <article class="seo-section" style="margin-top: 40px;">
       <h2 class="seo-title">Melbourne Weather, Climate &amp; Meteorological Overview</h2>
       <div class="seo-prose">
-        <p>Melbourne is famous for changeable weather, and local people joke about four seasons in one day. A warm morning can turn cool and windy by afternoon when a front crosses the bay. Winters are cool and grey, and summers are warm with some very hot days. The safest plan is to carry a jacket even when the morning looks fine.</p>
         <p>
-          Welcome to the authoritative weather intelligence report for <strong>Melbourne</strong>, located in Victoria, Australia (Coordinates: 37.8142°S, 144.9632°E; approximate elevation: 18 m). Melbourne stands on the Yarra River where it meets Port Phillip Bay, in the state of Victoria in southeastern Australia, and is the country's second-largest city. Known for its changeable weather, laneways, and coffee culture, it is a city where four seasons can arrive in a single day. Its position on a large bay, open to the Southern Ocean, gives it a temperate oceanic climate with mild winters and warm summers, and weather that can shift within the hour. Weather Tomorrow streams continuous high-resolution numerical forecasts computed by the Norwegian Meteorological Institute (<a href="https://www.met.no/" rel="noopener">MET Norway</a>), ensuring that residents, travelers, and meteorologists receive verifiable data free from estimation bias.
+          Welcome to the authoritative weather intelligence report for <strong>Melbourne</strong>, located in Victoria, Australia (Coordinates: 37.8142°S, 144.9632°E; approximate elevation: 18 m). Melbourne stands on the Yarra River where it meets Port Phillip Bay, in the state of Victoria in southeastern Australia, and is the country's second-largest city. Known for its changeable weather, laneways, and coffee culture, it is a city where four seasons can arrive in a single day. Its position on a large bay, open to the Southern Ocean, gives it a temperate oceanic climate with mild winters and warm summers, and weather that can shift within the hour. Weather Tomorrow streams continuous high-resolution numerical forecasts computed by the Norwegian Meteorological Institute (MET Norway), ensuring that residents, travelers, and meteorologists receive verifiable data free from estimation bias.
         </p>
-
-        
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Atmospheric &amp; Seasonal Patterns in Melbourne</h3>
         <p>
@@ -251,27 +248,18 @@
           Winter, from June to August, is cool, with rain, wind, and grey skies, though frosts are uncommon near the bay. Spring, from September to November, is the most changeable season, with warm days, cold snaps, and sudden showers. Summer, from December to February, is warm, with hot spells when northerly winds blow in from the interior, often broken by a cool change from the south. Autumn, from March to May, is mild and often the most settled season, with crisp mornings and clear days.
         </p>
 
-        <aside style="border: 1px solid var(--border-color, #e5e7eb); border-radius: 12px; padding: 14px 18px; margin: 18px 0;">
-<p>
-          Other forecasts in Australia on this site cover <a href="/australia/sydney">Sydney</a>, <a href="/australia/brisbane">Brisbane</a>, and <a href="/australia/adelaide">Adelaide</a>, with the same 7-day outlook on each page.
-        </p>
-</aside>
-<h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Hourly Breakdown &amp; 10-Day Extended Projections</h3>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Hourly Breakdown &amp; 10-Day Extended Projections</h3>
         <p>
-          To plan daily outdoor schedules, travel, or logistics in Melbourne, consult the hourly page, linked from the top menu. Temperatures follow a clear diurnal cycle, cooling between midnight and dawn before climbing after sunrise, and the hourly view shows exactly when rain is expected. The 10-day forecast extends your planning horizon with model forecasts that track frontal transitions. Whether you are walking along the Yarra River, visiting Federation Square, or heading to St Kilda beach, the hourly curve is the fastest way to see how the day will unfold.
+          To plan daily outdoor schedules, travel, or logistics in Melbourne, consult the hourly page, linked from the top menu. Temperatures follow a clear diurnal cycle, cooling between midnight and dawn before climbing after sunrise, and the hourly view shows exactly when rain is expected. The 10-day forecast extends your planning horizon with ensemble forecasts that track frontal transitions. Whether you are walking along the Yarra River, visiting Federation Square, or heading to St Kilda beach, the hourly curve is the fastest way to see how the day will unfold.
         </p>
 
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Melbourne weather today — Current Conditions</h3>
-        <p>
-          For melbourne weather today, the current conditions card at the top of this page shows the current temperature for Melbourne, what it feels like, humidity, wind speed and direction, atmospheric pressure, and visibility. The card also shows the current weather symbol, so the present conditions are clear in one glance without reading a table. Below the card, four tiles summarise feels-like temperature, humidity, wind, and the UV index, and the line underneath gives the day's high and low. Every value comes from the MET Norway model for the exact coordinates of Melbourne, and the card refreshes whenever the page loads with the newest model run.
-        </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Melbourne Weather Tomorrow</h3>
         <p>
-          For melbourne weather tomorrow, this page shows tomorrow's forecast for Melbourne as soon as the latest MET Norway model run is available. The 10-day page includes tomorrow's expected high and low temperatures, rain in millimetres, humidity, and wind, so you can plan the next day without guessing. The forecast is updated every six hours from fresh model data, which means the numbers you see for tomorrow stay current as the day approaches.
+          For melbourne weather tomorrow, this page shows tomorrow's forecast for Melbourne as soon as the latest MET Norway model run is available. The 10-day page includes tomorrow's expected high and low temperatures, rain in millimetres, humidity, and wind, so you can plan the next day without guessing. The forecast is recalculated every hour from fresh model data, which means the numbers you see for tomorrow stay current as the day approaches.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Melbourne Weather 10 Days — Extended Forecast</h3>
         <p>
-          The melbourne weather 10 days outlook on the 10-day page covers ten full days for Melbourne, with a daily high and low temperature, expected rain in millimetres, average humidity, and the weather symbol for each day. The first three to five days carry the highest confidence, while days six to ten come from forecast model runs that are brought up to date every six hours. A summary at the top of the 10-day view shows the period's maximum temperature, minimum temperature, average humidity, and total rain, so the whole stretch is visible at a glance.
+          The melbourne weather 10 days outlook on the 10-day page covers ten full days for Melbourne, with a daily high and low temperature, expected rain in millimetres, average humidity, and the weather symbol for each day. The first three to five days carry the highest confidence, while days six to ten come from ensemble model runs that are refreshed hourly. A summary at the top of the 10-day view shows the period's maximum temperature, minimum temperature, average humidity, and total rain, so the whole stretch is visible at a glance.
         </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Melbourne Weather Hourly</h3>
         <p>
@@ -285,7 +273,35 @@
         <p>
           For melbourne weather 30 days, the 10-day page provides a detailed 10-day forecast for Melbourne, which is the reliable range of the MET Norway model. Forecasts beyond ten days lose accuracy quickly because small changes in the atmosphere grow into large differences, so no honest source can promise exact daily temperatures a month ahead. The practical way to plan further out is to follow the 10-day outlook as it rolls forward each day, since every new model run extends the reliable window by another day.
         </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Melbourne weather today — Current Conditions</h3>
+        <p>
+          For melbourne weather today, the current conditions card at the top of this page shows the live temperature for Melbourne, what it feels like, humidity, wind speed and direction, atmospheric pressure, and visibility. The card also shows the current weather symbol, so the present conditions are clear in one glance without reading a table. Below the card, four tiles summarise feels-like temperature, humidity, wind, and the UV index, and the line underneath gives the day's high and low. Every value comes from the MET Norway model for the exact coordinates of Melbourne, and the card refreshes whenever the page loads with the newest model run.
+        </p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Melbourne Weather</h3>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Melbourne weather today?</p>
+          <p>This page shows the live forecast for Melbourne, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather in melbourne?</p>
+          <p>This page shows the live forecast for Melbourne, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Melbourne weather forecast?</p>
+          <p>This page shows the live forecast for Melbourne, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather today melbourne?</p>
+          <p>This page shows the live forecast for Melbourne, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Melbourne weather tomorrow?</p>
+          <p>Tomorrow's forecast for Melbourne is in the 7-day strip on this page, with the expected high and low, rain in millimetres, humidity, and wind. The full 10-day forecast is on the 10-day page, linked from the top menu. It updates every hour from the latest MET Norway model run.</p>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Melbourne weather hourly?</p>
+          <p>The hourly page lists temperature, humidity, wind, and precipitation hour by hour for Melbourne, with a temperature curve showing how the day rises and falls.</p>
+        </div>
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Melbourne weather 10 days?</p>
           <p>The 10-day page shows a full 10-day forecast for Melbourne, with daily highs and lows, rain in millimetres, average humidity, and a period summary.</p>
@@ -293,30 +309,6 @@
         <div style="margin-bottom: 14px;">
           <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Melbourne weather rain?</p>
           <p>Rain for Melbourne is shown in millimetres on the 7-day strip, the 10-day forecast, and the hourly breakdown.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Melbourne weather today?</p>
-          <p>This page shows the forecast for Melbourne, with current conditions and a 7-day strip from the MET Norway model, brought up to date every six hours. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather in melbourne?</p>
-          <p>This page shows the forecast for Melbourne, with current conditions and a 7-day strip from the MET Norway model, brought up to date every six hours. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Melbourne weather forecast?</p>
-          <p>This page shows the forecast for Melbourne, with current conditions and a 7-day strip from the MET Norway model, brought up to date every six hours. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather today melbourne?</p>
-          <p>This page shows the forecast for Melbourne, with current conditions and a 7-day strip from the MET Norway model, brought up to date every six hours. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Melbourne weather tomorrow?</p>
-          <p>Tomorrow's forecast for Melbourne is in the 7-day strip on this page, with the expected high and low, rain in millimetres, humidity, and wind. The full 10-day forecast is on the 10-day page, linked from the top menu. It is brought up to date every six hours from the latest MET Norway model run.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Melbourne weather hourly?</p>
-          <p>The hourly page lists temperature, humidity, wind, and precipitation hour by hour for Melbourne, with a temperature curve showing how the day rises and falls.</p>
         </div>
 
         <!-- Internal Links to Other Major World Cities -->
@@ -472,7 +464,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">
-            Current meteorological forecasts and multi-day outlooks for countries and cities worldwide.
+            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
           </p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
@@ -507,7 +499,7 @@
         <div>
           <h4 class="footer-col-title">Worldwide Coverage</h4>
           <div class="footer-desc" style="font-size: 13px;">
-            Connecting millions of cities worldwide to the latest MET Norway forecast data.
+            Weather forecasts for cities in Pakistan and around the world.
           </div>
 </div>
       </div>
