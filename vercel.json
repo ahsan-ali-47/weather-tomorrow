@@ -540,6 +540,101 @@
       "source": "/wazirabad",
       "destination": "/pakistan/wazirabad",
       "permanent": true
+    },
+    {
+      "source": "/atlanta",
+      "destination": "/usa/atlanta",
+      "permanent": true
+    },
+    {
+      "source": "/austin",
+      "destination": "/usa/austin",
+      "permanent": true
+    },
+    {
+      "source": "/baltimore",
+      "destination": "/usa/baltimore",
+      "permanent": true
+    },
+    {
+      "source": "/charlotte",
+      "destination": "/usa/charlotte",
+      "permanent": true
+    },
+    {
+      "source": "/cincinnati",
+      "destination": "/usa/cincinnati",
+      "permanent": true
+    },
+    {
+      "source": "/columbus",
+      "destination": "/usa/columbus",
+      "permanent": true
+    },
+    {
+      "source": "/dallas",
+      "destination": "/usa/dallas",
+      "permanent": true
+    },
+    {
+      "source": "/detroit",
+      "destination": "/usa/detroit",
+      "permanent": true
+    },
+    {
+      "source": "/indianapolis",
+      "destination": "/usa/indianapolis",
+      "permanent": true
+    },
+    {
+      "source": "/las-vegas",
+      "destination": "/usa/las-vegas",
+      "permanent": true
+    },
+    {
+      "source": "/memphis",
+      "destination": "/usa/memphis",
+      "permanent": true
+    },
+    {
+      "source": "/nashville",
+      "destination": "/usa/nashville",
+      "permanent": true
+    },
+    {
+      "source": "/orlando",
+      "destination": "/usa/orlando",
+      "permanent": true
+    },
+    {
+      "source": "/pittsburgh",
+      "destination": "/usa/pittsburgh",
+      "permanent": true
+    },
+    {
+      "source": "/sacramento",
+      "destination": "/usa/sacramento",
+      "permanent": true
+    },
+    {
+      "source": "/san-antonio",
+      "destination": "/usa/san-antonio",
+      "permanent": true
+    },
+    {
+      "source": "/san-diego",
+      "destination": "/usa/san-diego",
+      "permanent": true
+    },
+    {
+      "source": "/seattle",
+      "destination": "/usa/seattle",
+      "permanent": true
+    },
+    {
+      "source": "/singapore",
+      "destination": "/singapore/singapore",
+      "permanent": true
     }
   ]
 }
