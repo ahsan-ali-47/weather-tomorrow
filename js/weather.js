@@ -218,7 +218,7 @@ const WeatherRenderer = {
         + '<div class="wt2-stat"><span class="wt2-stat-top"><span class="wt2-stat-icon">' + ((typeof UI !== 'undefined' && UI.svg) ? UI.svg.wind : '') + '</span><span class="wt2-stat-label">' + windSpeedLabel + '</span></span><span class="wt2-stat-val">' + current.windSpeedKmh + ' km/h</span></div>'
         + '</div>'
         + '<div class="wt2-days">'
-        + '<div class="wt2-days-head"><span class="wt2-days-title">' + forecast7DaysLabel + '</span><a href="forecast-10day" class="wt2-viewall">' + viewAllLabel + '</a></div>'
+        + '<div class="wt2-days-head"><span class="wt2-days-title">' + forecast7DaysLabel + '</span><a href="/forecast-10day" class="wt2-viewall">' + viewAllLabel + '</a></div>'
         + '<div class="wt2-days-row">' + dayCards + '</div>'
         + '</div></div>';
       return;
@@ -275,7 +275,7 @@ const WeatherRenderer = {
               <span class="strip-icon">${(typeof UI !== 'undefined' && UI.svg) ? UI.svg.chart : ''}</span>
               <span>${forecast7DaysLabel}</span>
             </div>
-            <a href="forecast-10day" class="strip-link">${viewAllLabel}</a>
+            <a href="/forecast-10day" class="strip-link">${viewAllLabel}</a>
           </div>
 
           <div class="forecast-cards-row">
@@ -313,7 +313,7 @@ const WeatherRenderer = {
             <span style="color: var(--primary); display: inline-flex;">${(typeof UI !== 'undefined' && UI.svg && UI.svg.chart) ? UI.svg.chart : ''}</span>
             <span>7-Day Weather Forecast</span>
           </h2>
-          <a href="forecast-10day" style="color: var(--primary); font-size: 14px; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">View 10-Day Details &rarr;</a>
+          <a href="/forecast-10day" style="color: var(--primary); font-size: 14px; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">View 10-Day Details &rarr;</a>
         </div>
         <div class="forecast-cards-row" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px;">
           ${days.map(d => {
@@ -454,7 +454,7 @@ const WeatherRenderer = {
     container.innerHTML = `
       <div class="weather-error" style="background: var(--card-bg); color: var(--text-main); border-radius: var(--card-radius); padding: 36px 20px; text-align: center; border: 1px solid rgba(239, 68, 68, 0.3);">
         <h3 style="margin: 0 0 8px 0; font-size: 18px; font-weight: 700; color: #EF4444;">${escapeHtml(msg)}</h3>
-        <p style="margin: 0; color: var(--text-muted); font-size: 14px;">Live MET Norway telemetry is currently unavailable. Please check your connection or try again.</p>
+        <p style="margin: 0; color: var(--text-muted); font-size: 14px;">Forecast data from MET Norway is currently unavailable. Please check your connection or try again.</p>
       </div>
     `;
   },

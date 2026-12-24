@@ -36,7 +36,7 @@ function initSearch(inputSelector, dropdownSelector, onSelect) {
         <span class="search-icon">${pinSvg}</span>
         <div class="search-text">
           <span class="search-title">${escapeHtml(item.name)}</span>
-          <span class="search-sub">${escapeHtml(item.country || 'Global City')} • Live Forecast</span>
+          <span class="search-sub">${escapeHtml(item.country || 'Global City')} • Forecast</span>
         </div>
       </li>
     `).join('');

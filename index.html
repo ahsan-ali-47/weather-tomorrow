@@ -5,35 +5,41 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" href="images/logo.png">
   <link rel="apple-touch-icon" href="images/logo.png">
-  <title>Weather Tomorrow — Live Weather &amp; 10-Day Forecast</title>
-  <meta name="description" content="Live weather for any city worldwide — local weather, temperature, humidity, wind, rain and 10-day forecast, powered by MET Norway.">
+  <title>Weather Tomorrow — Today &amp; 10-Day Weather Forecast</title>
+  <meta name="description" content="Check weather today and tomorrow for listed cities. See temperature, rain, humidity, wind and a 10-day forecast from MET Norway.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.weathertomorrow.website/">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Weather Tomorrow — Live Weather &amp; 10-Day Forecast">
-  <meta property="og:description" content="Weather forecasts for your city and around the world. Forecast data from MET Norway and 10-day forecasts.">
+  <meta property="og:title" content="Weather Tomorrow — Today &amp; 10-Day Weather Forecast">
+  <meta property="og:description" content="Check weather today and tomorrow for listed cities, with temperature, rain, humidity, wind and a 10-day forecast from MET Norway.">
   <meta property="og:url" content="https://www.weathertomorrow.website/">
   <meta property="og:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Weather Tomorrow — Live Weather &amp; 10-Day Forecast">
-  <meta name="twitter:description" content="Weather forecasts for your city and around the world. Forecast data from MET Norway and 10-day forecasts.">
+  <meta name="twitter:title" content="Weather Tomorrow — Today &amp; 10-Day Weather Forecast">
+  <meta name="twitter:description" content="Check weather today and tomorrow for listed cities, with temperature, rain, humidity, wind and a 10-day forecast from MET Norway.">
   <meta name="twitter:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <script>try{var __wt=localStorage.getItem('wt-theme');if(__wt==='dark'||__wt==='light')document.documentElement.setAttribute('data-theme',__wt);}catch(e){}</script>
   <link rel="stylesheet" href="css/styles.css?v=dashboard2">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <style>
-    /* Homepage live radar map (scoped to this section only) */
+    /* Homepage radar map and loading skeleton (scoped to this page only) */
     #wt-radar-map { width: 100%; height: 340px; background: #0B1E3A; z-index: 0; }
     #wt-radar-map .leaflet-control-attribution { font-size: 11px; }
     #wt-radar-map .leaflet-control-zoom a { color: #0F172A; }
     #wt-radar-play { border: 0; font: inherit; }
     .wt-radar-fallback { display: flex; align-items: center; justify-content: center; height: 100%; color: #FFFFFF; font-size: 14px; padding: 0 20px; text-align: center; }
     @media (max-width: 640px) { #wt-radar-map { height: 300px; } }
+    .wt-skeleton-card { background: var(--card-bg, #FFFFFF); border: 1px solid var(--border-color, #E2E8F0); border-radius: var(--card-radius, 16px); padding: 28px; }
+    .wt-skeleton-line { height: 16px; border-radius: 8px; margin: 0 0 14px; background: linear-gradient(90deg, rgba(148,163,184,.25), rgba(148,163,184,.45), rgba(148,163,184,.25)); background-size: 200% 100%; animation: wt-shimmer 1.4s infinite; }
+    .wt-skeleton-line.wide { width: 72%; } .wt-skeleton-line.mid { width: 48%; } .wt-skeleton-line.big { width: 38%; height: 44px; }
+    .wt-skeleton-row { display: flex; gap: 12px; margin-top: 20px; } .wt-skeleton-row .wt-skeleton-line { flex: 1; height: 54px; margin: 0; }
+    .wt-loading-note { color: var(--text-muted, #64748B); font-size: 14px; margin: 0 0 16px; }
+    @keyframes wt-shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
   </style>
 
   <!-- Schema.org JSON-LD -->
@@ -46,7 +52,7 @@
       "@id": "https://www.weathertomorrow.website/#website",
       "url": "https://www.weathertomorrow.website/",
       "name": "Weather Tomorrow",
-      "description": "Accurate world weather information, hourly forecasts and 10-day forecasts powered by MET Norway.",
+      "description": "Today, tomorrow and 10-day forecasts for cities in Pakistan and other countries, using data from MET Norway.",
       "potentialAction": {
         "@type": "SearchAction",
         "target": "https://www.weathertomorrow.website/city?name={search_term_string}",
@@ -59,34 +65,34 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Where does Weather Tomorrow get its weather data?",
+          "name": "Why can two websites show different temperatures for the same city?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "All forecast data is computed by MET Norway Locationforecast 2.0 numerical models, adhering to strict CC BY 4.0 open scientific data standards."
+            "text": "Websites use different computer models, and they update at different times. A small difference of one or two degrees is normal."
           }
         },
         {
           "@type": "Question",
-          "name": "How accurate is the 10-day forecast?",
+          "name": "Why does it sometimes feel hotter than the temperature shown?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Days 1 to 3 are generally the most reliable, with temperature and general precipitation patterns usually close to what is observed. Projections for days 4 to 10 represent ensemble statistical models refreshed every six hours."
+            "text": "Humidity and still air make sweat dry slowly, so your body feels hotter. Strong sun adds to this. That is why city pages also show a feels-like temperature."
           }
         },
         {
           "@type": "Question",
-          "name": "How is air quality and smog measured?",
+          "name": "What should I check before a long trip by road?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Air quality is explained using the standard index bands for PM2.5 and other pollutants. Live sensor readings appear only when OpenAQ ground-station data is available for a city — no numbers are ever invented."
+            "text": "Check rain in millimetres, wind and the morning condition for the start city, the end city and the places in between. If the morning is foggy, leaving later can be safer."
           }
         },
         {
           "@type": "Question",
-          "name": "What's the weather tomorrow?",
+          "name": "Can I check the place where I am now?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Open your city page on Weather Tomorrow and look at the 10-day outlook: tomorrow's expected high and low, rain in millimetres, humidity and wind are shown there, updated every six hours from MET Norway."
+            "text": "Yes. When this page opens, it uses your internet (IP) address to guess your city for the top card. Your exact location is used only if you press My location and say yes in your browser."
           }
         }
       ]
@@ -116,7 +122,6 @@
       <nav class="main-nav" aria-label="Main Navigation">
         <a href="index" class="nav-link active">Home</a>
         <a href="forecast-10day" class="nav-link">10-Day</a>
-        <a href="hourly" class="nav-link">Hourly</a>
         <a href="aqi" class="nav-link">AQI/Smog</a>
         <a href="about" class="nav-link">About</a>
         <a href="blog" class="nav-link">Blog</a>
@@ -141,7 +146,6 @@
     <div id="mobileDrawer" class="mobile-drawer" role="menu">
       <a href="index" class="mobile-nav-link">Home</a>
       <a href="forecast-10day" class="mobile-nav-link">10-Day</a>
-      <a href="hourly" class="mobile-nav-link">Hourly</a>
       <a href="aqi" class="mobile-nav-link">AQI/Smog</a>
       <a href="about" class="mobile-nav-link">About</a>
       <a href="blog" class="mobile-nav-link">Blog</a>
@@ -154,8 +158,8 @@
   <section class="hero-section">
     <div class="container hero-inner">
       <h1 class="hero-title">Weather <span class="hero-accent">Tomorrow</span></h1>
-      <p class="hero-subtitle" data-i18n="heroSubtitle">
-        See the weather tomorrow and the weather today for any city. Check weather Karachi, weather Islamabad, Lahore weather, weather Gujranwala, weather Sahiwal and weather Chakwal — with live temperature, hourly forecast, 10-day forecast, rain in millimetres, powered by MET Norway.
+      <p class="hero-subtitle">
+        Check the weather today and tomorrow in <a href="pakistan/karachi">Karachi</a>, <a href="pakistan/lahore">Lahore</a>, <a href="pakistan/islamabad">Islamabad</a>, <a href="pakistan/multan">Multan</a> and other listed cities: temperature, rain in millimetres, humidity, wind and the next 10 days.
       </p>
 
       <!-- Autocomplete Search Bar -->
@@ -168,7 +172,7 @@
             class="search-input"
             placeholder="Enter city name..."
             autocomplete="off"
-            aria-label="Search city or location worldwide"
+            aria-label="Search city or location"
             data-i18n="searchPlaceholder"
           >
           <button type="button" id="citySearchBtn" class="search-btn">
@@ -176,7 +180,7 @@
           </button>
         </div>
 
-        <!-- Live Dropdown Suggestions Card -->
+        <!-- Search Suggestions Card -->
         <div id="searchDropdown" class="search-dropdown" role="listbox"></div>
       </div>
 
@@ -185,40 +189,17 @@
 
   <!-- Main Weather Dashboard Section -->
   <main class="container" style="margin-top: 36px; margin-bottom: 50px;">
-    <!-- Live Weather Card for Default / Selected City -->
-    <div id="weatherCardContainer">
-      <div class="wt2-hero wt2--cloudy">
-        <div class="wt2-top">
-          <div class="wt2-city">
-            <span class="location-pin"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
-            <span class="city-name">Lahore, Pakistan</span>
-          </div>
-          <div class="updated-time">Loading forecast data from MET Norway...</div>
-        </div>
-        <div class="wt2-main">
-          <div class="wt2-icon">
-            <svg viewBox="0 0 64 64" fill="none" class="w-icon"><circle cx="32" cy="32" r="16" fill="#FBBF24" /></svg>
-          </div>
-          <div class="wt2-tempblock">
-            <span class="wt2-temp">--&deg;C</span>
-            <span class="wt2-cond">Fetching live data...</span>
-            <span class="wt2-sub">Feels like --&deg;C</span>
-          </div>
-        </div>
-        <div class="wt2-stats">
-          <div class="wt2-stat"><span class="wt2-stat-top"><span class="wt2-stat-label">Feels like</span></span><span class="wt2-stat-val">--&deg;C</span></div>
-          <div class="wt2-stat"><span class="wt2-stat-top"><span class="wt2-stat-label">Humidity</span></span><span class="wt2-stat-val">--%</span></div>
-          <div class="wt2-stat"><span class="wt2-stat-top"><span class="wt2-stat-label">Wind Speed</span></span><span class="wt2-stat-val">-- km/h</span></div>
-        </div>
-        <div class="wt2-days">
-          <div class="wt2-days-head"><span class="wt2-days-title">7 Days Forecast</span><a href="forecast-10day" class="wt2-viewall">View All &rarr;</a></div>
-          <div class="wt2-days-row">
-            <div class="wt2-day is-today"><span class="wt2-day-name">--</span><span class="wt2-day-date">--</span><span class="wt2-day-temps">--&deg; / --&deg;</span><span class="wt2-day-rain">-- mm</span></div>
-          </div>
-        </div>
+    <!-- Weather Card for Default / Selected City: skeleton until forecast data arrives -->
+    <div id="weatherCardContainer" aria-busy="true">
+      <div class="wt-skeleton-card" role="status" aria-label="Loading weather forecast">
+        <p class="wt-loading-note">Loading forecast…</p>
+        <div class="wt-skeleton-line mid"></div>
+        <div class="wt-skeleton-line big"></div>
+        <div class="wt-skeleton-line wide"></div>
+        <div class="wt-skeleton-row"><div class="wt-skeleton-line"></div><div class="wt-skeleton-line"></div><div class="wt-skeleton-line"></div></div>
+        <div class="wt-skeleton-row"><div class="wt-skeleton-line"></div><div class="wt-skeleton-line"></div><div class="wt-skeleton-line"></div><div class="wt-skeleton-line"></div></div>
       </div>
     </div>
-
 
                 <!-- My Location (tap only: browser geolocation, never automatic) -->
         <div style="text-align:center; margin-top: 16px;">
@@ -226,7 +207,7 @@
         </div>
 
 <!-- Air Quality / Smog Block -->
-    <div id="aqiContainer" style="margin-top: 24px;"></div>
+    <div id="aqiContainer" style="margin-top: 24px;" aria-busy="true"><div class="wt-skeleton-card" role="status" aria-label="Loading air quality"><p class="wt-loading-note">Loading air quality…</p><div class="wt-skeleton-line wide"></div></div></div>
 
     <!-- 4 Feature Badges matching reference mockup -->
     <section class="badges-grid" style="margin-top: 36px;">
@@ -235,8 +216,8 @@
           <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
         </div>
         <div>
-          <div class="badge-title" data-i18n="realTimeUpdates">Real-Time Updates</div>
-          <div class="badge-sub">Fresh forecast data from the MET Norway model</div>
+          <div class="badge-title">Forecast Data</div>
+          <div class="badge-sub">Temperature, rain, humidity and wind on city pages</div>
         </div>
       </div>
 
@@ -245,8 +226,8 @@
           <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10z"></path></svg>
         </div>
         <div>
-          <div class="badge-title" data-i18n="worldwideCoverage">Worldwide Coverage</div>
-          <div class="badge-sub">Cities around the world mapped via OpenStreetMap</div>
+          <div class="badge-title">20 Countries</div>
+          <div class="badge-sub">City pages in Pakistan and 19 other countries</div>
         </div>
       </div>
 
@@ -255,8 +236,8 @@
           <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
         </div>
         <div>
-          <div class="badge-title" data-i18n="accurateForecast">Accurate Forecast</div>
-          <div class="badge-sub">High-resolution scientific numerical weather models</div>
+          <div class="badge-title">MET Norway Forecast</div>
+          <div class="badge-sub">Model data from Norway's national weather service</div>
         </div>
       </div>
 
@@ -265,30 +246,30 @@
           <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
         </div>
         <div>
-          <div class="badge-title" data-i18n="freeForever">100% Free</div>
-          <div class="badge-sub">Open meteorological data with zero subscription barriers</div>
+          <div class="badge-title">Free to Use</div>
+          <div class="badge-sub">No account and no payment needed</div>
         </div>
       </div>
     </section>
 
-    <!-- Live Weather Radar Section -->
+    <!-- Weather Radar Map Section -->
     <section class="popular-cities-section" style="margin-top: 50px;">
       <div class="section-header">
         <div>
-          <h2 class="section-title">Live Weather Radar</h2>
-          <p class="section-subtitle">Watch live rain and storms move across the map, updated every 10 minutes.</p>
+          <h2 class="section-title">Weather Radar Map</h2>
+          <p class="section-subtitle">This map shows recent rain from RainViewer. Press play to see how the rain area moved.</p>
         </div>
       </div>
 
       <div class="radar-visual-card">
         <div class="radar-card-header">
-          <span style="display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: var(--text-main);"><span class="live-pulse-dot"></span>Live radar</span>
+          <span style="display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: var(--text-main);">Recent rain map</span>
           <div class="radar-layer-pills" role="group" aria-label="Radar animation controls">
             <button type="button" class="radar-pill" id="wt-radar-play" aria-pressed="false">&#9654; Play</button>
             <span class="radar-pill" id="wt-radar-time" style="cursor: default;">Loading&hellip;</span>
           </div>
         </div>
-        <div id="wt-radar-map" role="application" aria-label="Live weather radar map"></div>
+        <div id="wt-radar-map" role="application" aria-label="Weather radar map showing recent rain"></div>
         <div class="radar-card-footer">
           <span>Radar data &copy; RainViewer, map &copy; OpenStreetMap contributors</span>
           <span id="wt-radar-updated"></span>
@@ -296,97 +277,39 @@
       </div>
     </section>
 
-    <!-- SEO Information Section -->
-    <section class="container" style="padding: 0;">
-      <article class="seo-section">
-        <h2 class="seo-title">World Meteorological Forecasts &amp; Global Climate Guide</h2>
-        <div class="seo-prose">
-          <p>
-            Weather Tomorrow delivers weather forecasts, hourly forecasts, and extended 10-day meteorological forecasts across all world regions. Every metric displayed on our platform is sourced directly from MET Norway (api.met.no), one of the world's leading meteorological agencies operating under the World Meteorological Organization (WMO) protocols.
-          </p>
-
-          <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 24px 0 10px 0;">Worldwide Climate &amp; Seasonal Patterns</h3>
-          <p>
-            Global weather dynamics vary significantly across climatic zones. Maritime climates across the British Isles and Western Europe enjoy temperate conditions tempered by the North Atlantic Current. North American regions experience dramatic continental air mass shifts resulting in diverse seasonal extremes. In equatorial and subtropical zones, monsoons and trade winds produce distinct wet and dry seasons, while arid regions across the Middle East encounter intense solar radiation and minimal humidity.
-          </p>
-
-          <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 24px 0 10px 0;">Frequently Asked Questions</h3>
-          <div class="faq-list">
-            <div class="faq-item">
-              <button class="faq-question" type="button">
-                <span>Where does Weather Tomorrow get its weather data?</span>
-                <span class="faq-toggle-icon">+</span>
-              </button>
-              <div class="faq-answer" style="display: none;">
-                All forecast data is computed by MET Norway Locationforecast 2.0 numerical models, adhering to strict CC BY 4.0 open scientific data standards.
-              </div>
-            </div>
-
-            <div class="faq-item">
-              <button class="faq-question" type="button">
-                <span>How accurate is the 10-day forecast?</span>
-                <span class="faq-toggle-icon">+</span>
-              </button>
-              <div class="faq-answer" style="display: none;">
-                Days 1 to 3 are generally the most reliable, with temperature and general precipitation patterns usually close to what is observed. Projections for days 4 to 10 represent ensemble statistical models refreshed every six hours.
-              </div>
-            </div>
-
-            <div class="faq-item">
-              <button class="faq-question" type="button">
-                <span>How is air quality and smog measured?</span>
-                <span class="faq-toggle-icon">+</span>
-              </button>
-              <div class="faq-answer" style="display: none;">
-                Air quality is explained using the standard index bands for PM2.5 and other pollutants. Live sensor readings appear only when OpenAQ ground-station data is available for a city — no numbers are ever invented.
-              </div>
-            </div>
-            <div class="faq-item">
-              <button class="faq-question" type="button">
-                <span>What's the weather tomorrow?</span>
-                <span class="faq-toggle-icon">+</span>
-              </button>
-              <div class="faq-answer" style="display: none;">
-                Open your city page on Weather Tomorrow and look at the 10-day outlook: tomorrow's expected high and low, rain in millimetres, humidity and wind are shown there, updated every six hours from MET Norway.
-              </div>
-            </div>
+    <article class="seo-section">
+      <h2 class="seo-title">How to Check the Weather Today and Tomorrow</h2>
+      <div class="seo-prose">
+        <p>Use the search box at the top to find a place, or open a listed city page such as <a href="pakistan/lahore">Lahore</a>, <a href="pakistan/karachi">Karachi</a>, <a href="pakistan/islamabad">Islamabad</a> or <a href="pakistan/multan">Multan</a>. City pages show temperature, how hot or cold it may feel, humidity, wind and rain for today, tomorrow and the next 10 days. The data comes from MET Norway, the national weather service of Norway. It is made by a computer model, not a thermometer in your street, so a small local change is always possible.</p>
+        <p>The card near the top shows the first seven days for one city. For all ten days, open the city page or the <a href="forecast-10day">10-day forecast page</a>.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 24px 0 10px 0;">What the Numbers Mean</h3>
+        <p>Temperature is shown in degrees Celsius. Feels-like temperature tells you how the air may feel on your skin after wind and humidity are counted. Humidity tells you how much water is in the air; high humidity can make a hot day feel heavier. Wind speed tells you how fast the air is moving. Rain is shown in millimetres, which is more useful than a simple chance: about 1 mm is a light shower, about 5 mm is steady rain, and 20 mm or more in one day is heavy rain.</p>
+        <p>Today and tomorrow are usually close to what happens. The first three days are usually the most correct. Days four to seven show if a hot, cold or rainy pattern is coming. Days eight to ten are only a rough guide and may change. Our <a href="blog-10-day-forecast">10-day forecast accuracy guide</a> explains this in simple words.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 24px 0 10px 0;">Pakistan Cities and Cities in Other Countries</h3>
+        <p>Many readers start with Pakistan. You can check <a href="pakistan/rawalpindi">Rawalpindi</a>, <a href="pakistan/faisalabad">Faisalabad</a>, <a href="pakistan/peshawar">Peshawar</a>, <a href="pakistan/quetta">Quetta</a>, <a href="pakistan/gujranwala">Gujranwala</a>, <a href="pakistan/sialkot">Sialkot</a>, <a href="pakistan/hyderabad">Hyderabad</a>, <a href="pakistan/bahawalpur">Bahawalpur</a> and <a href="pakistan/sargodha">Sargodha</a>. Hill and northern places such as <a href="pakistan/murree">Murree</a>, <a href="pakistan/abbottabad">Abbottabad</a>, <a href="pakistan/gilgit">Gilgit</a> and <a href="pakistan/skardu">Skardu</a> can be much colder than the plains on the same day, so always check the exact city before a trip.</p>
+        <p>We also have city pages in other countries, for example <a href="united-kingdom/london">London</a>, <a href="usa/new-york">New York</a>, <a href="japan/tokyo">Tokyo</a>, <a href="france/paris">Paris</a>, <a href="united-arab-emirates/dubai">Dubai</a> and <a href="australia/sydney">Sydney</a>. The <a href="countries">countries page</a> lists the countries and cities we cover. We do not have a fixed page for every city, but search can still look up many places.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 24px 0 10px 0;">Rain, Smog and Safety</h3>
+        <p>Rain can change a plan faster than temperature. Before school, work, a wedding or a long drive, check both the rain amount and the day it falls on. The map above shows where rain fell recently. It cannot tell exactly where rain will fall next. For strong weather, read the <a href="alerts">weather alerts guide</a> and follow advice from your local weather office.</p>
+        <p>Air quality matters in winter, mainly in Punjab. The <a href="aqi">AQI and smog page</a> explains the Air Quality Index in simple bands: 0 to 50 is good, 51 to 100 is moderate, 101 to 150 is unhealthy for sensitive people, 151 to 200 is unhealthy, 201 to 300 is very unhealthy, and above 300 is hazardous. A reading is shown only when OpenAQ station data is available. Our <a href="blog-smog-lahore">smog in Lahore guide</a> explains why smog forms and how families can stay safer. You can also use the <a href="current-location">current location page</a> to check the forecast near you.</p>
+        <h2 class="seo-title" style="margin-top: 28px;">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" type="button"><span>Why can two websites show different temperatures for the same city?</span><span class="faq-toggle-icon">+</span></button>
+            <div class="faq-answer" style="display: none;">Websites use different computer models, and they update at different times. A small difference of one or two degrees is normal.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button"><span>Why does it sometimes feel hotter than the temperature shown?</span><span class="faq-toggle-icon">+</span></button>
+            <div class="faq-answer" style="display: none;">Humidity and still air make sweat dry slowly, so your body feels hotter. Strong sun adds to this. That is why city pages also show a feels-like temperature.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button"><span>What should I check before a long trip by road?</span><span class="faq-toggle-icon">+</span></button>
+            <div class="faq-answer" style="display: none;">Check rain in millimetres, wind and the morning condition for the start city, the end city and the places in between. If the morning is foggy, leaving later can be safer.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button"><span>Can I check the place where I am now?</span><span class="faq-toggle-icon">+</span></button>
+            <div class="faq-answer" style="display: none;">Yes. When this page opens, it uses your internet (IP) address to guess your city for the top card. Your exact location is used only if you press My location and say yes in your browser.</div>
           </div>
         </div>
-      </article>
-    </section>
-  <!-- PROSE-800 -->
-
-    <article class="seo-section">
-      <h2 class="seo-title">Weather Tomorrow &amp; Today — Your Complete Weather Guide</h2>
-      <div class="seo-prose">
-        <p>Weather Tomorrow is a free weather website that shows you the weather today, the weather tomorrow, and the next 10 days for any city in the world. Type a city name in the search box above and you get the current temperature, the feels-like temperature, humidity, wind speed, rain in millimetres — all from forecast data powered by MET Norway, Norway's national weather service. There is no account to create and nothing to pay. The weather is free, and it should stay free.</p>
-        <p>Most people check the weather for one of two reasons: they want to know the weather today, or they want to know the weather tomorrow. Both answers are on every city page. Today's weather tells you what to wear right now and whether you need an umbrella. Tomorrow's weather helps you plan the next day — a journey, an outdoor event, or a day of work outside. The 10-day forecast goes further and shows the pattern for the whole week ahead, so you can see whether a hot spell, a rainy spell, or a cold spell is coming.</p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 24px 0 10px 0;">How to Check the Weather for Your City</h3>
-        <p>Checking the weather on this site takes seconds. Type your city in the search box and pick it from the suggestions, or tap one of the popular cities below the search box — London, New York, Tokyo, Paris, Dubai, Sydney, Karachi and more. Every city has its own page with the full forecast: the current conditions at the top, the hourly forecast below it, and the 10-day forecast further down. If your city is in Pakistan, you will find pages for Lahore, Karachi, Islamabad, Rawalpindi, Multan, Faisalabad, Peshawar, Quetta, Gujrat, Sialkot, Hyderabad, Bahawalpur, Sargodha, Murree, Mardan, Layyah, Mansehra, Haripur, Jhelum, Mirpur, Rawalakot, Narowal, Toba Tek Singh, Rahim Yar Khan and Abbottabad, with more cities added regularly.</p>
-        <p>The weather report on each city page is built around the numbers that actually matter. Temperature is measured in degrees Celsius. Feels-like temperature tells you how hot or cold it really feels, after wind and humidity are counted. Humidity tells you how much moisture is in the air. Wind speed and direction tell you how strong the wind is and where it comes from. Rain is shown in millimetres, not a vague percentage, so you know exactly how much rain is expected: 1 mm is a light shower, 5 mm is steady rain, and 20 mm or more in a day is heavy rain.</p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 24px 0 10px 0;">Weather Today, Weather Tomorrow and the 10-Day Forecast</h3>
-        <p>Today's forecast is usually the most reliable forecast, because today is already happening and the weather model has fresh measurements. Tomorrow's forecast is almost as reliable — tomorrow is only one day away, so the model has little time to go wrong. The 10-day forecast is best used in a different way: trust the first three days in detail, use days four to seven for the general trend, and treat days eight to ten as a rough direction. If you want the full explanation of how accurate the 10-day forecast really is, read our guide on the <a href="blog-10-day-forecast">10-day forecast accuracy</a>.</p>
-        <p>Our <a href="forecast-10day">10 day forecast</a> page shows the weather this week at a glance — the full outlook for the next ten days, so you can see the pattern for the whole week ahead before you pick a day.</p>
-        <p>The hourly forecast is the most useful tool for planning a single day. It shows the temperature hour by hour, with a curve you can read at a glance, and rain hour by hour, so you can see exactly when the rain starts and stops. If you are planning a morning walk, an afternoon journey, or an evening event, the hourly forecast tells you the best hour to go out. The <a href="hourly">hourly forecast page</a> explains how to read it in detail.</p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 24px 0 10px 0;">Rain, Smog and Air Quality</h3>
-        <p>Rain is one of the things that change a day more than temperature. Rain in millimetres is shown on every city page and on the hourly page. Air quality is explained on the <a href="aqi">AQI &amp; Smog page</a>, where the Air Quality Index turns pollution into one simple number: below 50 is good, 101 to 150 is unhealthy for sensitive people, 151 to 200 is unhealthy for everyone, and above 300 is hazardous. In winter, Lahore and other cities in Punjab face heavy smog, and our <a href="blog-smog-lahore">smog in Lahore guide</a> explains what causes it and how to stay safe.</p>
-        <p>Weather Tomorrow covers the whole world, not just Pakistan. The <a href="countries">countries page</a> lists 20 countries with their cities, from the United Kingdom and the United States to the United Arab Emirates, Saudi Arabia, Japan, Australia and more. Wherever you are going, check the weather before you travel — a five-minute check can save a ruined day.</p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 24px 0 10px 0;">What's the Weather</h3>
-        <p>
-          If you are asking what's the weather, start with the search box at the top of this page or pick your city from the list below. Every city page shows the current temperature, what it feels like, humidity, wind and rain in millimetres — all from the MET Norway forecast model.
-        </p>
-        <p>
-          You can also check the weather near me with one tap: the <a href="current-location">current location page</a> finds where you are and shows your local weather, temperature, and hourly forecast instantly.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 24px 0 10px 0;">Temp Today</h3>
-        <p>
-          For temp today in your city, open the city page and look at the current conditions card at the top. It shows the live temperature, the feels-like temperature, and the day's high and low, and it refreshes every six hours with the newest model run.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 24px 0 10px 0;">Weather Forecast Tomorrow</h3>
-        <p>
-          For the weather forecast tomorrow, every city page shows tomorrow's expected high and low temperatures, rain in millimetres, humidity, and wind in the 10-day outlook. Tomorrow's forecast is almost as reliable as today's, because tomorrow is only one day away.
-        </p>
-        <p>Every city page also has a weather radar view, so you can see rain and storms on the map before you step outside. And if severe weather is coming, the <a href="alerts">weather alerts guide</a> explains every warning, watch and advisory in plain words.</p>
       </div>
     </article>
 
@@ -399,7 +322,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">
-            Accurate, fast, and transparent weather intelligence for countries and cities worldwide.
+            Simple weather forecasts for cities in Pakistan and other countries.
           </p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
@@ -410,11 +333,10 @@
         </div>
 
         <div>
-          <h4 class="footer-col-title">Navigation</h4>
+          <h3 class="footer-col-title">Navigation</h3>
           <ul class="footer-links">
             <li><a href="index" class="footer-link">Home</a></li>
             <li><a href="forecast-10day" class="footer-link">10-Day Forecast</a></li>
-            <li><a href="hourly" class="footer-link">Hourly Forecast</a></li>
             <li><a href="aqi" class="footer-link">AQI &amp; Smog</a></li>
             <li><a href="blog" class="footer-link">Blog</a></li>
             <li><a href="alerts" class="footer-link">Weather Alerts</a></li>
@@ -422,7 +344,7 @@
         </div>
 
         <div>
-          <h4 class="footer-col-title">Company</h4>
+          <h3 class="footer-col-title">Company</h3>
           <ul class="footer-links">
             <li><a href="about" class="footer-link">About Us</a></li>
             <li><a href="privacy" class="footer-link">Privacy Policy</a></li>
@@ -433,9 +355,9 @@
         </div>
 
         <div>
-          <h4 class="footer-col-title">Worldwide Coverage</h4>
+          <h3 class="footer-col-title">Cities and Countries</h3>
           <div class="footer-desc" style="font-size: 13px;">
-            Connecting cities worldwide to live meteorological telemetry.
+            Forecast data from MET Norway for the cities listed on this site.
           </div>
 </div>
       </div>

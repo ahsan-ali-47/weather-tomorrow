@@ -1,4 +1,4 @@
-/* Weather Tomorrow — homepage live weather radar.
+/* Weather Tomorrow — homepage rain radar map.
    Leaflet (free CDN) + RainViewer radar tiles (free, no API key) over an
    OpenStreetMap base layer. Loads lazily: Leaflet is only fetched when the
    radar section scrolls into view, so the homepage stays fast. If the map
@@ -60,7 +60,7 @@
           var host = (data && data.host) || 'https://tilecache.rainviewer.com';
           var frames = ((data && data.radar && data.radar.past) || []).slice(-8);
           if (!frames.length) {
-            showFallback('Live radar is temporarily unavailable. Please try again shortly.');
+            showFallback('The rain radar map is temporarily unavailable. Please try again shortly.');
             return;
           }
 
@@ -105,10 +105,10 @@
           }
         })
         .catch(function () {
-          showFallback('Live radar is temporarily unavailable. Please try again shortly.');
+          showFallback('The rain radar map is temporarily unavailable. Please try again shortly.');
         });
     } catch (e) {
-      showFallback('Live radar could not be loaded. Please try again shortly.');
+      showFallback('The rain radar map could not be loaded. Please try again shortly.');
     }
   }
 
@@ -119,7 +119,7 @@
       loadScript('https://unpkg.com/leaflet@1.9.4/dist/leaflet.js')
         .then(initMap)
         .catch(function () {
-          showFallback('Live radar could not be loaded. Please check your connection and try again.');
+          showFallback('The rain radar map could not be loaded. Please check your connection and try again.');
         });
     } else {
       initMap();
