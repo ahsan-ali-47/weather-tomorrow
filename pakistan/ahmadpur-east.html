@@ -6,19 +6,19 @@
   <link rel="icon" type="image/png" href="/images/logo.png">
   <link rel="apple-touch-icon" href="/images/logo.png">
   <title>Ahmadpur East Weather &amp; 10-Day Forecast — Weather Tomorrow</title>
-  <meta name="description" content="Ahmadpur East weather forecast today and tomorrow, rain in millimetres, humidity, wind and 10-day outlook from MET Norway, with hot dry days near the.">
+  <meta name="description" content="Ahmadpur East forecast for today, tomorrow and 10 days: MET Norway temperature, rain and wind, plus notes on Cholistan heat, dust and scarce showers.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.weathertomorrow.website/pakistan/ahmadpur-east">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ahmadpur East Weather &amp; 10-Day Forecast — Weather Tomorrow">
-  <meta property="og:description" content="Ahmadpur East weather forecast today and tomorrow, rain in millimetres, humidity, wind and 10-day outlook from MET Norway, with hot dry days near the.">
+  <meta property="og:description" content="Ahmadpur East forecast for today, tomorrow and 10 days: MET Norway temperature, rain and wind, plus notes on Cholistan heat, dust and scarce showers.">
   <meta property="og:url" content="https://www.weathertomorrow.website/pakistan/ahmadpur-east">
   <meta property="og:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Ahmadpur East Weather — Weather Tomorrow">
-  <meta name="twitter:description" content="Ahmadpur East weather forecast today and tomorrow, rain in millimetres, humidity, wind and 10-day outlook from MET Norway, with hot dry days near the.">
+  <meta name="twitter:description" content="Ahmadpur East forecast for today, tomorrow and 10 days: MET Norway temperature, rain and wind, plus notes on Cholistan heat, dust and scarce showers.">
   <meta name="twitter:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <script>try{var __wt=localStorage.getItem('wt-theme');if(__wt==='dark'||__wt==='light')document.documentElement.setAttribute('data-theme',__wt);}catch(e){}</script>
@@ -61,6 +61,17 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Weather Tomorrow">
   <script src="/pwa.js" defer></script>
+  <style>
+    .wt-skeleton{position:relative;overflow:hidden;background:var(--border-color);border-radius:8px;color:transparent!important}
+    .wt-skeleton::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);animation:wt-shimmer 1.4s infinite}
+    @keyframes wt-shimmer{100%{transform:translateX(100%)}}
+    .wt-skeleton-line{display:block;height:14px;margin:8px 0}
+    .wt-skeleton-temp{display:block;width:150px;max-width:70%;height:52px;margin:6px 0}
+    .wt-skeleton-icon{width:72px;height:72px;border-radius:50%}
+    .wt-skeleton-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-top:16px}
+    .wt-skeleton-card{min-height:118px;border:1px solid var(--border-color);border-radius:12px;padding:16px;background:var(--card-bg)}
+    @media (prefers-reduced-motion:reduce){.wt-skeleton::after{animation:none}}
+  </style>
 </head>
 <body>
 
@@ -77,7 +88,6 @@
       <nav class="main-nav" aria-label="Main Navigation">
         <a href="/index" class="nav-link">Home</a>
         <a href="/forecast-10day" class="nav-link">10-Day</a>
-        <a href="/hourly" class="nav-link">Hourly</a>
         <a href="/aqi" class="nav-link">AQI/Smog</a>
         <a href="/about" class="nav-link">About</a>
         <a href="/blog" class="nav-link">Blog</a>
@@ -102,7 +112,6 @@
     <div id="mobileDrawer" class="mobile-drawer" role="menu">
       <a href="/index" class="mobile-nav-link">Home</a>
       <a href="/forecast-10day" class="mobile-nav-link">10-Day</a>
-      <a href="/hourly" class="mobile-nav-link">Hourly</a>
       <a href="/aqi" class="mobile-nav-link">AQI/Smog</a>
       <a href="/about" class="mobile-nav-link">About</a>
       <a href="/blog" class="mobile-nav-link">Blog</a>
@@ -116,7 +125,7 @@
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
       <h1 class="banner-title">Weather Ahmadpur East</h1>
-      <p class="banner-subtitle">Check the weather Ahmadpur East today — temperature and 7-day outlook for Ahmadpur East, Punjab, Pakistan. See rain in Ahmadpur East, humidity, wind speed and air quality, powered by MET Norway.</p>
+      <p class="banner-subtitle">In Ahmadpur East, dry Cholistan-side air makes summer afternoons harsh. Check today's heat, humidity and wind, plus rain chances over the next 10 days in this Punjab city.</p>
       <p class="banner-subtitle">Ahmadpur East • Punjab, Pakistan • Elevation: 113 m</p>
 
       <div class="banner-search-wrap">
@@ -134,83 +143,58 @@
 
   <main class="container" style="margin-top: 30px; margin-bottom: 50px;">
     <!-- Main Weather Card -->
-    <div id="weatherCardContainer">
+    <div id="weatherCardContainer" aria-busy="true" role="status" aria-label="Fetching Ahmadpur East weather from MET Norway…">
       <div class="weather-hero-card">
         <div class="card-head">
           <div class="city-title-group">
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Ahmadpur East, Pakistan</span>
           </div>
-          <div class="updated-time">Loading the MET Norway forecast...</div>
+          <div class="updated-time">Fetching Ahmadpur East weather from MET Norway…</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
-            <div class="weather-icon-large">
-              <svg viewBox="0 0 64 64" fill="none" class="w-icon"><circle cx="32" cy="32" r="16" fill="#FBBF24" /></svg>
-            </div>
+            <div class="weather-icon-large"><span class="wt-skeleton wt-skeleton-icon" aria-hidden="true"></span></div>
             <div class="temp-badge">
-              <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching forecast data...</span>
-              <span class="feels-label">Feels like --°C</span>
+              <span class="temp-big wt-skeleton wt-skeleton-temp" aria-hidden="true"></span>
+              <span class="cond-label">Fetching Ahmadpur East weather from MET Norway…</span>
+              <span class="feels-label wt-skeleton wt-skeleton-line" aria-hidden="true"></span>
             </div>
           </div>
           <div class="metrics-grid">
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val">--%</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val">-- km/h</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val">--</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val">-- hPa</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val">-- km</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F59E0B" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></span><span class="metric-label">UV Index</span><span class="metric-val">--</span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F59E0B" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></span><span class="metric-label">UV Index</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- 7-Day & 10-Day Projections Container -->
-    <div id="forecastContainer" style="margin-top: 24px;"></div>
+    <!-- 10-Day Projections Container -->
+    <div id="forecastContainer" style="margin-top: 24px;" aria-busy="true" role="status" aria-label="Preparing the coming week around Ahmadpur East…"><div class="forecast-section-block" style="background: var(--card-bg); border-radius: var(--card-radius); padding: 24px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><p style="margin:0;color:var(--text-muted);font-weight:600;">Preparing the coming week around Ahmadpur East…</p><div class="wt-skeleton-grid"><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div></div></div></div>
 
-    <!-- Air Quality / Smog Block -->
-    <div id="aqiContainer" style="margin-top: 24px;"></div>
+    <!-- AQI Block -->
+    <div id="aqiContainer" style="margin-top: 24px;" aria-busy="true" role="status" aria-label="Looking up air quality for the Ahmadpur East area…"><div style="background: var(--card-bg); border-radius: var(--card-radius); padding: 24px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><p style="margin:0;color:var(--text-muted);font-weight:600;">Looking up air quality for the Ahmadpur East area…</p><span class="wt-skeleton wt-skeleton-line" aria-hidden="true"></span><span class="wt-skeleton wt-skeleton-line" style="width:65%" aria-hidden="true"></span></div></div>
 
-    <!-- Radar and Satellite Map Section -->
-    <section class="radar-visual-card" aria-label="Weather Radar for Ahmadpur East">
+    <!-- General weather map image (not a city radar view) -->
+    <section class="radar-visual-card" aria-label="General weather map image for context on the Ahmadpur East page">
       <div class="radar-card-header">
-        <div style="display: flex; align-items: center; gap: 10px;">
-          <span class="live-pulse-dot" aria-hidden="true"></span>
-          <div>
-            <h3 style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Doppler Weather Radar — Ahmadpur East</h3>
-            <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Satellite imagery, precipitation and storm tracking</p>
-          </div>
-        </div>
-        <div class="radar-layer-pills" role="tablist">
-          <span class="radar-pill active" role="tab">Radar</span>
-          <span class="radar-pill" role="tab">Satellite</span>
-          <span class="radar-pill" role="tab">Precipitation</span>
-          <span class="radar-pill" role="tab">Wind Flow</span>
+        <div>
+          <h2 style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">General Weather Map Image</h2>
+          <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">This broad map image is only background; it does not show Ahmadpur East rain or clouds.</p>
         </div>
       </div>
-
       <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Doppler Weather Radar and Satellite Cloud Imagery for Ahmadpur East" width="1200" height="340" loading="lazy">
+        <img src="/images/maps-radar.webp" alt="Broad weather map picture used as background for Ahmadpur East, with no local radar reading" width="1200" height="340" loading="lazy">
         <div class="radar-badge-active">
-          <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
-          <span>DOPPLER RADAR • MET NORWAY DATA</span>
-        </div>
-        <div class="radar-scale-bar">
-          <span style="color: #94A3B8;">Precipitation Intensity:</span>
-          <div class="scale-grad"></div>
-          <span style="font-weight: 700; color: #EF4444;">Severe</span>
+          <span>GENERAL MAP IMAGE • NOT CITY RADAR</span>
         </div>
       </div>
-
       <div class="radar-card-footer">
-        <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Satellite view • MET Norway forecast data
-        </span>
-        <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
-          Explore Worldwide Radar Stations &rarr;
-        </a>
+        <span style="color: var(--text-muted);">Forecast figures above come from MET Norway.</span>
       </div>
     </section>
   
@@ -220,59 +204,47 @@
       <h2 class="seo-title">Ahmadpur East Weather, Climate &amp; Meteorological Overview</h2>
       <div class="seo-prose">
         <p>
-          People in <strong>Ahmadpur East</strong> plan around the dry Cholistan edge near the Sutlej. Below you will find the MET Norway forecast for the town, plus plain notes on its seasons, its rain, and dust and heat on the desert-side roads.
+          Heat builds early over Ahmadpur East, where canal water meets the dry edge of Cholistan near the Sutlej. Read the MET Norway forecast here alongside the local notes on dust, scarce rain and the short relief that monsoon cloud sometimes brings to this southern Punjab town.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Atmospheric &amp; Seasonal Patterns in Ahmadpur East</h3>
 <section>
 <p>Ahmadpur East lies in the dry southern Punjab plain near <a href="/pakistan/bahawalpur">Bahawalpur</a>, close to the old Derawar side of the Cholistan desert. Summer is long and very hot, often above 42°C in May and June, with dry winds and dust in the air. Rain is low in most years, so canals and tube wells matter for cotton and wheat fields. Shade and water are important for anyone working outside at noon.</p>
 <p>Winter is short and mild in the day, but nights can feel cold in December and January, and fog sometimes covers the roads in the morning. The monsoon brings only a few showers, yet one heavy spell can fill low streets for some hours. Spring warms up fast, and by April heat is already strong. Travellers towards <a href="/pakistan/rahim-yar-khan">Rahim Yar Khan</a> should check dust and heat before a long drive.</p>
-<p>The numbers above use <a href="https://www.met.no/">MET Norway</a> model data for Ahmadpur East; official warnings come from <a href="https://www.pmd.gov.pk/">Pakistan Meteorological Department</a>.</p>
+<p>For Ahmadpur East, the forecast figures come from <a href="https://www.met.no/">MET Norway</a>; anyone needing an official warning for dust, heat or heavy rain should also check <a href="https://www.pmd.gov.pk/">Pakistan Meteorological Department</a> before travelling.</p>
 </section>
 <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">10-Day Extended Projections</h3>
-        <p>
-          Use the Ahmadpur East ten-day forecast to spot turning points: the day heat builds, the night cold deepens, or rain becomes likely. Treat the last days as a guide and check again closer to the date.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Ahmadpur East Weather Today — Current Conditions</h3>
-        <p>
-          The current forecast for Ahmadpur East sits at the top of this page, with temperature, feels-like, humidity and wind. In the dry Cholistan edge near the Sutlej, those numbers can feel very different at noon and after sunset.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Ahmadpur East Weather 30 Days</h3>
-        <p>
-          Beyond ten days, Ahmadpur East weather is a trend, not a timetable. A month-ahead outlook hints at hotter or wetter weeks, but rare, short monsoon showers can still arrive earlier or later than shown.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Ahmadpur East Weather Rain</h3>
-        <p>
-          When rain is forecast for Ahmadpur East, the millimetre figure matters: light rain wets dust, heavy rain brings dust and heat on the desert-side roads. Here the wettest spells are rare, short monsoon showers.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Ahmadpur East Weather 10 Days — Extended Forecast</h3>
-        <p>
-          The ten-day table for Ahmadpur East is a planning tool, not a promise for day ten. Its real value is showing whether rare, short monsoon showers is coming, or whether a dry, hot spell will hold.
-        </p>
+        <p>Cotton growers, drivers and shopkeepers around Ahmadpur East can use the next ten days to spot heat building or a rare shower approaching. Trust the opening days most; the closing rows simply warn whether the dry Cholistan-edge pattern looks ready to break.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Ahmadpur East Seasonal Weather Outlook</h3>
+        <p>Ahmadpur East usually turns from fierce pre-monsoon heat toward gentler late-winter days as the year moves on. Use that broad picture for travel towards Rahim Yar Khan, then confirm details with the ten-day forecast later.</p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Ahmadpur East Weather Tomorrow</h3>
-        <p>
-          For tomorrow, Ahmadpur East residents should look first at the expected high and whether rain is marked. A small rain figure can still mean a wet road here, and dust and heat on the desert-side roads deserves a thought before travel.
-        </p>
+        <p>Tomorrow&#x27;s plan in Ahmadpur East should start with the afternoon high and any dust-bearing wind, especially for work beside canals or open fields. If rain appears in the forecast, even a modest amount deserves attention because dry streets can flood in low places.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Ahmadpur East Weather Rain</h3>
+        <p>Ahmadpur East receives little rain in most years, and much of it arrives in brief monsoon bursts. Light falls settle dust for a while; a heavier spell, uncommon though it is, can leave water standing where roads dip between fields and neighbourhoods.</p>
+
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Ahmadpur East Weather Today — Current Conditions</h3>
+        <p>Heat shapes the day in Ahmadpur East more than almost anything else, so today&#x27;s high deserves first attention. Humidity, wind and pressure then explain whether the afternoon will feel merely dry or punishing, particularly away from shade near the Sutlej plain.</p>
+
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Ahmadpur East Weather 10 Days — Extended Forecast</h3>
+        <p>Across ten days near the old Derawar side of Cholistan, long hot stretches usually dominate Ahmadpur East&#x27;s outlook. Watch for a sudden dip after a shower or a run of nights staying warm, since both affect wheat, cotton and outdoor labour.</p>
+
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Ahmadpur East Weather</h3>
 <section>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">How hot does Ahmadpur East get?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">What temperatures can May and June afternoons reach around Ahmadpur East?</p>
 <p>May and June often go above 42°C, with dry hot wind in the afternoon.</p>
 </article>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Does Ahmadpur East get much rain?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Is rainfall plentiful near the Cholistan edge, or usually scarce?</p>
 <p>No, rain is low. Most of it falls in short monsoon showers.</p>
 </article>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Is winter cold in Ahmadpur East?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">After sunset in December, how chilly can Ahmadpur East feel despite mild days?</p>
 <p>Days are mild, but December and January nights can be quite cold, with some fog.</p>
 </article>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">When is the best time to visit Ahmadpur East?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Which weeks offer the most comfortable weather for visiting this desert-side town?</p>
 <p>Late winter and early spring, before the strong heat starts.</p>
 </article>
 </section>
@@ -302,7 +274,6 @@
           <ul class="footer-links">
             <li><a href="/index" class="footer-link">Home</a></li>
             <li><a href="/forecast-10day" class="footer-link">10-Day Forecast</a></li>
-            <li><a href="/hourly" class="footer-link">Hourly Forecast</a></li>
             <li><a href="/aqi" class="footer-link">AQI &amp; Smog</a></li>
             <li><a href="/blog" class="footer-link">Blog</a></li>
           </ul>
@@ -373,20 +344,25 @@
           const parsed = Weather.parseWeatherData(data);
           Weather.renderHeroCard(weatherContainer, cityInfo, parsed);
           Weather.render7DayRow(forecastContainer, parsed.daily);
+          if (weatherContainer) weatherContainer.setAttribute('aria-busy', 'false');
+          if (forecastContainer) forecastContainer.setAttribute('aria-busy', 'false');
         })
         .catch(err => {
           console.error('Weather load error:', err);
           if (weatherContainer) {
             Weather.renderError(weatherContainer, "Weather data could not be loaded, please try again");
+            weatherContainer.setAttribute('aria-busy', 'false');
+            if (forecastContainer) { forecastContainer.innerHTML = ''; forecastContainer.setAttribute('aria-busy', 'false'); }
           }
         });
 
       API.getAqi(cityInfo.lat, cityInfo.lon)
         .then(aqiData => {
           Weather.renderAqiBlock(aqiContainer, aqiData);
+          if (aqiContainer) aqiContainer.setAttribute('aria-busy', 'false');
         })
         .catch(() => {
-          if (aqiContainer) aqiContainer.style.display = 'none';
+          if (aqiContainer) { aqiContainer.setAttribute('aria-busy', 'false'); aqiContainer.style.display = 'none'; }
         });
     });
   </script>

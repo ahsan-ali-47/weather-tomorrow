@@ -6,19 +6,19 @@
   <link rel="icon" type="image/png" href="/images/logo.png">
   <link rel="apple-touch-icon" href="/images/logo.png">
   <title>Bhakkar Weather Today &amp; 10-Day Forecast — Weather Tomorrow</title>
-  <meta name="description" content="Bhakkar weather forecast today and tomorrow, rain in millimetres, humidity, wind and 10-day outlook from MET Norway, with Thal desert heat and Indus.">
+  <meta name="description" content="Bhakkar forecast today and for 10 days from MET Norway, with Thal desert heat, Indus-side fog, wind and the town's usually low rainfall explained.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.weathertomorrow.website/pakistan/bhakkar">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Bhakkar Weather Today &amp; 10-Day Forecast — Weather Tomorrow">
-  <meta property="og:description" content="Bhakkar weather forecast today and tomorrow, rain in millimetres, humidity, wind and 10-day outlook from MET Norway, with Thal desert heat and Indus.">
+  <meta property="og:description" content="Bhakkar forecast today and for 10 days from MET Norway, with Thal desert heat, Indus-side fog, wind and the town's usually low rainfall explained.">
   <meta property="og:url" content="https://www.weathertomorrow.website/pakistan/bhakkar">
   <meta property="og:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Bhakkar Weather — Weather Tomorrow">
-  <meta name="twitter:description" content="Bhakkar weather forecast today and tomorrow, rain in millimetres, humidity, wind and 10-day outlook from MET Norway, with Thal desert heat and Indus.">
+  <meta name="twitter:description" content="Bhakkar forecast today and for 10 days from MET Norway, with Thal desert heat, Indus-side fog, wind and the town's usually low rainfall explained.">
   <meta name="twitter:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <script>try{var __wt=localStorage.getItem('wt-theme');if(__wt==='dark'||__wt==='light')document.documentElement.setAttribute('data-theme',__wt);}catch(e){}</script>
@@ -61,6 +61,17 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Weather Tomorrow">
   <script src="/pwa.js" defer></script>
+  <style>
+    .wt-skeleton{position:relative;overflow:hidden;background:var(--border-color);border-radius:8px;color:transparent!important}
+    .wt-skeleton::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);animation:wt-shimmer 1.4s infinite}
+    @keyframes wt-shimmer{100%{transform:translateX(100%)}}
+    .wt-skeleton-line{display:block;height:14px;margin:8px 0}
+    .wt-skeleton-temp{display:block;width:150px;max-width:70%;height:52px;margin:6px 0}
+    .wt-skeleton-icon{width:72px;height:72px;border-radius:50%}
+    .wt-skeleton-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-top:16px}
+    .wt-skeleton-card{min-height:118px;border:1px solid var(--border-color);border-radius:12px;padding:16px;background:var(--card-bg)}
+    @media (prefers-reduced-motion:reduce){.wt-skeleton::after{animation:none}}
+  </style>
 </head>
 <body>
 
@@ -77,7 +88,6 @@
       <nav class="main-nav" aria-label="Main Navigation">
         <a href="/index" class="nav-link">Home</a>
         <a href="/forecast-10day" class="nav-link">10-Day</a>
-        <a href="/hourly" class="nav-link">Hourly</a>
         <a href="/aqi" class="nav-link">AQI/Smog</a>
         <a href="/about" class="nav-link">About</a>
         <a href="/blog" class="nav-link">Blog</a>
@@ -102,7 +112,6 @@
     <div id="mobileDrawer" class="mobile-drawer" role="menu">
       <a href="/index" class="mobile-nav-link">Home</a>
       <a href="/forecast-10day" class="mobile-nav-link">10-Day</a>
-      <a href="/hourly" class="mobile-nav-link">Hourly</a>
       <a href="/aqi" class="mobile-nav-link">AQI/Smog</a>
       <a href="/about" class="mobile-nav-link">About</a>
       <a href="/blog" class="mobile-nav-link">Blog</a>
@@ -116,7 +125,7 @@
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
       <h1 class="banner-title">Weather Bhakkar</h1>
-      <p class="banner-subtitle">Check the weather Bhakkar today — temperature and 7-day outlook for Bhakkar, Punjab, Pakistan. See rain in Bhakkar, humidity, wind speed and air quality, powered by MET Norway.</p>
+      <p class="banner-subtitle">Near the Indus in Bhakkar, dusty winds often decide how the day feels. Today's heat, humidity and the 10-day rain outlook for this Punjab city follow.</p>
       <p class="banner-subtitle">Bhakkar • Punjab, Pakistan • Elevation: 173 m</p>
 
       <div class="banner-search-wrap">
@@ -134,83 +143,58 @@
 
   <main class="container" style="margin-top: 30px; margin-bottom: 50px;">
     <!-- Main Weather Card -->
-    <div id="weatherCardContainer">
+    <div id="weatherCardContainer" aria-busy="true" role="status" aria-label="Loading the Bhakkar forecast for the Thal edge…">
       <div class="weather-hero-card">
         <div class="card-head">
           <div class="city-title-group">
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Bhakkar, Pakistan</span>
           </div>
-          <div class="updated-time">Loading the MET Norway forecast...</div>
+          <div class="updated-time">Loading the Bhakkar forecast for the Thal edge…</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
-            <div class="weather-icon-large">
-              <svg viewBox="0 0 64 64" fill="none" class="w-icon"><circle cx="32" cy="32" r="16" fill="#FBBF24" /></svg>
-            </div>
+            <div class="weather-icon-large"><span class="wt-skeleton wt-skeleton-icon" aria-hidden="true"></span></div>
             <div class="temp-badge">
-              <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching forecast data...</span>
-              <span class="feels-label">Feels like --°C</span>
+              <span class="temp-big wt-skeleton wt-skeleton-temp" aria-hidden="true"></span>
+              <span class="cond-label">Loading the Bhakkar forecast for the Thal edge…</span>
+              <span class="feels-label wt-skeleton wt-skeleton-line" aria-hidden="true"></span>
             </div>
           </div>
           <div class="metrics-grid">
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val">--%</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val">-- km/h</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val">--</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val">-- hPa</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val">-- km</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F59E0B" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></span><span class="metric-label">UV Index</span><span class="metric-val">--</span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F59E0B" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></span><span class="metric-label">UV Index</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- 7-Day & 10-Day Projections Container -->
-    <div id="forecastContainer" style="margin-top: 24px;"></div>
+    <!-- 10-Day Projections Container -->
+    <div id="forecastContainer" style="margin-top: 24px;" aria-busy="true" role="status" aria-label="Setting out the week ahead around Bhakkar…"><div class="forecast-section-block" style="background: var(--card-bg); border-radius: var(--card-radius); padding: 24px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><p style="margin:0;color:var(--text-muted);font-weight:600;">Setting out the week ahead around Bhakkar…</p><div class="wt-skeleton-grid"><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div></div></div></div>
 
-    <!-- Air Quality / Smog Block -->
-    <div id="aqiContainer" style="margin-top: 24px;"></div>
+    <!-- AQI Block -->
+    <div id="aqiContainer" style="margin-top: 24px;" aria-busy="true" role="status" aria-label="Looking for the latest air reading near Bhakkar…"><div style="background: var(--card-bg); border-radius: var(--card-radius); padding: 24px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><p style="margin:0;color:var(--text-muted);font-weight:600;">Looking for the latest air reading near Bhakkar…</p><span class="wt-skeleton wt-skeleton-line" aria-hidden="true"></span><span class="wt-skeleton wt-skeleton-line" style="width:65%" aria-hidden="true"></span></div></div>
 
-    <!-- Radar and Satellite Map Section -->
-    <section class="radar-visual-card" aria-label="Weather Radar for Bhakkar">
+    <!-- General weather map image (not a city radar view) -->
+    <section class="radar-visual-card" aria-label="General weather map image for context on the Bhakkar page">
       <div class="radar-card-header">
-        <div style="display: flex; align-items: center; gap: 10px;">
-          <span class="live-pulse-dot" aria-hidden="true"></span>
-          <div>
-            <h3 style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Doppler Weather Radar — Bhakkar</h3>
-            <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Satellite imagery, precipitation and storm tracking</p>
-          </div>
-        </div>
-        <div class="radar-layer-pills" role="tablist">
-          <span class="radar-pill active" role="tab">Radar</span>
-          <span class="radar-pill" role="tab">Satellite</span>
-          <span class="radar-pill" role="tab">Precipitation</span>
-          <span class="radar-pill" role="tab">Wind Flow</span>
+        <div>
+          <h2 style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">General Weather Map Image</h2>
+          <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">A broad map image is shown for context here; it carries no Bhakkar radar or rainfall measurement.</p>
         </div>
       </div>
-
       <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Doppler Weather Radar and Satellite Cloud Imagery for Bhakkar" width="1200" height="340" loading="lazy">
+        <img src="/images/maps-radar.webp" alt="Broad map picture for context in Bhakkar, carrying no local radar measurement" width="1200" height="340" loading="lazy">
         <div class="radar-badge-active">
-          <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
-          <span>DOPPLER RADAR • MET NORWAY DATA</span>
-        </div>
-        <div class="radar-scale-bar">
-          <span style="color: #94A3B8;">Precipitation Intensity:</span>
-          <div class="scale-grad"></div>
-          <span style="font-weight: 700; color: #EF4444;">Severe</span>
+          <span>GENERAL MAP IMAGE • NOT CITY RADAR</span>
         </div>
       </div>
-
       <div class="radar-card-footer">
-        <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Satellite view • MET Norway forecast data
-        </span>
-        <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
-          Explore Worldwide Radar Stations &rarr;
-        </a>
+        <span style="color: var(--text-muted);">Forecast figures above come from MET Norway.</span>
       </div>
     </section>
   
@@ -220,59 +204,47 @@
       <h2 class="seo-title">Bhakkar Weather, Climate &amp; Meteorological Overview</h2>
       <div class="seo-prose">
         <p>
-          This page follows the weather in <strong>Bhakkar</strong>, set in the Thal desert edge west of the Indus. The forecast comes from MET Norway model data, and the notes below explain what the numbers mean for daily life here, from hot winds over the sandy Thal tracts to the change of seasons.
+          Sand from the Thal presses close to Bhakkar, and the Indus is not far away, so the town swings between desert dryness and river humidity. MET Norway figures here should be read with the local notes on fierce June heat, low rainfall and winter fog near the water.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Atmospheric &amp; Seasonal Patterns in Bhakkar</h3>
 <section>
 <p>Bhakkar lies on the edge of the Thal desert, west of the Indus plain and south of <a href="/pakistan/mianwali">Mianwali</a>. Sandy ground heats up fast, so summer days often pass 43°C and hot wind carries dust across roads. Rain is low, and farming depends on canals, tube wells and careful water use. Gram and wheat grow in the cooler season when the desert air is kinder.</p>
 <p>Winter in Bhakkar is mild in the day but nights can be cold, with fog on some mornings near the river side. A little winter rain helps crops, but long dry spells are normal. Spring turns hot quickly, and by May shade becomes precious at noon. Anyone crossing towards <a href="/pakistan/layyah">Layyah</a> should carry water and check dust storms before leaving.</p>
-<p>Forecast data for Bhakkar comes from <a href="https://www.met.no/">MET Norway</a>. For official local warnings, check <a href="https://www.pmd.gov.pk/">Pakistan Meteorological Department</a>.</p>
+<p>Bhakkar figures on this page come from <a href="https://www.met.no/">MET Norway</a> model guidance, while <a href="https://www.pmd.gov.pk/">Pakistan Meteorological Department</a> remains the authority to follow whenever dust, heat or river-side fog prompts an official local warning.</p>
 </section>
 <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">10-Day Extended Projections</h3>
-        <p>
-          The ten-day view for Bhakkar is most useful for the first few days, when the model is surest. Later days show the trend — a warming spell, a rain chance, or a cold night — rather than an exact promise.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Bhakkar Weather Today — Current Conditions</h3>
-        <p>
-          Today in Bhakkar, the card at the top of this page shows the forecast temperature, humidity, wind and pressure for the town. Read it with the season in mind: extreme heat, often above 44°C is normal in summer, while winter brings cold desert nights.
-        </p>
+        <p>Sand, canal water and a fierce noon sun shape Bhakkar, where the Thal fringe meets land west of the Indus and south of Mianwali. A ten-day look helps gram and wheat growers, drivers heading for Layyah, and families deciding whether an errand can wait until the air softens.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Bhakkar Weather 10 Days — Extended Forecast</h3>
+        <p>Across the coming ten days, watch whether Bhakkar stays locked in dry heat or a passing system briefly cools the nights. Early rows deserve the most trust; the far end only hints at a trend. Dust carried on hot wind may trouble roads even when no rain appears.</p>
 
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Bhakkar Weather 30 Days</h3>
-        <p>
-          A thirty-day view for Bhakkar can only show the season's direction, not exact daily weather. Expect the broad pattern of the month — extreme heat, often above 44°C in the hot season, cold desert nights in the cold — and use the ten-day forecast for real decisions.
-        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Bhakkar Seasonal Weather Outlook</h3>
+        <p>Bhakkar’s seasons give direction through the year, never a diary of exact days. It can suggest whether heat will harden, nights will turn colder, or winter rain may help crops. Recheck the shorter forecast before travel, sowing, harvest work or any long road journey.</p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Bhakkar Weather Rain</h3>
-        <p>
-          Rain in Bhakkar mainly comes as very little rain in most years. The forecast gives expected rain in millimetres, so a figure near zero means a dry day, while a larger number warns of wet roads and fields.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Bhakkar Weather 10 Days — Extended Forecast</h3>
-        <p>
-          Across ten days, Bhakkar usually shows its season clearly: extreme heat, often above 44°C in summer and cold desert nights in winter. The daily rows let you see which stretch is hottest, coldest or wettest.
-        </p>
+        <p>Rain seldom rescues Bhakkar&#x27;s fields for long, because yearly totals stay low and dry spells stretch between showers. A small millimetre figure usually means damp dust, not soaked soil. Canal supplies, tube wells and careful storage therefore carry farming through weeks when clouds bring almost nothing useful.</p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Bhakkar Weather Tomorrow</h3>
-        <p>
-          Tomorrow in Bhakkar will follow the pattern shown in the forecast above: check the high, the low and any rain in millimetres before fixing outdoor plans. In this area, hot winds over the sandy Thal tracts is the thing most likely to surprise people.
-        </p>
+        <p>Before fixing tomorrow around outdoor work, compare Bhakkar&#x27;s expected high and night low with any rain shown in millimetres. Summer can push past 43°C on heated sandy ground, so an early start, drinking water and shade breaks matter more than squeezing one extra trip into the hottest hours.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Bhakkar Weather Today — Current Conditions</h3>
+        <p>For today, read Bhakkar&#x27;s forecast card beside the season rather than as a single number. Mild winter afternoons can still end in a chilly desert night, while May and June demand protection from sun and dust. Fog near the river side may slow an early winter journey.</p>
+
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Bhakkar Weather</h3>
 <section>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Why is Bhakkar so hot?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">What makes afternoons around the Thal edge climb so fiercely?</p>
 <p>It sits by the Thal desert, and sandy ground heats very fast in summer.</p>
 </article>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Does Bhakkar get much rain?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Should families here count on regular showers through the year?</p>
 <p>No, rain is low and dry spells are long.</p>
 </article>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Is winter cold in Bhakkar?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">After a mild winter day, how sharply can Bhakkar cool at night?</p>
 <p>Days are mild, but nights can be cold and some mornings are foggy.</p>
 </article>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">When should I travel through Bhakkar?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">At what hour is a summer drive through town least punishing?</p>
 <p>Early morning is best in summer, before heat and dust build up.</p>
 </article>
 </section>
@@ -302,7 +274,6 @@
           <ul class="footer-links">
             <li><a href="/index" class="footer-link">Home</a></li>
             <li><a href="/forecast-10day" class="footer-link">10-Day Forecast</a></li>
-            <li><a href="/hourly" class="footer-link">Hourly Forecast</a></li>
             <li><a href="/aqi" class="footer-link">AQI &amp; Smog</a></li>
             <li><a href="/blog" class="footer-link">Blog</a></li>
           </ul>
@@ -373,20 +344,25 @@
           const parsed = Weather.parseWeatherData(data);
           Weather.renderHeroCard(weatherContainer, cityInfo, parsed);
           Weather.render7DayRow(forecastContainer, parsed.daily);
+          if (weatherContainer) weatherContainer.setAttribute('aria-busy', 'false');
+          if (forecastContainer) forecastContainer.setAttribute('aria-busy', 'false');
         })
         .catch(err => {
           console.error('Weather load error:', err);
           if (weatherContainer) {
             Weather.renderError(weatherContainer, "Weather data could not be loaded, please try again");
+            weatherContainer.setAttribute('aria-busy', 'false');
+            if (forecastContainer) { forecastContainer.innerHTML = ''; forecastContainer.setAttribute('aria-busy', 'false'); }
           }
         });
 
       API.getAqi(cityInfo.lat, cityInfo.lon)
         .then(aqiData => {
           Weather.renderAqiBlock(aqiContainer, aqiData);
+          if (aqiContainer) aqiContainer.setAttribute('aria-busy', 'false');
         })
         .catch(() => {
-          if (aqiContainer) aqiContainer.style.display = 'none';
+          if (aqiContainer) { aqiContainer.setAttribute('aria-busy', 'false'); aqiContainer.style.display = 'none'; }
         });
     });
   </script>

@@ -6,19 +6,19 @@
   <link rel="icon" type="image/png" href="/images/logo.png">
   <link rel="apple-touch-icon" href="/images/logo.png">
   <title>Karak Weather Today &amp; 10-Day Forecast — Weather Tomorrow</title>
-  <meta name="description" content="Karak weather forecast today and tomorrow, rain in millimetres, humidity, wind and 10-day outlook from MET Norway, with dry hills, salt range heat and.">
+  <meta name="description" content="Karak forecast today and for 10 days from MET Norway: dry salt-range hills, frosty nights, hot wind, water-short dry spells and rain chances.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.weathertomorrow.website/pakistan/karak">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Karak Weather Today &amp; 10-Day Forecast — Weather Tomorrow">
-  <meta property="og:description" content="Karak weather forecast today and tomorrow, rain in millimetres, humidity, wind and 10-day outlook from MET Norway, with dry hills, salt range heat and.">
+  <meta property="og:description" content="Karak forecast today and for 10 days from MET Norway: dry salt-range hills, frosty nights, hot wind, water-short dry spells and rain chances.">
   <meta property="og:url" content="https://www.weathertomorrow.website/pakistan/karak">
   <meta property="og:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Karak Weather — Weather Tomorrow">
-  <meta name="twitter:description" content="Karak weather forecast today and tomorrow, rain in millimetres, humidity, wind and 10-day outlook from MET Norway, with dry hills, salt range heat and.">
+  <meta name="twitter:description" content="Karak forecast today and for 10 days from MET Norway: dry salt-range hills, frosty nights, hot wind, water-short dry spells and rain chances.">
   <meta name="twitter:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <script>try{var __wt=localStorage.getItem('wt-theme');if(__wt==='dark'||__wt==='light')document.documentElement.setAttribute('data-theme',__wt);}catch(e){}</script>
@@ -61,6 +61,17 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Weather Tomorrow">
   <script src="/pwa.js" defer></script>
+  <style>
+    .wt-skeleton{position:relative;overflow:hidden;background:var(--border-color);border-radius:8px;color:transparent!important}
+    .wt-skeleton::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);animation:wt-shimmer 1.4s infinite}
+    @keyframes wt-shimmer{100%{transform:translateX(100%)}}
+    .wt-skeleton-line{display:block;height:14px;margin:8px 0}
+    .wt-skeleton-temp{display:block;width:150px;max-width:70%;height:52px;margin:6px 0}
+    .wt-skeleton-icon{width:72px;height:72px;border-radius:50%}
+    .wt-skeleton-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-top:16px}
+    .wt-skeleton-card{min-height:118px;border:1px solid var(--border-color);border-radius:12px;padding:16px;background:var(--card-bg)}
+    @media (prefers-reduced-motion:reduce){.wt-skeleton::after{animation:none}}
+  </style>
 </head>
 <body>
 
@@ -77,7 +88,6 @@
       <nav class="main-nav" aria-label="Main Navigation">
         <a href="/index" class="nav-link">Home</a>
         <a href="/forecast-10day" class="nav-link">10-Day</a>
-        <a href="/hourly" class="nav-link">Hourly</a>
         <a href="/aqi" class="nav-link">AQI/Smog</a>
         <a href="/about" class="nav-link">About</a>
         <a href="/blog" class="nav-link">Blog</a>
@@ -102,7 +112,6 @@
     <div id="mobileDrawer" class="mobile-drawer" role="menu">
       <a href="/index" class="mobile-nav-link">Home</a>
       <a href="/forecast-10day" class="mobile-nav-link">10-Day</a>
-      <a href="/hourly" class="mobile-nav-link">Hourly</a>
       <a href="/aqi" class="mobile-nav-link">AQI/Smog</a>
       <a href="/about" class="mobile-nav-link">About</a>
       <a href="/blog" class="mobile-nav-link">Blog</a>
@@ -116,7 +125,7 @@
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
       <h1 class="banner-title">Weather Karak</h1>
-      <p class="banner-subtitle">Check the weather Karak today — temperature and 7-day outlook for Karak, Khyber Pakhtunkhwa, Pakistan. See rain in Karak, humidity, wind speed and air quality, powered by MET Norway.</p>
+      <p class="banner-subtitle">Karak's dry hills in Khyber Pakhtunkhwa see little rain and big day-night temperature swings. Today's heat, wind and 10-day outlook are shown here.</p>
       <p class="banner-subtitle">Karak • Khyber Pakhtunkhwa, Pakistan • Elevation: 585 m</p>
 
       <div class="banner-search-wrap">
@@ -134,83 +143,58 @@
 
   <main class="container" style="margin-top: 30px; margin-bottom: 50px;">
     <!-- Main Weather Card -->
-    <div id="weatherCardContainer">
+    <div id="weatherCardContainer" aria-busy="true" role="status" aria-label="Fetching Karak weather for the dry hills…">
       <div class="weather-hero-card">
         <div class="card-head">
           <div class="city-title-group">
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Karak, Pakistan</span>
           </div>
-          <div class="updated-time">Loading the MET Norway forecast...</div>
+          <div class="updated-time">Fetching Karak weather for the dry hills…</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
-            <div class="weather-icon-large">
-              <svg viewBox="0 0 64 64" fill="none" class="w-icon"><circle cx="32" cy="32" r="16" fill="#FBBF24" /></svg>
-            </div>
+            <div class="weather-icon-large"><span class="wt-skeleton wt-skeleton-icon" aria-hidden="true"></span></div>
             <div class="temp-badge">
-              <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching forecast data...</span>
-              <span class="feels-label">Feels like --°C</span>
+              <span class="temp-big wt-skeleton wt-skeleton-temp" aria-hidden="true"></span>
+              <span class="cond-label">Fetching Karak weather for the dry hills…</span>
+              <span class="feels-label wt-skeleton wt-skeleton-line" aria-hidden="true"></span>
             </div>
           </div>
           <div class="metrics-grid">
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val">--%</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val">-- km/h</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val">--</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val">-- hPa</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val">-- km</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F59E0B" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></span><span class="metric-label">UV Index</span><span class="metric-val">--</span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F59E0B" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></span><span class="metric-label">UV Index</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- 7-Day & 10-Day Projections Container -->
-    <div id="forecastContainer" style="margin-top: 24px;"></div>
+    <!-- 10-Day Projections Container -->
+    <div id="forecastContainer" style="margin-top: 24px;" aria-busy="true" role="status" aria-label="Setting out Karak’s coming week…"><div class="forecast-section-block" style="background: var(--card-bg); border-radius: var(--card-radius); padding: 24px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><p style="margin:0;color:var(--text-muted);font-weight:600;">Setting out Karak’s coming week…</p><div class="wt-skeleton-grid"><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div></div></div></div>
 
-    <!-- Air Quality / Smog Block -->
-    <div id="aqiContainer" style="margin-top: 24px;"></div>
+    <!-- AQI Block -->
+    <div id="aqiContainer" style="margin-top: 24px;" aria-busy="true" role="status" aria-label="Looking up the air reading near Karak…"><div style="background: var(--card-bg); border-radius: var(--card-radius); padding: 24px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><p style="margin:0;color:var(--text-muted);font-weight:600;">Looking up the air reading near Karak…</p><span class="wt-skeleton wt-skeleton-line" aria-hidden="true"></span><span class="wt-skeleton wt-skeleton-line" style="width:65%" aria-hidden="true"></span></div></div>
 
-    <!-- Radar and Satellite Map Section -->
-    <section class="radar-visual-card" aria-label="Weather Radar for Karak">
+    <!-- General weather map image (not a city radar view) -->
+    <section class="radar-visual-card" aria-label="General weather map image for context on the Karak page">
       <div class="radar-card-header">
-        <div style="display: flex; align-items: center; gap: 10px;">
-          <span class="live-pulse-dot" aria-hidden="true"></span>
-          <div>
-            <h3 style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Doppler Weather Radar — Karak</h3>
-            <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Satellite imagery, precipitation and storm tracking</p>
-          </div>
-        </div>
-        <div class="radar-layer-pills" role="tablist">
-          <span class="radar-pill active" role="tab">Radar</span>
-          <span class="radar-pill" role="tab">Satellite</span>
-          <span class="radar-pill" role="tab">Precipitation</span>
-          <span class="radar-pill" role="tab">Wind Flow</span>
+        <div>
+          <h2 style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">General Weather Map Image</h2>
+          <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">This broad image does not measure Karak rain; it is only a general map picture.</p>
         </div>
       </div>
-
       <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Doppler Weather Radar and Satellite Cloud Imagery for Karak" width="1200" height="340" loading="lazy">
+        <img src="/images/maps-radar.webp" alt="Broad map picture for Karak, without any local rain measurement" width="1200" height="340" loading="lazy">
         <div class="radar-badge-active">
-          <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
-          <span>DOPPLER RADAR • MET NORWAY DATA</span>
-        </div>
-        <div class="radar-scale-bar">
-          <span style="color: #94A3B8;">Precipitation Intensity:</span>
-          <div class="scale-grad"></div>
-          <span style="font-weight: 700; color: #EF4444;">Severe</span>
+          <span>GENERAL MAP IMAGE • NOT CITY RADAR</span>
         </div>
       </div>
-
       <div class="radar-card-footer">
-        <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Satellite view • MET Norway forecast data
-        </span>
-        <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
-          Explore Worldwide Radar Stations &rarr;
-        </a>
+        <span style="color: var(--text-muted);">Forecast figures above come from MET Norway.</span>
       </div>
     </section>
   
@@ -220,59 +204,47 @@
       <h2 class="seo-title">Karak Weather, Climate &amp; Meteorological Overview</h2>
       <div class="seo-prose">
         <p>
-          People in <strong>Karak</strong> plan around dry hills and salt country in southern KP. Below you will find the MET Norway forecast for the town, plus plain notes on its seasons, its rain, and water shortage in long dry spells.
+          Dry hills and salt country around Karak store little water, so a long rainless spell quickly becomes the main weather story. Check the MET Norway outlook on this page, then read how frosty clear nights, hot winds and rare heavy showers affect this southern Khyber Pakhtunkhwa district.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Atmospheric &amp; Seasonal Patterns in Karak</h3>
 <section>
 <p>Karak lies in dry hill country in southern Khyber Pakhtunkhwa, between <a href="/pakistan/kohat">Kohat</a> and <a href="/pakistan/bannu">Bannu</a>. Rocky ground and sparse trees mean summer heat feels sharp, often above 40°C, with dust in strong wind. Rain is low and uneven, so villages store water carefully and farming depends on timely showers. A good rainy spell turns the hills briefly green.</p>
 <p>Winter nights in Karak are cold, with frost possible, while sunny days feel mild. Western systems bring most rain in winter and spring, and a dry winter means water shortage later. Spring is pleasant for a few weeks before heat rises. Travellers on the Indus Highway should check dust storms in summer and fog or frost in winter.</p>
-<p>The numbers above use <a href="https://www.met.no/">MET Norway</a> model data for Karak; official warnings come from <a href="https://www.pmd.gov.pk/">Pakistan Meteorological Department</a>.</p>
+<p>For Karak, this page uses <a href="https://www.met.no/">MET Norway</a> modelling for the hills between Kohat and Bannu, and <a href="https://www.pmd.gov.pk/">Pakistan Meteorological Department</a> for official alerts covering dust, frost and scarce rainfall.</p>
 </section>
 <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">10-Day Extended Projections</h3>
-        <p>
-          Use the Karak ten-day forecast to spot turning points: the day heat builds, the night cold deepens, or rain becomes likely. Treat the last days as a guide and check again closer to the date.
-        </p>
+        <p>Dry, rocky hills and salt country shape daily life in Karak, where rain is never something to take for granted. A ten-day look helps families judge whether a hot, dusty spell will hold, whether frost may form at night, or whether a welcome shower is finally approaching.</p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Karak Weather Today — Current Conditions</h3>
-        <p>
-          The current forecast for Karak sits at the top of this page, with temperature, feels-like, humidity and wind. In dry hills and salt country in southern KP, those numbers can feel very different at noon and after sunset.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Karak Weather 30 Days</h3>
-        <p>
-          Beyond ten days, Karak weather is a trend, not a timetable. A month-ahead outlook hints at hotter or wetter weeks, but scarce, precious rain can still arrive earlier or later than shown.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Karak Weather Rain</h3>
-        <p>
-          When rain is forecast for Karak, the millimetre figure matters: light rain wets dust, heavy rain brings water shortage in long dry spells. Here the wettest spells are scarce, precious rain.
-        </p>
+        <p>Today&#x27;s figures for Karak need local context, because noon on exposed rock feels very different from evening shade in a village lane. Check wind alongside temperature, since gusts can lift dust in summer, and remember that scarce rain makes every millimetre worth noticing here.</p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Karak Weather 10 Days — Extended Forecast</h3>
-        <p>
-          The ten-day table for Karak is a planning tool, not a promise for day ten. Its real value is showing whether scarce, precious rain is coming, or whether a dry, hot spell will hold.
-        </p>
+        <p>Across ten days, Karak&#x27;s forecast is most valuable when it shows a turning point: building heat, a dust-bearing wind, or rain from a western system. Early entries deserve more trust, while the far end simply shows whether dry weather is likely to loosen its grip.</p>
+
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Karak Weather Rain</h3>
+        <p>Rain in Karak is low, uneven and precious, arriving mostly with winter and spring western systems rather than a strong monsoon. A good spell briefly greens the hills and refills stored water, but a dry winter can leave households and farms short for months afterwards.</p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Karak Weather Tomorrow</h3>
-        <p>
-          For tomorrow, Karak residents should look first at the expected high and whether rain is marked. A small rain figure can still mean a wet road here, and water shortage in long dry spells deserves a thought before travel.
-        </p>
+        <p>Tomorrow in Karak should be judged by both ends of the day, not the afternoon alone. Strong sun over bare ground can push heat above 40°C in summer, yet a clear winter night may turn cold enough for frost before a mild, bright morning follows.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Karak Seasonal Weather Outlook</h3>
+        <p>Karak’s seasons point in a direction, never to a diary of exact rainy days. Hot, dry weeks dominate summer, cold nights return in winter, and the timing of scarce showers stays uncertain until the ten-day forecast brings them closer.</p>
+
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Karak Weather</h3>
 <section>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Why is water precious in Karak?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Why do Karak households guard stored water so carefully through dry spells?</p>
 <p>Rain is low and uneven, so people store water carefully.</p>
 </article>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Does Karak get very hot in summer?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">On bare rocky ground in midsummer, how fierce can afternoon heat feel?</p>
 <p>Days often go above 40°C over dry rocky ground.</p>
 </article>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Does Karak get frost?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Can a clear Karak night in winter leave frost on the ground?</p>
 <p>Yes, frost can form on cold winter nights.</p>
 </article>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">In which season does Karak get its rain?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Which systems usually deliver Karak&#x27;s limited rain, and in what seasons?</p>
 <p>Mostly in winter and spring from western systems.</p>
 </article>
 </section>
@@ -302,7 +274,6 @@
           <ul class="footer-links">
             <li><a href="/index" class="footer-link">Home</a></li>
             <li><a href="/forecast-10day" class="footer-link">10-Day Forecast</a></li>
-            <li><a href="/hourly" class="footer-link">Hourly Forecast</a></li>
             <li><a href="/aqi" class="footer-link">AQI &amp; Smog</a></li>
             <li><a href="/blog" class="footer-link">Blog</a></li>
           </ul>
@@ -373,20 +344,25 @@
           const parsed = Weather.parseWeatherData(data);
           Weather.renderHeroCard(weatherContainer, cityInfo, parsed);
           Weather.render7DayRow(forecastContainer, parsed.daily);
+          if (weatherContainer) weatherContainer.setAttribute('aria-busy', 'false');
+          if (forecastContainer) forecastContainer.setAttribute('aria-busy', 'false');
         })
         .catch(err => {
           console.error('Weather load error:', err);
           if (weatherContainer) {
             Weather.renderError(weatherContainer, "Weather data could not be loaded, please try again");
+            weatherContainer.setAttribute('aria-busy', 'false');
+            if (forecastContainer) { forecastContainer.innerHTML = ''; forecastContainer.setAttribute('aria-busy', 'false'); }
           }
         });
 
       API.getAqi(cityInfo.lat, cityInfo.lon)
         .then(aqiData => {
           Weather.renderAqiBlock(aqiContainer, aqiData);
+          if (aqiContainer) aqiContainer.setAttribute('aria-busy', 'false');
         })
         .catch(() => {
-          if (aqiContainer) aqiContainer.style.display = 'none';
+          if (aqiContainer) { aqiContainer.setAttribute('aria-busy', 'false'); aqiContainer.style.display = 'none'; }
         });
     });
   </script>

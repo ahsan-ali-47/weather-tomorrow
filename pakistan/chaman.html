@@ -6,19 +6,19 @@
   <link rel="icon" type="image/png" href="/images/logo.png">
   <link rel="apple-touch-icon" href="/images/logo.png">
   <title>Chaman Weather Today &amp; 10-Day Forecast — Weather Tomorrow</title>
-  <meta name="description" content="Chaman weather forecast today and tomorrow, rain in millimetres, humidity, wind and 10-day outlook from MET Norway, with border town wind, dust and.">
+  <meta name="description" content="Chaman weather today, tomorrow and 10 days from MET Norway: border-pass wind, dust, cold winter nights and rain chances near the Khojak route.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.weathertomorrow.website/pakistan/chaman">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Chaman Weather Today &amp; 10-Day Forecast — Weather Tomorrow">
-  <meta property="og:description" content="Chaman weather forecast today and tomorrow, rain in millimetres, humidity, wind and 10-day outlook from MET Norway, with border town wind, dust and.">
+  <meta property="og:description" content="Chaman weather today, tomorrow and 10 days from MET Norway: border-pass wind, dust, cold winter nights and rain chances near the Khojak route.">
   <meta property="og:url" content="https://www.weathertomorrow.website/pakistan/chaman">
   <meta property="og:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Chaman Weather — Weather Tomorrow">
-  <meta name="twitter:description" content="Chaman weather forecast today and tomorrow, rain in millimetres, humidity, wind and 10-day outlook from MET Norway, with border town wind, dust and.">
+  <meta name="twitter:description" content="Chaman weather today, tomorrow and 10 days from MET Norway: border-pass wind, dust, cold winter nights and rain chances near the Khojak route.">
   <meta name="twitter:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <script>try{var __wt=localStorage.getItem('wt-theme');if(__wt==='dark'||__wt==='light')document.documentElement.setAttribute('data-theme',__wt);}catch(e){}</script>
@@ -61,6 +61,17 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Weather Tomorrow">
   <script src="/pwa.js" defer></script>
+  <style>
+    .wt-skeleton{position:relative;overflow:hidden;background:var(--border-color);border-radius:8px;color:transparent!important}
+    .wt-skeleton::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);animation:wt-shimmer 1.4s infinite}
+    @keyframes wt-shimmer{100%{transform:translateX(100%)}}
+    .wt-skeleton-line{display:block;height:14px;margin:8px 0}
+    .wt-skeleton-temp{display:block;width:150px;max-width:70%;height:52px;margin:6px 0}
+    .wt-skeleton-icon{width:72px;height:72px;border-radius:50%}
+    .wt-skeleton-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-top:16px}
+    .wt-skeleton-card{min-height:118px;border:1px solid var(--border-color);border-radius:12px;padding:16px;background:var(--card-bg)}
+    @media (prefers-reduced-motion:reduce){.wt-skeleton::after{animation:none}}
+  </style>
 </head>
 <body>
 
@@ -77,7 +88,6 @@
       <nav class="main-nav" aria-label="Main Navigation">
         <a href="/index" class="nav-link">Home</a>
         <a href="/forecast-10day" class="nav-link">10-Day</a>
-        <a href="/hourly" class="nav-link">Hourly</a>
         <a href="/aqi" class="nav-link">AQI/Smog</a>
         <a href="/about" class="nav-link">About</a>
         <a href="/blog" class="nav-link">Blog</a>
@@ -102,7 +112,6 @@
     <div id="mobileDrawer" class="mobile-drawer" role="menu">
       <a href="/index" class="mobile-nav-link">Home</a>
       <a href="/forecast-10day" class="mobile-nav-link">10-Day</a>
-      <a href="/hourly" class="mobile-nav-link">Hourly</a>
       <a href="/aqi" class="mobile-nav-link">AQI/Smog</a>
       <a href="/about" class="mobile-nav-link">About</a>
       <a href="/blog" class="mobile-nav-link">Blog</a>
@@ -116,7 +125,7 @@
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
       <h1 class="banner-title">Weather Chaman</h1>
-      <p class="banner-subtitle">Check the weather Chaman today — temperature and 7-day outlook for Chaman, Balochistan, Pakistan. See rain in Chaman, humidity, wind speed and air quality, powered by MET Norway.</p>
+      <p class="banner-subtitle">High on the Balochistan border, Chaman gets cold winters and dry, windy days. Today's temperature and the 10-day outlook, including any rain or snow chances, are here.</p>
       <p class="banner-subtitle">Chaman • Balochistan, Pakistan • Elevation: 1307 m</p>
 
       <div class="banner-search-wrap">
@@ -134,83 +143,58 @@
 
   <main class="container" style="margin-top: 30px; margin-bottom: 50px;">
     <!-- Main Weather Card -->
-    <div id="weatherCardContainer">
+    <div id="weatherCardContainer" aria-busy="true" role="status" aria-label="Loading Chaman weather for this high border town…">
       <div class="weather-hero-card">
         <div class="card-head">
           <div class="city-title-group">
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Chaman, Pakistan</span>
           </div>
-          <div class="updated-time">Loading the MET Norway forecast...</div>
+          <div class="updated-time">Loading Chaman weather for this high border town…</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
-            <div class="weather-icon-large">
-              <svg viewBox="0 0 64 64" fill="none" class="w-icon"><circle cx="32" cy="32" r="16" fill="#FBBF24" /></svg>
-            </div>
+            <div class="weather-icon-large"><span class="wt-skeleton wt-skeleton-icon" aria-hidden="true"></span></div>
             <div class="temp-badge">
-              <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching forecast data...</span>
-              <span class="feels-label">Feels like --°C</span>
+              <span class="temp-big wt-skeleton wt-skeleton-temp" aria-hidden="true"></span>
+              <span class="cond-label">Loading Chaman weather for this high border town…</span>
+              <span class="feels-label wt-skeleton wt-skeleton-line" aria-hidden="true"></span>
             </div>
           </div>
           <div class="metrics-grid">
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val">--%</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val">-- km/h</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val">--</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val">-- hPa</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val">-- km</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F59E0B" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></span><span class="metric-label">UV Index</span><span class="metric-val">--</span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F59E0B" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></span><span class="metric-label">UV Index</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- 7-Day & 10-Day Projections Container -->
-    <div id="forecastContainer" style="margin-top: 24px;"></div>
+    <!-- 10-Day Projections Container -->
+    <div id="forecastContainer" style="margin-top: 24px;" aria-busy="true" role="status" aria-label="Preparing the week ahead along the Chaman pass road…"><div class="forecast-section-block" style="background: var(--card-bg); border-radius: var(--card-radius); padding: 24px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><p style="margin:0;color:var(--text-muted);font-weight:600;">Preparing the week ahead along the Chaman pass road…</p><div class="wt-skeleton-grid"><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div></div></div></div>
 
-    <!-- Air Quality / Smog Block -->
-    <div id="aqiContainer" style="margin-top: 24px;"></div>
+    <!-- AQI Block -->
+    <div id="aqiContainer" style="margin-top: 24px;" aria-busy="true" role="status" aria-label="Checking the air reading near Chaman…"><div style="background: var(--card-bg); border-radius: var(--card-radius); padding: 24px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><p style="margin:0;color:var(--text-muted);font-weight:600;">Checking the air reading near Chaman…</p><span class="wt-skeleton wt-skeleton-line" aria-hidden="true"></span><span class="wt-skeleton wt-skeleton-line" style="width:65%" aria-hidden="true"></span></div></div>
 
-    <!-- Radar and Satellite Map Section -->
-    <section class="radar-visual-card" aria-label="Weather Radar for Chaman">
+    <!-- General weather map image (not a city radar view) -->
+    <section class="radar-visual-card" aria-label="General weather map image for context on the Chaman page">
       <div class="radar-card-header">
-        <div style="display: flex; align-items: center; gap: 10px;">
-          <span class="live-pulse-dot" aria-hidden="true"></span>
-          <div>
-            <h3 style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Doppler Weather Radar — Chaman</h3>
-            <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Satellite imagery, precipitation and storm tracking</p>
-          </div>
-        </div>
-        <div class="radar-layer-pills" role="tablist">
-          <span class="radar-pill active" role="tab">Radar</span>
-          <span class="radar-pill" role="tab">Satellite</span>
-          <span class="radar-pill" role="tab">Precipitation</span>
-          <span class="radar-pill" role="tab">Wind Flow</span>
+        <div>
+          <h2 style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">General Weather Map Image</h2>
+          <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">This broad image is not a Chaman radar view and does not show border weather as it happens.</p>
         </div>
       </div>
-
       <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Doppler Weather Radar and Satellite Cloud Imagery for Chaman" width="1200" height="340" loading="lazy">
+        <img src="/images/maps-radar.webp" alt="Broad map image on the Chaman page, not a border radar view" width="1200" height="340" loading="lazy">
         <div class="radar-badge-active">
-          <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
-          <span>DOPPLER RADAR • MET NORWAY DATA</span>
-        </div>
-        <div class="radar-scale-bar">
-          <span style="color: #94A3B8;">Precipitation Intensity:</span>
-          <div class="scale-grad"></div>
-          <span style="font-weight: 700; color: #EF4444;">Severe</span>
+          <span>GENERAL MAP IMAGE • NOT CITY RADAR</span>
         </div>
       </div>
-
       <div class="radar-card-footer">
-        <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Satellite view • MET Norway forecast data
-        </span>
-        <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
-          Explore Worldwide Radar Stations &rarr;
-        </a>
+        <span style="color: var(--text-muted);">Forecast figures above come from MET Norway.</span>
       </div>
     </section>
   
@@ -220,59 +204,47 @@
       <h2 class="seo-title">Chaman Weather Today</h2>
       <div class="seo-prose">
         <p>
-          For <strong>Chaman</strong>, in the high border pass country near Afghanistan, the forecast on this page uses MET Norway model data. Read it with the seasonal notes below, especially in weeks when dust storms through the Khojak side becomes a concern.
+          Wind pours through the Khojak side near Chaman, a high border town where dust can arrive before any cloud does. Check the MET Norway figures here, then read how cold winters, dry summers and rare snow shape daily life on this Balochistan pass route towards Quetta.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Atmospheric &amp; Seasonal Patterns in Chaman</h3>
 <section>
 <p>Chaman is a border town in northern Balochistan, on the road to the Khojak Pass and <a href="/pakistan/quetta">Quetta</a>. Dry hills surround it, and wind often carries dust through the bazaars. Summer days are hot, though evenings cool down because of the height. Rain is low, and water is precious for homes, gardens and the fruit orchards in nearby valleys.</p>
 <p>Winter in Chaman is cold, with freezing nights and occasional snow in the hills, and the pass road can become difficult. Western systems bring most of the rain and snow in winter and spring. Spring is mild and clear for a short season before dry heat returns. Drivers crossing towards <a href="/pakistan/quetta">Quetta</a> should check snow, ice and dust, because mountain weather changes fast.</p>
-<p>For Chaman, forecast data is from <a href="https://www.met.no/">MET Norway</a>, and <a href="https://www.pmd.gov.pk/">Pakistan Meteorological Department</a> issues official warnings.</p>
+<p>The Chaman outlook is built from <a href="https://www.met.no/">MET Norway</a> model data; for snow, ice or dust affecting the Khojak road, official advice from <a href="https://www.pmd.gov.pk/">Pakistan Meteorological Department</a> should settle whether travel proceeds.</p>
 </section>
 <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">10-Day Extended Projections</h3>
-        <p>
-          The outlook below stretches ten days for Chaman. It suits planning a week of farm work, school runs or a journey, as long as you recheck it as each day comes nearer.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Chaman Today — Current Conditions</h3>
-        <p>
-          Today's Chaman conditions are shown in the main card: temperature, humidity, pressure and visibility from the MET Norway model. The seven-day strip below puts today in the week's context. Elsewhere in Balochistan, <a href="/pakistan/turbat">Turbat</a> has a very different, milder winter.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Chaman Weather 30 Days</h3>
-        <p>
-          Thirty days in Chaman will normally follow the season, with winter and spring rain in its usual months. Treat any long-range figure as background, and trust the shorter forecast for the actual day.
-        </p>
-
+        <p>Dry hills, border trade and the road toward Khojak Pass and Quetta define Chaman in northern Balochistan. Height cools summer evenings, yet wind can sweep dust through bazaars. Ten days of forecast helps drivers, orchard families and students judge heat, cold nights and difficult mountain travel.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Chaman Weather 10 Days — Extended Forecast</h3>
+        <p>Across ten days, Chaman may shift from dry heat to a western system bringing winter or spring rain and hill snow. The first half is the safer guide for journeys toward Quetta. Later rows warn of possible change, but mountain conditions can still turn faster than expected.</p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Chaman Weather Tomorrow</h3>
-        <p>
-          Planning tomorrow in Chaman means weighing heat, rain chance and wind in one look. Farmers, drivers and students here know dust storms through the Khojak side can matter more than a degree or two of temperature.
-        </p>
+        <p>Tomorrow&#x27;s plan in Chaman should start with wind as much as temperature. Strong gusts may lift dust across roads and markets, while a freezing winter night can leave ice near shaded bends. Check the rain amount too, because water remains precious for homes, gardens and nearby orchards.</p>
+
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Chaman Today — Current Conditions</h3>
+        <p>Today&#x27;s forecast card sets out Chaman&#x27;s temperature, humidity, pressure and visibility, though local feel depends on sun, height and dust. A hot afternoon can give way to a cool evening, and winter darkness may bring freezing air. Drivers should allow extra time when visibility drops.</p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Chaman Weather Rain</h3>
-        <p>
-          Before rain reaches Chaman, the sky and wind often change first. The forecast rain amount, read with the season — winter and spring rain — tells you whether to expect a shower or a soaking.
-        </p>
+        <p>Rain is scarce in Chaman, arriving mainly through western systems in winter and spring rather than a dependable summer monsoon. Even modest falls matter for stored water and valley orchards. Snow in surrounding hills can help later supplies, while a long dry spell quickly tightens household use.</p>
 
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Chaman Weather 10 Days — Extended Forecast</h3>
-        <p>
-          For Chaman, the extended forecast helps time journeys and outdoor work around the season in the high border pass country near Afghanistan. The first half of the period is the part to trust most.
-        </p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Chaman Seasonal Weather Outlook</h3>
+        <p>Colder spells, possible snow, dusty heat and western rain all belong in Chaman’s yearly sketch. It should not decide a border journey by itself. Check the shorter forecast again before crossing toward Quetta or sending goods along the pass road. Travellers comparing the coast should also check <a href="/pakistan/turbat">Turbat</a>, where Balochistan weather is far hotter and more humid than this high border town.</p>
+
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Chaman Weather</h3>
 <section>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Does it snow near Chaman?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Do white hills ever surround the town during cold spells?</p>
 <p>Snow falls in the hills in winter, and the town can see it in cold spells.</p>
 </article>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Why is Chaman dusty?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">What lifts so much grit into Chaman&#x27;s bazaars and streets?</p>
 <p>Dry hills and strong wind lift dust easily, especially in summer.</p>
 </article>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">How cold are winter nights in Chaman?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">How far below freezing can January darkness push temperatures?</p>
 <p>Nights often fall below freezing in December and January.</p>
 </article>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Which months bring the most rain to Chaman?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">When do western systems deliver most of the town&#x27;s moisture?</p>
 <p>Mostly in winter and spring from western weather systems.</p>
 </article>
 </section>
@@ -302,7 +274,6 @@
           <ul class="footer-links">
             <li><a href="/index" class="footer-link">Home</a></li>
             <li><a href="/forecast-10day" class="footer-link">10-Day Forecast</a></li>
-            <li><a href="/hourly" class="footer-link">Hourly Forecast</a></li>
             <li><a href="/aqi" class="footer-link">AQI &amp; Smog</a></li>
             <li><a href="/blog" class="footer-link">Blog</a></li>
           </ul>
@@ -373,20 +344,25 @@
           const parsed = Weather.parseWeatherData(data);
           Weather.renderHeroCard(weatherContainer, cityInfo, parsed);
           Weather.render7DayRow(forecastContainer, parsed.daily);
+          if (weatherContainer) weatherContainer.setAttribute('aria-busy', 'false');
+          if (forecastContainer) forecastContainer.setAttribute('aria-busy', 'false');
         })
         .catch(err => {
           console.error('Weather load error:', err);
           if (weatherContainer) {
             Weather.renderError(weatherContainer, "Weather data could not be loaded, please try again");
+            weatherContainer.setAttribute('aria-busy', 'false');
+            if (forecastContainer) { forecastContainer.innerHTML = ''; forecastContainer.setAttribute('aria-busy', 'false'); }
           }
         });
 
       API.getAqi(cityInfo.lat, cityInfo.lon)
         .then(aqiData => {
           Weather.renderAqiBlock(aqiContainer, aqiData);
+          if (aqiContainer) aqiContainer.setAttribute('aria-busy', 'false');
         })
         .catch(() => {
-          if (aqiContainer) aqiContainer.style.display = 'none';
+          if (aqiContainer) { aqiContainer.setAttribute('aria-busy', 'false'); aqiContainer.style.display = 'none'; }
         });
     });
   </script>

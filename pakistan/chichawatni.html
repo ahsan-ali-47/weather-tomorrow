@@ -6,19 +6,19 @@
   <link rel="icon" type="image/png" href="/images/logo.png">
   <link rel="apple-touch-icon" href="/images/logo.png">
   <title>Chichawatni Weather &amp; 10-Day Forecast — Weather Tomorrow</title>
-  <meta name="description" content="Chichawatni weather forecast today and tomorrow, rain in millimetres, humidity, wind and 10-day outlook from MET Norway, with canal town fog and.">
+  <meta name="description" content="Chichawatni forecast today and for 10 days from MET Norway, covering canal-town fog, summer heat, monsoon humidity and rain in the Sahiwal plain.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.weathertomorrow.website/pakistan/chichawatni">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Chichawatni Weather &amp; 10-Day Forecast — Weather Tomorrow">
-  <meta property="og:description" content="Chichawatni weather forecast today and tomorrow, rain in millimetres, humidity, wind and 10-day outlook from MET Norway, with canal town fog and.">
+  <meta property="og:description" content="Chichawatni forecast today and for 10 days from MET Norway, covering canal-town fog, summer heat, monsoon humidity and rain in the Sahiwal plain.">
   <meta property="og:url" content="https://www.weathertomorrow.website/pakistan/chichawatni">
   <meta property="og:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Chichawatni Weather — Weather Tomorrow">
-  <meta name="twitter:description" content="Chichawatni weather forecast today and tomorrow, rain in millimetres, humidity, wind and 10-day outlook from MET Norway, with canal town fog and.">
+  <meta name="twitter:description" content="Chichawatni forecast today and for 10 days from MET Norway, covering canal-town fog, summer heat, monsoon humidity and rain in the Sahiwal plain.">
   <meta name="twitter:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <script>try{var __wt=localStorage.getItem('wt-theme');if(__wt==='dark'||__wt==='light')document.documentElement.setAttribute('data-theme',__wt);}catch(e){}</script>
@@ -61,6 +61,17 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Weather Tomorrow">
   <script src="/pwa.js" defer></script>
+  <style>
+    .wt-skeleton{position:relative;overflow:hidden;background:var(--border-color);border-radius:8px;color:transparent!important}
+    .wt-skeleton::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);animation:wt-shimmer 1.4s infinite}
+    @keyframes wt-shimmer{100%{transform:translateX(100%)}}
+    .wt-skeleton-line{display:block;height:14px;margin:8px 0}
+    .wt-skeleton-temp{display:block;width:150px;max-width:70%;height:52px;margin:6px 0}
+    .wt-skeleton-icon{width:72px;height:72px;border-radius:50%}
+    .wt-skeleton-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-top:16px}
+    .wt-skeleton-card{min-height:118px;border:1px solid var(--border-color);border-radius:12px;padding:16px;background:var(--card-bg)}
+    @media (prefers-reduced-motion:reduce){.wt-skeleton::after{animation:none}}
+  </style>
 </head>
 <body>
 
@@ -77,7 +88,6 @@
       <nav class="main-nav" aria-label="Main Navigation">
         <a href="/index" class="nav-link">Home</a>
         <a href="/forecast-10day" class="nav-link">10-Day</a>
-        <a href="/hourly" class="nav-link">Hourly</a>
         <a href="/aqi" class="nav-link">AQI/Smog</a>
         <a href="/about" class="nav-link">About</a>
         <a href="/blog" class="nav-link">Blog</a>
@@ -102,7 +112,6 @@
     <div id="mobileDrawer" class="mobile-drawer" role="menu">
       <a href="/index" class="mobile-nav-link">Home</a>
       <a href="/forecast-10day" class="mobile-nav-link">10-Day</a>
-      <a href="/hourly" class="mobile-nav-link">Hourly</a>
       <a href="/aqi" class="mobile-nav-link">AQI/Smog</a>
       <a href="/about" class="mobile-nav-link">About</a>
       <a href="/blog" class="mobile-nav-link">Blog</a>
@@ -116,7 +125,7 @@
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
       <h1 class="banner-title">Weather Chichawatni</h1>
-      <p class="banner-subtitle">Check the weather Chichawatni today — temperature and 7-day outlook for Chichawatni, Punjab, Pakistan. See rain in Chichawatni, humidity, wind speed and air quality, powered by MET Norway.</p>
+      <p class="banner-subtitle">Chichawatni's canal-irrigated fields keep humidity high in summer. See today's heat, wind speed and whether rain will reach this Punjab town in the next 10 days.</p>
       <p class="banner-subtitle">Chichawatni • Punjab, Pakistan • Elevation: 165 m</p>
 
       <div class="banner-search-wrap">
@@ -134,83 +143,58 @@
 
   <main class="container" style="margin-top: 30px; margin-bottom: 50px;">
     <!-- Main Weather Card -->
-    <div id="weatherCardContainer">
+    <div id="weatherCardContainer" aria-busy="true" role="status" aria-label="Getting Chichawatni’s forecast from MET Norway…">
       <div class="weather-hero-card">
         <div class="card-head">
           <div class="city-title-group">
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Chichawatni, Pakistan</span>
           </div>
-          <div class="updated-time">Loading the MET Norway forecast...</div>
+          <div class="updated-time">Getting Chichawatni’s forecast from MET Norway…</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
-            <div class="weather-icon-large">
-              <svg viewBox="0 0 64 64" fill="none" class="w-icon"><circle cx="32" cy="32" r="16" fill="#FBBF24" /></svg>
-            </div>
+            <div class="weather-icon-large"><span class="wt-skeleton wt-skeleton-icon" aria-hidden="true"></span></div>
             <div class="temp-badge">
-              <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching forecast data...</span>
-              <span class="feels-label">Feels like --°C</span>
+              <span class="temp-big wt-skeleton wt-skeleton-temp" aria-hidden="true"></span>
+              <span class="cond-label">Getting Chichawatni’s forecast from MET Norway…</span>
+              <span class="feels-label wt-skeleton wt-skeleton-line" aria-hidden="true"></span>
             </div>
           </div>
           <div class="metrics-grid">
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val">--%</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val">-- km/h</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val">--</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val">-- hPa</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val">-- km</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F59E0B" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></span><span class="metric-label">UV Index</span><span class="metric-val">--</span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F59E0B" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></span><span class="metric-label">UV Index</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- 7-Day & 10-Day Projections Container -->
-    <div id="forecastContainer" style="margin-top: 24px;"></div>
+    <!-- 10-Day Projections Container -->
+    <div id="forecastContainer" style="margin-top: 24px;" aria-busy="true" role="status" aria-label="Laying out seven days for Chichawatni…"><div class="forecast-section-block" style="background: var(--card-bg); border-radius: var(--card-radius); padding: 24px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><p style="margin:0;color:var(--text-muted);font-weight:600;">Laying out seven days for Chichawatni…</p><div class="wt-skeleton-grid"><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="display:block;margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div></div></div></div>
 
-    <!-- Air Quality / Smog Block -->
-    <div id="aqiContainer" style="margin-top: 24px;"></div>
+    <!-- AQI Block -->
+    <div id="aqiContainer" style="margin-top: 24px;" aria-busy="true" role="status" aria-label="Looking up air quality in Chichawatni…"><div style="background: var(--card-bg); border-radius: var(--card-radius); padding: 24px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><p style="margin:0;color:var(--text-muted);font-weight:600;">Looking up air quality in Chichawatni…</p><span class="wt-skeleton wt-skeleton-line" aria-hidden="true"></span><span class="wt-skeleton wt-skeleton-line" style="width:65%" aria-hidden="true"></span></div></div>
 
-    <!-- Radar and Satellite Map Section -->
-    <section class="radar-visual-card" aria-label="Weather Radar for Chichawatni">
+    <!-- General weather map image (not a city radar view) -->
+    <section class="radar-visual-card" aria-label="General weather map image for context on the Chichawatni page">
       <div class="radar-card-header">
-        <div style="display: flex; align-items: center; gap: 10px;">
-          <span class="live-pulse-dot" aria-hidden="true"></span>
-          <div>
-            <h3 style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Doppler Weather Radar — Chichawatni</h3>
-            <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Satellite imagery, precipitation and storm tracking</p>
-          </div>
-        </div>
-        <div class="radar-layer-pills" role="tablist">
-          <span class="radar-pill active" role="tab">Radar</span>
-          <span class="radar-pill" role="tab">Satellite</span>
-          <span class="radar-pill" role="tab">Precipitation</span>
-          <span class="radar-pill" role="tab">Wind Flow</span>
+        <div>
+          <h2 style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">General Weather Map Image</h2>
+          <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">The picture here is a general map image; Chichawatni conditions come from the forecast card.</p>
         </div>
       </div>
-
       <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Doppler Weather Radar and Satellite Cloud Imagery for Chichawatni" width="1200" height="340" loading="lazy">
+        <img src="/images/maps-radar.webp" alt="General map image for Chichawatni, with town conditions given in the forecast card" width="1200" height="340" loading="lazy">
         <div class="radar-badge-active">
-          <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
-          <span>DOPPLER RADAR • MET NORWAY DATA</span>
-        </div>
-        <div class="radar-scale-bar">
-          <span style="color: #94A3B8;">Precipitation Intensity:</span>
-          <div class="scale-grad"></div>
-          <span style="font-weight: 700; color: #EF4444;">Severe</span>
+          <span>GENERAL MAP IMAGE • NOT CITY RADAR</span>
         </div>
       </div>
-
       <div class="radar-card-footer">
-        <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Satellite view • MET Norway forecast data
-        </span>
-        <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
-          Explore Worldwide Radar Stations &rarr;
-        </a>
+        <span style="color: var(--text-muted);">Forecast figures above come from MET Norway.</span>
       </div>
     </section>
   
@@ -220,59 +204,47 @@
       <h2 class="seo-title">Chichawatni Weather, Climate &amp; Meteorological Overview</h2>
       <div class="seo-prose">
         <p>
-          Welcome to the <strong>Chichawatni</strong> weather page. The town lies in the Sahiwal plain beside its old forest; the forecast is from MET Norway, and the text below adds the local picture that a single number cannot show.
+          An old forest and canal water soften Chichawatni a little, but Sahiwal plain heat still dominates from May into September. On this page, MET Norway model data sits above notes about winter fog on the railway and highway, monsoon humidity and mild spring weeks.
         </p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Atmospheric &amp; Seasonal Patterns in Chichawatni</h3>
 <section>
 <p>Chichawatni is a canal town in central Punjab on the road between <a href="/pakistan/sahiwal">Sahiwal</a> and <a href="/pakistan/khanewal">Khanewal</a>, known for its old forest plantation. Fields of cotton, wheat and fodder surround it, watered by canals. Summer is hot, often near 40°C, and monsoon showers bring short relief before humidity rises again. Dust can blow on dry windy days before the rains arrive.</p>
 <p>Winter is cool, and thick fog in December and January often slows trains and road traffic. Cold nights help wheat, but frost can hurt vegetables and young plants. Spring warms quickly, with pleasant mornings for a few weeks. People travelling on the main highway should check fog in winter and heavy rain in the monsoon, when low patches hold water.</p>
-<p>This Chichawatni forecast uses <a href="https://www.met.no/">MET Norway</a> data. Check <a href="https://www.pmd.gov.pk/">Pakistan Meteorological Department</a> for official local warnings.</p>
+<p>Chichawatni numbers here use <a href="https://www.met.no/">MET Norway</a> forecast data, while <a href="https://www.pmd.gov.pk/">Pakistan Meteorological Department</a> warnings should lead whenever dense fog, frost or monsoon downpours threaten the highway, railway and surrounding canal fields.</p>
 </section>
 <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">10-Day Extended Projections</h3>
-        <p>
-          Ten days of Chichawatni weather are shown so you can compare days side by side. Rain in millimetres and the daily high and low matter most; small changes are normal as new model runs arrive.
-        </p>
+        <p>An old forest plantation, canal channels and fields of cotton, wheat and fodder surround Chichawatni between Sahiwal and Khanewal. Its ten-day outlook helps growers judge monsoon relief, families plan highway journeys, and workers prepare for humid heat or fog that can slow trains and traffic.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Chichawatni Seasonal Weather Outlook</h3>
+        <p>Foggy cold, warming spring, humid monsoon and dry autumn divide Chichawatni’s year. None of that can promise rain on a chosen date. Use it to prepare broadly, then rely on the ten-day forecast for journeys, spraying, sowing or harvest timing.</p>
+
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Chichawatni Weather Today — Current Conditions</h3>
-        <p>
-          In Chichawatni today, the useful figures are the high, the low and any rain expected. The card above gives them together, and the notes on monsoon rain for cotton and maize explain what a wet day here usually means.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Chichawatni Weather 30 Days</h3>
-        <p>
-          The month ahead in Chichawatni is best judged by season rather than by a single long-range number. Keep an eye on fog on the Lahore–Multan road, and let the ten-day outlook settle the details.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Chichawatni Weather Rain</h3>
-        <p>
-          For Chichawatni, rain planning starts with the millimetres in the forecast and the time of year. Most useful rain arrives as monsoon rain for cotton and maize, and heavy falls raise the risk of fog on the Lahore–Multan road.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Chichawatni Weather 10 Days — Extended Forecast</h3>
-        <p>
-          Ten days in Chichawatni can include a full change of mood, from humid summer heat around 41°C to a cooler, cloudy spell. Checking the trend each morning keeps plans realistic.
-        </p>
+        <p>Today&#x27;s card brings Chichawatni&#x27;s main forecast figures together, but shade under the old forest can feel different from open cotton land. Dry wind may raise dust before rain arrives. Winter mornings need care on roads, while summer noon calls for water, rest and protection from sun.</p>
 
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Chichawatni Weather Tomorrow</h3>
-        <p>
-          Tomorrow's Chichawatni forecast is updated as new MET Norway runs arrive, so an evening check is worthwhile. Pay attention to the rain amount and the night low, not only the daytime high.
-        </p>
+        <p>For tomorrow in Chichawatni, look beyond the daytime high to the night low and expected rain. A shower may cool fields briefly, then humidity returns and makes outdoor work heavy. In December or January, thick fog could matter more than temperature for anyone leaving early.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Chichawatni Weather 10 Days — Extended Forecast</h3>
+        <p>Ten days in Chichawatni can swing from near 40°C heat to cloudier, wetter weather during the monsoon. Compare each day&#x27;s high, low and millimetres of rain before fixing harvest or travel plans. The opening days are steadier; distant rows mainly show whether a change is forming.</p>
+
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Chichawatni Weather Rain</h3>
+        <p>Most useful rain in Chichawatni falls during the July to September monsoon, supporting cotton and maize when canals alone are not enough. Heavy showers can leave water in low patches along roads. Gentler winter rain helps wheat, although frost afterward may damage vegetables and young plants.</p>
+
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Chichawatni Weather</h3>
 <section>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Does Chichawatni get thick fog?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Can winter murk here delay both trains and highway traffic?</p>
 <p>Yes, winter fog can be dense in December and January.</p>
 </article>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Does Chichawatni get very hot in summer?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">How punishing does a humid summer afternoon become in town?</p>
 <p>Days often reach near 40°C, with humidity after monsoon rain.</p>
 </article>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Which months bring the most rain to Chichawatni?</p>
-<p>During the monsoon, from July to September.</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">During which months do canal fields receive their chief rainfall?</p>
+<p>Most rain falls in the monsoon, between July and September.</p>
 </article>
 <article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">What is winter like in Chichawatni?</p>
+<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">What hazards follow cold nights for vegetables and young plants?</p>
 <p>Cool days, cold nights and some frost that can hurt vegetables.</p>
 </article>
 </section>
@@ -302,7 +274,6 @@
           <ul class="footer-links">
             <li><a href="/index" class="footer-link">Home</a></li>
             <li><a href="/forecast-10day" class="footer-link">10-Day Forecast</a></li>
-            <li><a href="/hourly" class="footer-link">Hourly Forecast</a></li>
             <li><a href="/aqi" class="footer-link">AQI &amp; Smog</a></li>
             <li><a href="/blog" class="footer-link">Blog</a></li>
           </ul>
@@ -373,20 +344,25 @@
           const parsed = Weather.parseWeatherData(data);
           Weather.renderHeroCard(weatherContainer, cityInfo, parsed);
           Weather.render7DayRow(forecastContainer, parsed.daily);
+          if (weatherContainer) weatherContainer.setAttribute('aria-busy', 'false');
+          if (forecastContainer) forecastContainer.setAttribute('aria-busy', 'false');
         })
         .catch(err => {
           console.error('Weather load error:', err);
           if (weatherContainer) {
             Weather.renderError(weatherContainer, "Weather data could not be loaded, please try again");
+            weatherContainer.setAttribute('aria-busy', 'false');
+            if (forecastContainer) { forecastContainer.innerHTML = ''; forecastContainer.setAttribute('aria-busy', 'false'); }
           }
         });
 
       API.getAqi(cityInfo.lat, cityInfo.lon)
         .then(aqiData => {
           Weather.renderAqiBlock(aqiContainer, aqiData);
+          if (aqiContainer) aqiContainer.setAttribute('aria-busy', 'false');
         })
         .catch(() => {
-          if (aqiContainer) aqiContainer.style.display = 'none';
+          if (aqiContainer) { aqiContainer.setAttribute('aria-busy', 'false'); aqiContainer.style.display = 'none'; }
         });
     });
   </script>
