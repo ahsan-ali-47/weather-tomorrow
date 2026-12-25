@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" href="/images/logo.png">
   <link rel="apple-touch-icon" href="/images/logo.png">
-  <title>New York Weather Today &amp; 10-Day Forecast — Weather Tomorrow</title>
-  <meta name="description" content="NYC weather forecast today, rain in millimetres, humidity, and 10-day meteorological outlook from MET Norway.">
+  <title>New York Weather &amp; 7-Day Forecast — Weather Tomorrow</title>
+  <meta name="description" content="New York weather today and tomorrow, with rain, humidity, wind and a 7-day MET Norway outlook for humid summers, snowy winters and coastal storms.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.weathertomorrow.website/usa/new-york">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="New York Weather Today &amp; 10-Day Forecast — Weather Tomorrow">
-  <meta property="og:description" content="Live New York (United States) weather updates, real-time hourly forecasts, and 10-day projections powered by MET Norway.">
+  <meta property="og:title" content="New York Weather &amp; 7-Day Forecast — Weather Tomorrow">
+  <meta property="og:description" content="New York weather today and tomorrow, with rain, humidity, wind and a 7-day MET Norway outlook for humid summers, snowy winters and coastal storms.">
   <meta property="og:url" content="https://www.weathertomorrow.website/usa/new-york">
   <meta property="og:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="New York Weather — Weather Tomorrow">
-  <meta name="twitter:description" content="Real-time New York weather forecast, hourly breakdown, and 10-day outlook.">
+  <meta name="twitter:title" content="New York Weather &amp; 7-Day Forecast — Weather Tomorrow">
+  <meta name="twitter:description" content="New York weather today and tomorrow, with rain, humidity, wind and a 7-day MET Norway outlook for humid summers, snowy winters and coastal storms.">
   <meta name="twitter:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <script>try{var __wt=localStorage.getItem('wt-theme');if(__wt==='dark'||__wt==='light')document.documentElement.setAttribute('data-theme',__wt);}catch(e){}</script>
@@ -41,14 +41,52 @@
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Countries",
-            "item": "https://www.weathertomorrow.website/countries"
+            "name": "USA",
+            "item": "https://www.weathertomorrow.website/usa"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "New York",
+            "name": "New York, New York",
             "item": "https://www.weathertomorrow.website/usa/new-york"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.weathertomorrow.website/usa/new-york#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How hot does a typical New York July afternoon feel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "July afternoons are often around 29°C, and humidity between tall buildings can make the air feel heavier than the thermometer suggests."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can coastal storms bring snow to New York?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, a strong coastal storm can bring heavy snow, gusty wind and flooding near the shore, even when inland areas see a different mix."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which season often suits walking in New York best?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Autumn frequently brings mild afternoons, cooler nights and colourful park trees, although rain can still interrupt a planned walk."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does New York have a long dry season?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, rain is spread through the year in New York, so a waterproof layer is useful in every season."
+            }
           }
         ]
       }
@@ -61,6 +99,18 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Weather Tomorrow">
   <script src="/pwa.js" defer></script>
+  <style>
+    .wt-skeleton{position:relative;overflow:hidden;background:var(--border-color);border-radius:8px;color:transparent!important}
+    .wt-skeleton::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);animation:wt-shimmer 1.4s infinite}
+    @keyframes wt-shimmer{100%{transform:translateX(100%)}}
+    .wt-skeleton-line{display:block;height:14px;margin:8px 0}
+    .wt-skeleton-temp{display:block;width:150px;max-width:70%;height:52px;margin:6px 0}
+    .wt-skeleton-icon{display:block;width:72px;height:72px;border-radius:50%}
+    .wt-skeleton-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-top:16px}
+    .wt-skeleton-card{min-height:118px;border:1px solid var(--border-color);border-radius:12px;padding:16px;background:var(--card-bg)}
+    .metric-val.wt-skeleton-line{width:64px;max-width:100%}
+    @media (prefers-reduced-motion:reduce){.wt-skeleton::after{animation:none}}
+  </style>
 </head>
 <body>
 
@@ -77,7 +127,6 @@
       <nav class="main-nav" aria-label="Main Navigation">
         <a href="/index" class="nav-link">Home</a>
         <a href="/forecast-10day" class="nav-link">10-Day</a>
-        <a href="/hourly" class="nav-link">Hourly</a>
         <a href="/aqi" class="nav-link">AQI/Smog</a>
         <a href="/about" class="nav-link">About</a>
         <a href="/blog" class="nav-link">Blog</a>
@@ -99,14 +148,13 @@
     </div>
 
     <!-- Mobile Drawer -->
-    <div id="mobileDrawer" class="mobile-drawer" role="menu">
+    <nav id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
       <a href="/index" class="mobile-nav-link">Home</a>
       <a href="/forecast-10day" class="mobile-nav-link">10-Day</a>
-      <a href="/hourly" class="mobile-nav-link">Hourly</a>
       <a href="/aqi" class="mobile-nav-link">AQI/Smog</a>
       <a href="/about" class="mobile-nav-link">About</a>
       <a href="/blog" class="mobile-nav-link">Blog</a>
-    </div>
+    </nav>
 
 
   </header>
@@ -115,9 +163,9 @@
   <section class="page-banner">
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
-      <h1 class="banner-title">Weather New York</h1>
-      <p class="banner-subtitle">Check the weather New York today — live temperature and 7-day outlook for New York, New York, United States. See rain in New York, humidity, wind speed and air quality, powered by MET Norway.</p>
-      <p class="banner-subtitle">New York • New York, United States • Elevation: 10 m</p>
+      <h1 class="banner-title">New York Weather Tomorrow</h1>
+      <p class="banner-subtitle">Atlantic air softens some New York extremes, yet summer humidity and winter coastal storms still shape the city. See today’s temperature, rain and wind here, with seven-day cards in the main card for the week ahead. New York is also one of the featured cities on the menu's 10-day page.</p>
+      <nav class="banner-subtitle" aria-label="Breadcrumb"><a href="/index" style="color:inherit;text-decoration:none">Home</a> • <a href="/usa" style="color:inherit;text-decoration:none">USA</a> • <span aria-current="page">New York, New York</span> • Elevation: 10 m</nav>
 
       <div class="banner-search-wrap">
         <div class="search-container" style="max-width: 520px; width: 100%; margin-bottom: 0;">
@@ -133,209 +181,99 @@
   </section>
 
   <main class="container" style="margin-top: 30px; margin-bottom: 50px;">
-    <!-- Main Live Weather Card -->
-    <div id="weatherCardContainer">
+    <!-- Main Weather Card -->
+    <section id="weatherCardContainer" role="status" aria-label="Bringing in the New York forecast for the five boroughs…">
       <div class="weather-hero-card">
         <div class="card-head">
           <div class="city-title-group">
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">New York, United States</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
+          <div class="updated-time">Bringing in the New York forecast for the five boroughs…</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
-            <div class="weather-icon-large">
-              <svg viewBox="0 0 64 64" fill="none" class="w-icon"><circle cx="32" cy="32" r="16" fill="#FBBF24" /></svg>
-            </div>
+            <div class="weather-icon-large"><span class="wt-skeleton wt-skeleton-icon" aria-hidden="true"></span></div>
             <div class="temp-badge">
-              <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching live data...</span>
-              <span class="feels-label">Feels like --°C</span>
+              <span class="temp-big wt-skeleton wt-skeleton-temp" aria-hidden="true"></span>
+              <span class="cond-label">Reading conditions beside the Hudson and East River…</span>
+              <span class="feels-label wt-skeleton wt-skeleton-line" aria-hidden="true"></span>
             </div>
           </div>
           <div class="metrics-grid">
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val">--%</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val">-- km/h</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val">--</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val">-- hPa</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val">-- km</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F59E0B" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></span><span class="metric-label">UV Index</span><span class="metric-val">--</span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"></path></svg></span><span class="metric-label">Feels like</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
           </div>
         </div>
-      </div>
-    </div>
-
-    <!-- 7-Day & 10-Day Projections Container -->
-    <div id="forecastContainer" style="margin-top: 24px;"></div>
-
-    <!-- Air Quality / Smog Block -->
-    <div id="aqiContainer" style="margin-top: 24px;"></div>
-
-    <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Live Weather Radar for New York">
-      <div class="radar-card-header">
-        <div style="display: flex; align-items: center; gap: 10px;">
-          <span class="live-pulse-dot" aria-hidden="true"></span>
-          <div>
-            <h3 style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Live Doppler Weather Radar — New York</h3>
-            <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Continuous satellite telemetry, precipitation reflectivity &amp; storm tracking</p>
+        <div class="forecast-strip-section">
+          <div class="strip-header">
+            <div class="strip-title"><span class="strip-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg></span><span>7-Day Forecast</span></div>
+            <a href="/forecast-10day" class="strip-link">View All &rarr;</a>
+          </div>
+          <div class="forecast-cards-row">
+            <div class="day-col-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line" style="width:70%"></span><span class="wt-skeleton wt-skeleton-icon" style="width:36px;height:36px;margin:6px auto"></span><span class="wt-skeleton wt-skeleton-line" style="width:80%"></span><span class="wt-skeleton wt-skeleton-line" style="width:60%"></span></div>
+            <div class="day-col-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line" style="width:70%"></span><span class="wt-skeleton wt-skeleton-icon" style="width:36px;height:36px;margin:6px auto"></span><span class="wt-skeleton wt-skeleton-line" style="width:80%"></span><span class="wt-skeleton wt-skeleton-line" style="width:60%"></span></div>
+            <div class="day-col-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line" style="width:70%"></span><span class="wt-skeleton wt-skeleton-icon" style="width:36px;height:36px;margin:6px auto"></span><span class="wt-skeleton wt-skeleton-line" style="width:80%"></span><span class="wt-skeleton wt-skeleton-line" style="width:60%"></span></div>
+            <div class="day-col-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line" style="width:70%"></span><span class="wt-skeleton wt-skeleton-icon" style="width:36px;height:36px;margin:6px auto"></span><span class="wt-skeleton wt-skeleton-line" style="width:80%"></span><span class="wt-skeleton wt-skeleton-line" style="width:60%"></span></div>
+            <div class="day-col-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line" style="width:70%"></span><span class="wt-skeleton wt-skeleton-icon" style="width:36px;height:36px;margin:6px auto"></span><span class="wt-skeleton wt-skeleton-line" style="width:80%"></span><span class="wt-skeleton wt-skeleton-line" style="width:60%"></span></div>
+            <div class="day-col-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line" style="width:70%"></span><span class="wt-skeleton wt-skeleton-icon" style="width:36px;height:36px;margin:6px auto"></span><span class="wt-skeleton wt-skeleton-line" style="width:80%"></span><span class="wt-skeleton wt-skeleton-line" style="width:60%"></span></div>
+            <div class="day-col-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line" style="width:70%"></span><span class="wt-skeleton wt-skeleton-icon" style="width:36px;height:36px;margin:6px auto"></span><span class="wt-skeleton wt-skeleton-line" style="width:80%"></span><span class="wt-skeleton wt-skeleton-line" style="width:60%"></span></div>
           </div>
         </div>
-        <div class="radar-layer-pills" role="tablist">
-          <span class="radar-pill active" role="tab">Radar</span>
-          <span class="radar-pill" role="tab">Satellite</span>
-          <span class="radar-pill" role="tab">Precipitation</span>
-          <span class="radar-pill" role="tab">Wind Flow</span>
-        </div>
-      </div>
-
-      <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for New York" width="1200" height="340" loading="lazy">
-        <div class="radar-badge-active">
-          <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
-          <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
-        </div>
-        <div class="radar-scale-bar">
-          <span style="color: #94A3B8;">Precipitation Intensity:</span>
-          <div class="scale-grad"></div>
-          <span style="font-weight: 700; color: #EF4444;">Severe</span>
-        </div>
-      </div>
-
-      <div class="radar-card-footer">
-        <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Continuous real-time sweep • Live MET Norway location telemetry
-        </span>
-        <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
-          Explore Worldwide Radar Stations &rarr;
-        </a>
       </div>
     </section>
-  
+
+
+    <!-- Air Quality / Smog Block -->
+    <section id="aqiContainer" style="margin-top: 24px;" role="status" aria-label="Checking the air reading across New York City…"><div style="background: var(--card-bg); border-radius: var(--card-radius); padding: 24px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><p style="margin:0;color:var(--text-muted);font-weight:600;">Checking the air reading across New York City…</p><div aria-hidden="true" style="display:flex;align-items:center;gap:20px;padding:8px 0 16px;flex-wrap:wrap"><span class="wt-skeleton wt-skeleton-icon" style="width:96px;height:96px;flex:none"></span><div style="flex:1;min-width:180px"><span class="wt-skeleton wt-skeleton-line" style="width:55%"></span><span class="wt-skeleton wt-skeleton-line" style="width:80%"></span><span class="wt-skeleton wt-skeleton-line" style="width:65%"></span></div></div><div aria-hidden="true" style="display:flex;flex-wrap:wrap;gap:12px"><span class="wt-skeleton wt-skeleton-line" style="width:110px;height:44px;margin:0"></span><span class="wt-skeleton wt-skeleton-line" style="width:110px;height:44px;margin:0"></span><span class="wt-skeleton wt-skeleton-line" style="width:110px;height:44px;margin:0"></span></div></div></section>
 
     <!-- Comprehensive Real SEO Article Specific to This World City -->
     <article class="seo-section" style="margin-top: 40px;">
       <h2 class="seo-title">New York Weather, Climate &amp; Meteorological Overview</h2>
       <div class="seo-prose">
-        <p>
-          Welcome to the authoritative weather intelligence report for <strong>New York</strong>, located in New York, United States (Coordinates: 40.7128°N, -74.006°E; approximate elevation: 10 m). Weather Tomorrow streams continuous high-resolution numerical forecasts computed by the Norwegian Meteorological Institute (MET Norway), ensuring that residents, travelers, and meteorologists receive verifiable data free from estimation bias. New York City is often searched as NYC, so this page is also the home of NYC weather and the weather New York visitors check first — the same live forecast, hourly breakdown, and 10-day outlook for the city.
-        </p>
-
+        <p>New York City stands where the Hudson meets the Atlantic, at about 40.7128°N, 74.006°W, with harbours, rivers and dense streets all influencing how weather feels. Summer heat can linger between buildings, while a sea breeze may cool the waterfront on the same afternoon. Winter brings a different test, when coastal storms can combine snow, wind and flooding near the shore.</p>
+        <p>The figures on this page are drawn from <a href="https://www.met.no/" rel="noopener">MET Norway</a> model output for the city. For official warnings about snow, flooding or severe thunderstorms, the <a href="https://www.weather.gov/" rel="noopener">National Weather Service</a> remains the authority to consult. Reading both sources together is sensible when a major storm approaches the coast.</p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Atmospheric &amp; Seasonal Patterns in New York</h3>
-<section>
-<p>New York City has a humid continental climate, with hot summers, cold winters and clear changes between the seasons. July is usually the warmest month, with afternoon temperatures around 29°C and humid air that can make the city feel hotter. Summer thunderstorms are common, especially after very warm days. The Atlantic coast keeps New York a little milder in winter than <a href="/usa/chicago">Chicago</a>, which is farther inland. <a href="/boston">Boston</a>, farther north along the coast, is usually cooler, while New York often warms up earlier in spring and stays warm later into autumn.</p>
-<p>Winter in New York is cold, with January daytime temperatures often near 4°C and nights below freezing. Snow falls in most winters, and strong coastal storms can sometimes bring heavy snow, wind and flooding near the shore. Spring can change quickly, moving from cold rain to warm sunshine in a few days. Autumn is often the most comfortable season, with mild days, cooler nights and colourful trees in parks. Rain is spread through the year, so there is no long dry season. Warm coats, gloves and waterproof shoes are important in winter.</p>
-<p>Forecast data on this page comes from <a href="https://www.met.no/">MET Norway</a>. For official local warnings, check <a href="https://www.weather.gov/">National Weather Service</a>.</p>
-</section>
-<h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">10-Day Extended Projections</h3>
-        <p>
-          To plan daily outdoor schedules, travel, or logistics in New York, consult the hourly page, linked from the top menu. Temperatures undergo characteristic diurnal cycles, cooling significantly between midnight and dawn before climbing after sunrise. The 10-day forecast extends your planning horizon with ensemble forecasts tracking barometric frontal transitions.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">New York Weather Tomorrow</h3>
-        <p>
-          For new york weather tomorrow, this page shows tomorrow's forecast for New York as soon as the latest MET Norway model run is available. The 10-day page includes tomorrow's expected high and low temperatures, rain in millimetres, humidity, and wind, so you can plan the next day without guessing. The forecast is recalculated every hour from fresh model data, which means the numbers you see for tomorrow stay current as the day approaches.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">New York Weather 10 Days — Extended Forecast</h3>
-        <p>
-          The new york weather forecast 10 days outlook on this page covers ten full days for New York, with a daily high and low temperature, expected rain in millimetres, average humidity, and the weather symbol for each day. The first three to five days carry the highest confidence, while days six to ten come from ensemble model runs that are refreshed hourly. A summary at the top of the 10-day view shows the period's maximum temperature, minimum temperature, average humidity, and total rain, so the whole stretch is visible at a glance.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">New York Weather Hourly</h3>
-        <p>
-          The hourly page lists temperature, humidity, wind speed, and precipitation hour by hour for New York, together with a temperature curve that shows how the day rises and falls. This is the view to use before stepping out, because it shows the exact hours when rain is expected and when temperatures peak or drop. The hourly data comes from the same MET Norway model as the daily forecast, so the two views always agree with each other.
-        </p>
+        <p>New York has a humid continental climate, with hot summers, cold winters and clear changes between the seasons. July afternoons are often around 29°C, and humid air can make pavements and subway platforms feel hotter still. Thunderstorms commonly follow very warm days, sometimes bringing a sharp downpour before the evening cools.</p>
+        <p>January daytime temperatures are often near 4°C, with nights below freezing and snow in most winters. The Atlantic keeps the city a little milder than <a href="/usa/chicago">Chicago</a>, far inland to the west-north-west, while <a href="/boston">Boston</a>, farther north-east along the coast, is usually cooler. Spring can jump from cold rain to warm sunshine within days, and autumn often gives the most comfortable walking weather.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Reading New York's Seven-Day Cards</h3>
+        <p>The seven-day cards inside the main card help New Yorkers judge whether a wet spell, a heatwave or a colder snap is building through the coming week. Read the later cards as a trend, because a coastal storm track can shift and change rain or snow amounts. For a ferry trip, a park event or a journey out of the city, the nearer cards deserve the most weight.</p>
+        <p>Compare each day’s high and low with its rain amount, since a mild but wet day needs different plans from a cold, bright one. Wind matters near bridges, waterfronts and tall buildings, where gusts can feel stronger than in sheltered streets. Humidity also changes how a summer afternoon feels, even when two days share the same temperature.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Tomorrow in New York: High, Low and Rain</h3>
+        <p>Tomorrow’s day card gives the expected high, low and rain amount for New York before the day begins. In summer, that card can warn of thunder after a hot afternoon, while in winter it may flag snow or a bitter wind. Checking again in the evening is worthwhile when a front or coastal storm is near.</p>
+        <p>Commuters should look beyond temperature, because steady rain can slow pavements, platforms and roads across the boroughs. A waterproof coat and shoes with grip help more than an umbrella alone on a gusty day. In hot weather, water and shade breaks matter during long walks between stations.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Planning Further Ahead in New York</h3>
+        <p>New York is one of the featured cities on the menu's 10-day page, so a longer view is available there when a trip sits beyond this week. Even there, the first part usually carries more confidence, while the end mainly hints at warming, cooling or another wet period. Treating those later days as guidance prevents a distant symbol from ruining a plan too early.</p>
+        <p>Rain totals across the period can also be useful, especially after earlier storms have left drains and low-lying streets vulnerable. A modest amount spread over several days differs greatly from the same total in one thunderstorm. That distinction matters for basements, underpasses and waterfront paths.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">New York Weather Through the Day</h3>
+        <p>New York often starts cooler than it finishes, with the warmest feel arriving during the afternoon and lingering into the evening in summer. Tall buildings shade some streets while open avenues catch full sun, so comfort can change from block to block. A layer that can be carried easily suits spring and autumn days.</p>
+        <p>Winter daylight is short, and a clear morning can still turn raw when wind funnels between buildings. After snow, shaded pavements may stay icy long after sunny corners have melted. Morning travellers should allow extra time and choose footwear for grip rather than appearance.</p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">New York Weather Update</h3>
-        <p>
-          This page is the new york weather update for New York: the current conditions card and the 7-day strip all refresh from the latest MET Norway model run, so the information stays current through the day. The hourly and 10-day forecasts are on their own pages, linked from the top menu. There is no need to reload an old screenshot or rely on yesterday's numbers. Every visit shows the newest available forecast for New York, including temperature, rain, humidity, wind, and pressure.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">New york weather today — Current Conditions</h3>
-        <p>
-          For new york weather today, the current conditions card at the top of this page shows the live temperature for New York, what it feels like, humidity, wind speed and direction, atmospheric pressure, and visibility. The card also shows the current weather symbol, so the present conditions are clear in one glance without reading a table. Below the card, four tiles summarise feels-like temperature, humidity, wind, and the UV index, and the line underneath gives the day's high and low. Every value comes from the MET Norway model for the exact coordinates of New York, and the card refreshes whenever the page loads with the newest model run.
-        </p>
+        <p>Opening this page brings the forecast card, with its seven-day cards inside, together for New York, so today and the coming week can be compared at a glance. The card gathers temperature, feels-like value, humidity and wind speed, while the day cards show highs, lows and rain amounts for the week. A quick check before leaving home is often enough on a settled day.</p>
+        <p>When the sky looks threatening, the rain amount and wind deserve as much attention as the weather symbol. A symbol cannot show whether rain will be brief or persistent, nor how a gusty waterfront will feel. Reading the numbers beside the symbol gives a more honest picture.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">New York Weather Today — Forecast Conditions</h3>
+        <p>Today’s New York card shows the forecast temperature, what it feels like, humidity and wind speed. Those details help decide between a light jacket, a heavy coat or rain protection before stepping outside. In summer, the feels-like value can warn that humidity will make a walk harder than expected.</p>
+        <p>Conditions can differ between a breezy pier, a shaded park path and a sunlit avenue, even within the same borough. The card gives a city guide rather than a promise for every street corner. Using it with the seven-day cards keeps today’s choice in step with tomorrow’s plans.</p>
+        <section aria-label="Frequently asked questions">
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About New York Weather</h3>
-<section>
-<article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">How hot is summer in New York?</p>
-<p>July afternoons are often around 29°C, and humid air can make the city feel hotter.</p>
-</article>
-<article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Does New York get snow?</p>
-<p>Yes. Snow falls in most winters, and strong coastal storms can sometimes bring heavy snow.</p>
-</article>
-<article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">When is the most comfortable season in New York?</p>
-<p>Autumn is often the most comfortable, with mild days and cooler nights.</p>
-</article>
-<article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Is there a dry season in New York?</p>
-<p>No. Rain is spread through the year, with no long dry season.</p>
-</article>
-</section>
-<!-- Internal Links to Other Major World Cities -->
-        <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-color);">
-          <h4 style="font-size: 16px; font-weight: 700; margin-bottom: 12px;">Explore Other Major World Cities</h4>
-          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-            
-              <a href="/united-kingdom/london" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> London (United Kingdom)
-              </a>
-            
-              <a href="/japan/tokyo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Tokyo (Japan)
-              </a>
-            
-              <a href="/france/paris" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Paris (France)
-              </a>
-            
-              <a href="/united-arab-emirates/dubai" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Dubai (United Arab Emirates)
-              </a>
-            
-              <a href="/australia/sydney" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Sydney (Australia)
-              </a>
-            
-              <a href="/canada/toronto" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Toronto (Canada)
-              </a>
-            
-              <a href="/germany/berlin" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Berlin (Germany)
-              </a>
-            
-              <a href="/italy/rome" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Rome (Italy)
-              </a>
-            
-              <a href="/singapore/singapore" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Singapore (Singapore)
-              </a>
-            
-              <a href="/turkey/istanbul" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Istanbul (Turkey)
-              </a>
-            
-              <a href="/saudi-arabia/riyadh" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Riyadh (Saudi Arabia)
-              </a>
-            
-              <a href="/egypt/cairo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Cairo (Egypt)
-              </a>
-            
-              <a href="/spain/madrid" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Madrid (Spain)
-              </a>
-            
-              <a href="/pakistan/karachi" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Karachi (Pakistan)
-              </a>
-            
-          </div>
-        </div>
+        <article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px;">How hot does a typical New York July afternoon feel?</h4>
+          <p>July afternoons are often around 29°C, and humidity between tall buildings can make the air feel heavier than the thermometer suggests.</p>
+        </article>
+        <article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px;">Can coastal storms bring snow to New York?</h4>
+          <p>Yes, a strong coastal storm can bring heavy snow, gusty wind and flooding near the shore, even when inland areas see a different mix.</p>
+        </article>
+        <article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px;">Which season often suits walking in New York best?</h4>
+          <p>Autumn frequently brings mild afternoons, cooler nights and colourful park trees, although rain can still interrupt a planned walk.</p>
+        </article>
+        <article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px;">Does New York have a long dry season?</h4>
+          <p>No, rain is spread through the year in New York, so a waterproof layer is useful in every season.</p>
+        </article>
+        </section>
       </div>
     </article>
   </main>
@@ -347,7 +285,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">
-            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
+            New York forecasts alongside city pages from across the United States and overseas.
           </p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
@@ -357,18 +295,17 @@
           </div>
         </div>
 
-        <div>
+        <nav aria-label="Footer navigation">
           <h4 class="footer-col-title">Navigation</h4>
           <ul class="footer-links">
             <li><a href="/index" class="footer-link">Home</a></li>
             <li><a href="/forecast-10day" class="footer-link">10-Day Forecast</a></li>
-            <li><a href="/hourly" class="footer-link">Hourly Forecast</a></li>
             <li><a href="/aqi" class="footer-link">AQI &amp; Smog</a></li>
             <li><a href="/blog" class="footer-link">Blog</a></li>
           </ul>
-        </div>
+        </nav>
 
-        <div>
+        <nav aria-label="Company">
           <h4 class="footer-col-title">Company</h4>
           <ul class="footer-links">
             <li><a href="/about" class="footer-link">About Us</a></li>
@@ -376,14 +313,14 @@
             <li><a href="/terms" class="footer-link">Terms of Service</a></li>
             <li><a href="/disclaimer" class="footer-link">Disclaimer</a></li>
           </ul>
-        </div>
+        </nav>
 
-        <div>
+        <section>
           <h4 class="footer-col-title">Worldwide Coverage</h4>
           <div class="footer-desc" style="font-size: 13px;">
-            Weather forecasts for cities in Pakistan and around the world.
+            From the Atlantic coast to inland towns, local notes sit beside each forecast.
           </div>
-</div>
+        </section>
       </div>
 
       <div class="footer-bottom">
@@ -424,7 +361,6 @@
       };
 
       const weatherContainer = document.getElementById('weatherCardContainer');
-      const forecastContainer = document.getElementById('forecastContainer');
       const aqiContainer = document.getElementById('aqiContainer');
 
       API.getWeather(cityInfo.lat, cityInfo.lon)
@@ -432,7 +368,6 @@
           if (!data) throw new Error('No weather data returned');
           const parsed = Weather.parseWeatherData(data);
           Weather.renderHeroCard(weatherContainer, cityInfo, parsed);
-          Weather.render7DayRow(forecastContainer, parsed.daily);
         })
         .catch(err => {
           console.error('Weather load error:', err);

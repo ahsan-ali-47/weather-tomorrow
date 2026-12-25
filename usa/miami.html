@@ -5,55 +5,115 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" href="/images/logo.png">
   <link rel="apple-touch-icon" href="/images/logo.png">
-  <title>Miami Weather Today &amp; 10-Day Forecast — Weather Tomorrow</title>
-  <meta name="description" content="Miami weather forecast today, rain in millimetres, humidity, and 10-day meteorological outlook from MET Norway.">
+  <title>Miami Weather &amp; 7-Day Forecast — Weather Tomorrow</title>
+  <meta name="description" content="Miami weather today and tomorrow, with rain, humidity, wind and a 7-day MET Norway outlook for tropical heat, wet summers and mild dry winters.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.weathertomorrow.website/usa/miami">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Miami Weather Today &amp; 10-Day Forecast — Weather Tomorrow">
-  <meta property="og:description" content="Live Miami (United States) weather updates, real-time hourly forecasts, and 10-day projections powered by MET Norway.">
+  <meta property="og:title" content="Miami Weather &amp; 7-Day Forecast — Weather Tomorrow">
+  <meta property="og:description" content="Miami weather today and tomorrow, with rain, humidity, wind and a 7-day MET Norway outlook for tropical heat, wet summers and mild dry winters.">
   <meta property="og:url" content="https://www.weathertomorrow.website/usa/miami">
   <meta property="og:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Miami Weather — Weather Tomorrow">
-  <meta name="twitter:description" content="Real-time Miami weather forecast, hourly breakdown, and 10-day outlook.">
+  <meta name="twitter:title" content="Miami Weather &amp; 7-Day Forecast — Weather Tomorrow">
+  <meta name="twitter:description" content="Miami weather today and tomorrow, with rain, humidity, wind and a 7-day MET Norway outlook for tropical heat, wet summers and mild dry winters.">
   <meta name="twitter:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <script>try{var __wt=localStorage.getItem('wt-theme');if(__wt==='dark'||__wt==='light')document.documentElement.setAttribute('data-theme',__wt);}catch(e){}</script>
   <link rel="stylesheet" href="/css/styles.css?v=blog2">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.weathertomorrow.website/usa/miami#breadcrumb",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.weathertomorrow.website/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Countries",
-            "item": "https://www.weathertomorrow.website/countries"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Miami",
-            "item": "https://www.weathertomorrow.website/usa/miami"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.weathertomorrow.website/usa/miami#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.weathertomorrow.website/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Countries",
+          "item": "https://www.weathertomorrow.website/countries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "USA",
+          "item": "https://www.weathertomorrow.website/usa"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Miami",
+          "item": "https://www.weathertomorrow.website/usa/miami"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.weathertomorrow.website/usa/miami#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why are Miami winters often so mild?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Miami’s tropical setting and warm Atlantic waters usually keep winter days pleasant, with freezing weather very rare."
           }
-        ]
-      }
-    ]
-  }
+        },
+        {
+          "@type": "Question",
+          "name": "When is Miami’s rainy season?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rain is most frequent roughly from May to October, when heavy showers and thunderstorms can build during warm afternoons."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does humidity affect a Miami summer day?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "High humidity slows sweat evaporation, so shade, water and rest breaks matter even when the temperature looks familiar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should Miami watch tropical storms most closely?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Late summer and early autumn deserve the closest attention, and official hurricane guidance should always override a general forecast."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Miami streets flood without a hurricane?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, intense rain, high tides and low ground can flood Miami streets even outside a named tropical storm."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should visitors pack for Miami weather?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Light clothing, sun protection, a rain jacket and shoes that cope with wet pavements suit most Miami trips."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
   <link rel="manifest" href="/manifest.webmanifest">
   <meta name="theme-color" content="#38BDF8">
@@ -61,6 +121,21 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Weather Tomorrow">
   <script src="/pwa.js" defer></script>
+  <style>
+    .wt-skeleton{position:relative;overflow:hidden;background:var(--border-color);border-radius:8px;color:transparent!important}
+    .wt-skeleton::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);animation:wt-shimmer 1.4s infinite}
+    @keyframes wt-shimmer{100%{transform:translateX(100%)}}
+    .wt-skeleton-line{display:block;height:14px;margin:8px 0}
+    .wt-skeleton-temp{display:block;width:150px;max-width:70%;height:52px;margin:6px 0}
+    .wt-skeleton-icon{display:block;width:72px;height:72px;border-radius:50%}
+    .metric-item .wt-skeleton-line{width:64px}
+    .wt-skeleton-gauge{flex:0 0 auto;width:132px;height:132px;border-radius:50%}
+    .wt-skeleton-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+    .wt-skeleton-pill{width:128px;height:38px;border-radius:99px}
+    .wt-skeleton-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-top:16px}
+    .wt-skeleton-card{min-height:118px;border:1px solid var(--border-color);border-radius:12px;padding:16px;background:var(--card-bg)}
+    @media (prefers-reduced-motion:reduce){.wt-skeleton::after{animation:none}}
+  </style>
 </head>
 <body>
 
@@ -77,7 +152,6 @@
       <nav class="main-nav" aria-label="Main Navigation">
         <a href="/index" class="nav-link">Home</a>
         <a href="/forecast-10day" class="nav-link">10-Day</a>
-        <a href="/hourly" class="nav-link">Hourly</a>
         <a href="/aqi" class="nav-link">AQI/Smog</a>
         <a href="/about" class="nav-link">About</a>
         <a href="/blog" class="nav-link">Blog</a>
@@ -102,7 +176,6 @@
     <div id="mobileDrawer" class="mobile-drawer" role="menu">
       <a href="/index" class="mobile-nav-link">Home</a>
       <a href="/forecast-10day" class="mobile-nav-link">10-Day</a>
-      <a href="/hourly" class="mobile-nav-link">Hourly</a>
       <a href="/aqi" class="mobile-nav-link">AQI/Smog</a>
       <a href="/about" class="mobile-nav-link">About</a>
       <a href="/blog" class="mobile-nav-link">Blog</a>
@@ -115,8 +188,8 @@
   <section class="page-banner">
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
-      <h1 class="banner-title">Weather Miami</h1>
-      <p class="banner-subtitle">Check the weather Miami today — live temperature and 7-day outlook for Miami, Florida, United States. See rain in Miami, humidity, wind speed and air quality, powered by MET Norway.</p>
+      <h1 class="banner-title">Miami Weather Tomorrow</h1>
+      <p class="banner-subtitle">Biscayne Bay and the Atlantic keep Miami warm through the year, while summer storms can build with little warning. For a beach morning or an evening on the bay, watch the card’s rain and wind readings and scan the week ahead for a stormier spell.</p>
       <p class="banner-subtitle">Miami • Florida, United States • Elevation: 2 m</p>
 
       <div class="banner-search-wrap">
@@ -133,253 +206,101 @@
   </section>
 
   <main class="container" style="margin-top: 30px; margin-bottom: 50px;">
-    <!-- Main Live Weather Card -->
-    <div id="weatherCardContainer">
-      <div class="weather-hero-card">
+    <nav aria-label="Breadcrumb" style="margin-bottom: 16px; font-size: 13px; color: var(--text-muted);"><a href="/index" style="color: var(--text-muted);">Home</a> &rsaquo; <a href="/countries" style="color: var(--text-muted);">Countries</a> &rsaquo; <a href="/usa" style="color: var(--text-muted);">USA</a> &rsaquo; <span aria-current="page">Miami</span></nav>
+    <!-- Main Weather Card -->
+    <section id="weatherCardContainer" role="status" aria-label="Bringing in the Miami forecast from Biscayne Bay…">
+      <article class="weather-hero-card">
         <div class="card-head">
           <div class="city-title-group">
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Miami, United States</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
+          <div class="updated-time">Bringing in the Miami forecast from Biscayne Bay…</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
-            <div class="weather-icon-large">
-              <svg viewBox="0 0 64 64" fill="none" class="w-icon"><circle cx="32" cy="32" r="16" fill="#FBBF24" /></svg>
-            </div>
+            <div class="weather-icon-large"><span class="wt-skeleton wt-skeleton-icon" aria-hidden="true"></span></div>
             <div class="temp-badge">
-              <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching live data...</span>
-              <span class="feels-label">Feels like --°C</span>
+              <span class="temp-big wt-skeleton wt-skeleton-temp" aria-hidden="true"></span>
+              <span class="cond-label">Reading conditions along Miami’s Atlantic shore…</span>
+              <span class="feels-label wt-skeleton wt-skeleton-line" aria-hidden="true"></span>
             </div>
           </div>
           <div class="metrics-grid">
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val">--%</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val">-- km/h</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val">--</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val">-- hPa</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val">-- km</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F59E0B" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></span><span class="metric-label">UV Index</span><span class="metric-val">--</span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"></path></svg></span><span class="metric-label">Feels like</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
+            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
           </div>
         </div>
-      </div>
-    </div>
+          <section class="forecast-strip-section" role="status" aria-label="Miami seven-day cards are loading…">
+            <div class="strip-header"><span class="strip-title">Miami seven-day cards are loading…</span></div>
+            <div class="wt-skeleton-grid" style="margin-top:0"><div class="wt-skeleton-card" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25)" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25)" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25)" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25)" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25)" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25)" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25)" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div></div>
+          </section>
+      </article>
+    </section>
 
-    <!-- 7-Day & 10-Day Projections Container -->
-    <div id="forecastContainer" style="margin-top: 24px;"></div>
+    <!-- 7-Day Forecast Container -->
 
     <!-- Air Quality / Smog Block -->
-    <div id="aqiContainer" style="margin-top: 24px;"></div>
-
-    <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Live Weather Radar for Miami">
-      <div class="radar-card-header">
-        <div style="display: flex; align-items: center; gap: 10px;">
-          <span class="live-pulse-dot" aria-hidden="true"></span>
-          <div>
-            <h3 style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Live Doppler Weather Radar — Miami</h3>
-            <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Continuous satellite telemetry, precipitation reflectivity &amp; storm tracking</p>
-          </div>
-        </div>
-        <div class="radar-layer-pills" role="tablist">
-          <span class="radar-pill active" role="tab">Radar</span>
-          <span class="radar-pill" role="tab">Satellite</span>
-          <span class="radar-pill" role="tab">Precipitation</span>
-          <span class="radar-pill" role="tab">Wind Flow</span>
-        </div>
-      </div>
-
-      <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for Miami" width="1200" height="340" loading="lazy">
-        <div class="radar-badge-active">
-          <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
-          <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
-        </div>
-        <div class="radar-scale-bar">
-          <span style="color: #94A3B8;">Precipitation Intensity:</span>
-          <div class="scale-grad"></div>
-          <span style="font-weight: 700; color: #EF4444;">Severe</span>
-        </div>
-      </div>
-
-      <div class="radar-card-footer">
-        <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Continuous real-time sweep • Live MET Norway location telemetry
-        </span>
-        <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
-          Explore Worldwide Radar Stations &rarr;
-        </a>
-      </div>
-    </section>
+    <section id="aqiContainer" style="margin-top: 24px;" role="status" aria-label="Checking the air reading over Miami…"><div style="background: var(--card-bg); border-radius: var(--card-radius); padding: 24px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><p style="margin:0;color:var(--text-muted);font-weight:600;">Checking the air reading over Miami…</p><div style="display:flex;align-items:center;gap:20px;padding:8px 0 4px"><span class="wt-skeleton wt-skeleton-gauge" aria-hidden="true"></span><span style="flex:1;min-width:140px"><span class="wt-skeleton wt-skeleton-line" aria-hidden="true"></span><span class="wt-skeleton wt-skeleton-line" style="width:65%" aria-hidden="true"></span></span></div><div class="wt-skeleton-pills" aria-hidden="true"><span class="wt-skeleton wt-skeleton-pill"></span><span class="wt-skeleton wt-skeleton-pill"></span><span class="wt-skeleton wt-skeleton-pill"></span></div></div></section>
   
 
     <!-- Comprehensive Real SEO Article Specific to This World City -->
     <article class="seo-section" style="margin-top: 40px;">
       <h2 class="seo-title">Miami Weather, Climate &amp; Meteorological Overview</h2>
-      <div class="seo-prose">
-        <p>
-          Welcome to the Miami weather intelligence report for Miami, Florida, United States (Coordinates: 25.7742°N, 80.1936°W; approximate elevation: 2 m). Miami sits on Biscayne Bay where the Florida peninsula meets the Atlantic Ocean, a tropical city with warm weather all year and a sharp divide between a wet summer and a dry winter. Weather Tomorrow streams continuous high-resolution forecasts computed by the Norwegian Meteorological Institute (MET Norway), so residents, travelers, and meteorologists get verifiable data free from estimation bias.
-        </p>
-
+      <section class="seo-prose">
+        <p>Miami sits on Biscayne Bay in south Florida, where the peninsula meets the Atlantic Ocean and warm water lies along its eastern and south-eastern edge. That setting gives Miami a tropical rhythm, with mild winters, hot summers and a marked wet season. South Beach, the Bayfront and the Kaseya Center can all feel the sea breeze differently on a humid afternoon.</p>
+        <p>Figures on this page come from <a href="https://www.met.no/" rel="noopener">MET Norway</a> model output. For hurricane, flood and severe thunderstorm warnings, the <a href="https://www.weather.gov/" rel="noopener">National Weather Service</a> and local emergency guidance should lead every decision. A general forecast cannot replace an evacuation order or a flood warning.</p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Atmospheric &amp; Seasonal Patterns in Miami</h3>
-<section>
-<p>Miami is in south Florida in the USA, on the Atlantic coast, and its climate is warm all year. Winters are mild and mostly dry, with sunny days that feel like spring in many other cities. Summers are hot and humid, and afternoon thunderstorms are common from June to September. The sea breeze helps near the beach, but inland areas can feel heavier and hotter. <a href="/usa/new-york">New York</a> has cold winters and snow, so its weather is very different. <a href="/usa/orlando">Orlando</a>, further north in Florida, is also hot in summer but has cooler winter nights.</p>
-<p>Miami&#x27;s rainy season runs roughly from May to October, when heavy showers can fall quickly and then clear. The Atlantic hurricane season also falls in these warmer months, so people watch official warnings closely in late summer and early autumn. Even outside storms, humidity makes shade, water and sunscreen important for outdoor plans. Cold fronts in winter can bring a few cooler days, but freezing weather is very rare. For beach, boating or travel plans, check the forecast and any coastal warnings, because wind and rain can change plans with little notice.</p>
-<p>Forecast data on this page comes from <a href="https://www.met.no/">MET Norway</a>. For official local warnings, check <a href="https://www.weather.gov/">National Weather Service</a>.</p>
-</section>
-<h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">10-Day Extended Projections</h3>
-        <p>
-          Whether you are heading to South Beach, walking the Bayfront, or catching a game at the Kaseya Center, the hourly breakdown above is the view to check first. It tracks temperature, humidity, wind, and precipitation hour by hour, so you can spot the coolest part of the night, the warmest part of the afternoon, and any rain window in between. The 10-day outlook stretches that horizon further with ensemble model runs refreshed every hour.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Miami Weather Tomorrow</h3>
-        <p>
-          Whether you are heading to South Beach, walking the Bayfront, or catching a game at the Kaseya Center, tomorrow's forecast is already waiting in the 7-day strip on this page, with the full 10-day forecast on the 10-day page. It lists the expected high and low, how much rain may fall, the humidity, and the wind, all from the newest MET Norway model run. Because the model refreshes every hour, the figures for tomorrow keep updating as the day gets closer, so what you see in the morning is still accurate by evening.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Miami Weather 10 Days — Extended Forecast</h3>
-        <p>
-          Ten full days of forecast for Miami are on this page, one row per day, each with a high and low temperature, expected rain in millimetres, average humidity, and a weather symbol. Days one to five are the most reliable; days six to ten come from ensemble runs that are recalculated every hour. Whether you are heading to South Beach, walking the Bayfront, or catching a game at the Kaseya Center, the summary line at the top of the 10-day view gives the whole period at a glance — the hottest day, the coldest night, the average humidity, and the total rain.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Miami Weather Hourly</h3>
-        <p>
-          Hour by hour, the hourly page breaks down the weather in Miami: temperature, humidity, wind speed, and precipitation for every hour, plus a curve that traces the day's rise and fall. Whether you are heading to South Beach, walking the Bayfront, or catching a game at the Kaseya Center, it is the view that answers the practical questions — when the rain starts, when it stops, and when the temperature peaks. Because it comes from the same MET Norway model as the daily forecast, the hourly and daily views always agree.
-        </p>
+        <p>Winter in Miami is typically mild and mostly dry, with daytime temperatures often around 24°C and plenty of sunshine. A cold front can bring a few cooler, breezy days, yet freezing weather is very rare. Visitors arriving from snowy states often find January here feels like spring.</p>
+        <p>Summer is hot and humid, with highs often near 32°C and afternoon thunderstorms common from June to September. The rainy season runs roughly from May to October, overlapping the Atlantic hurricane season. <a href="/usa/orlando">Orlando</a>, farther north-north-west in Florida, can have cooler winter nights, while <a href="/usa/tampa">Tampa</a> lies north-west across the peninsula on the Gulf side.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Reading Miami's Seven-Day Cards</h3>
+        <p>The seven-day cards help Miami residents judge whether a wet pattern, a hotter spell or a tropical disturbance may affect the coming week, since the menu's 10-day page covers featured cities only. The later day cards are most useful as a trend, because thunderstorm timing and tropical tracks can shift. For boating, beach plans or outdoor events, nearer day cards and official coastal guidance deserve priority.</p>
+        <p>Rain totals across several days matter in a low-lying city, where saturated ground and high tides can worsen street flooding. A single intense downpour may also overwhelm drains even after a dry spell. Wind helps too, since an onshore flow can push showers and rough water towards the shore.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Miami Tomorrow: Heat, Humidity and Showers</h3>
+        <p>Tomorrow's day card gives Miami's expected high, low and rain before plans are fixed, while today's card adds humidity and wind speed. In the wet season, a bright morning can still end with a thundery downpour, so a rain jacket remains useful. In winter, the same day card may point to a comfortable beach day.</p>
+        <p>Anyone heading to the water should check wind and official marine guidance, not temperature alone. A pleasant reading on land can hide rough conditions beyond the bay. Lightning near the beach means leaving the water and open sand until the storm has passed.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Miami Week Ahead: Nights, Humidity and Showers</h3>
+        <p>Across the seven days shown here, Miami often shows a repeating tropical pattern, with warm nights, humid afternoons and showers that favour some days over others. The early day cards usually give the clearest detail, while later ones mainly signal a wetter, drier or hotter stretch. That pattern helps with travel, outdoor work and event planning.</p>
+        <p>Night lows stay warm through much of the year, so air conditioning and shade shape comfort as much as the afternoon high. Humidity can make a familiar temperature feel far heavier, especially away from the sea breeze. Water, rest breaks and sun protection should be planned into summer days.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Miami Sea Breeze and Afternoon Storms</h3>
+        <p>On many warm days, air over land heats faster than air over the Atlantic, drawing a sea breeze into Miami. Where that breeze meets inland air, clouds can build and thunderstorms may form during the afternoon. A shower can soak one neighbourhood while another, a short drive away, stays dry.</p>
+        <p>Lightning is the immediate danger in those storms, even when rain has not yet arrived. Boaters, beachgoers and sports players should move to proper shelter when thunder is heard. Waiting for the sky to clear is safer than trying to finish a swim or a game.</p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Miami Weather Update</h3>
-        <p>
-          Every time you open this page you get the newest miami weather update, because the current conditions card and the 7-day strip all refresh from the latest MET Norway model run. The hourly and 10-day forecasts are on their own pages, linked from the top menu. Whether you are heading to South Beach, walking the Bayfront, or catching a game at the Kaseya Center, the numbers you see are the current ones — temperature, rain, humidity, wind, and pressure — with no need to rely on yesterday's figures or an old screenshot.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Miami weather today — Current Conditions</h3>
-        <p>
-          The current conditions card at the top of this page is the miami weather today view: live temperature for Miami, what it feels like, humidity, wind speed and direction, pressure, and visibility, all in one place. Whether you are heading to South Beach, walking the Bayfront, or catching a game at the Kaseya Center, the card's weather symbol and the four tiles below it — feels-like, humidity, wind, and UV index — tell you the present conditions at a glance, and the line underneath gives today's high and low. Every value comes from the MET Norway model for the exact coordinates of Miami and refreshes on each page load.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Miami Flood Watch</h3>
-        <p>
-          A flood watch means flooding is possible in the Miami area, and this page is the place to check the rain behind it: the hourly breakdown shows when heavy rain is expected, and the 10-day forecast shows how much may fall. Miami's low elevation, king tides, and exposure to tropical storms make flooding a real risk here, so watch the hourly rain totals on the hourly page closely during any watch period.
-        </p>
+        <p>This page places seven-day cards inside Miami's forecast card, making it easy to compare today with the rest of the week. Temperature, feels-like temperature, humidity and wind speed appear together, which helps when heat or rain may change plans. A morning check is especially useful during the wet season.</p>
+        <p>Rain shown in millimetres helps distinguish a brief shower from a soaking storm that could flood low streets. Wind adds the coastal story, because a strong onshore flow can affect beaches and boating. The weather symbol alone cannot convey either risk.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Miami Weather Today — Forecast Conditions</h3>
+        <p>For Miami today, the card sets temperature next to humidity, wind speed and the feels-like reading. The feels-like figure is vital in summer, when humidity can make outdoor work exhausting. Shade near the bay may feel kinder than a sunlit inland street at the same temperature.</p>
+        <p>Visitors travelling onwards may compare <a href="/usa/atlanta">Atlanta</a>, far to the north-north-west, or <a href="/usa/new-york">New York</a>, much farther north-north-east along the Atlantic coast. Both can be far colder in winter than Miami. That contrast is a useful reminder to pack for the destination, not the departure city.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Miami Flood Risk and Watches</h3>
+        <p>A flood watch means flooding is possible in the Miami area, so residents should watch rain amounts, tides and official warnings closely. Low elevation, king tides and intense thunderstorms can combine to put water across roads and into low buildings. Driving through flooded streets is dangerous, because depth and road damage are hard to judge.</p>
+        <p>During a watch, keep phones charged, move valuables off the floor where flooding is known, and follow local guidance about travel. The seven-day cards can show whether more rain is coming, while official warnings give the urgent detail. After water recedes, contaminated puddles and damaged pavements still deserve care.</p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Miami Weather</h3>
-<section>
-<article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">What is winter like in Miami?</p>
-<p>Winters are mild and mostly dry, with sunny days. Freezing weather is very rare.</p>
-</article>
-<article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">When is Miami&#x27;s rainy season?</p>
-<p>The rainy season runs roughly from May to October, with heavy showers that can fall quickly and then clear.</p>
-</article>
-<article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">How hot and humid is summer in Miami?</p>
-<p>Summers are hot and humid, and afternoon thunderstorms are common from June to September.</p>
-</article>
-<article style="margin-bottom: 14px;">
-<p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">When should people watch for hurricanes in Miami?</p>
-<p>The Atlantic hurricane season falls in the warmer months, so official warnings matter most in late summer and early autumn.</p>
-</article>
-</section>
-<!-- Internal Links to Other Major World Cities -->
-        <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-color);">
-          <h4 style="font-size: 16px; font-weight: 700; margin-bottom: 12px;">Explore Other Major World Cities</h4>
-          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-            
-              <a href="/boston" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Boston (United States)
-              </a>
-            
-              <a href="/denver" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Denver (United States)
-              </a>
-            
-              <a href="/seattle" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Seattle (United States)
-              </a>
-            
-              <a href="/austin" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Austin (United States)
-              </a>
-            
-              <a href="/pittsburgh" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Pittsburgh (United States)
-              </a>
-            
-              <a href="/charlotte" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Charlotte (United States)
-              </a>
-            
-              <a href="/washington-dc" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Washington (United States)
-              </a>
-            
-              <a href="/indianapolis" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Indianapolis (United States)
-              </a>
-            
-              <a href="/usa/san-francisco" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> San Francisco (United States)
-              </a>
-            
-              <a href="/united-kingdom/london" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> London (United Kingdom)
-              </a>
-            
-              <a href="/japan/tokyo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Tokyo (Japan)
-              </a>
-            
-              <a href="/france/paris" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Paris (France)
-              </a>
-            
-              <a href="/united-arab-emirates/dubai" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Dubai (United Arab Emirates)
-              </a>
-            
-              <a href="/australia/sydney" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Sydney (Australia)
-              </a>
-            
-              <a href="/canada/toronto" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Toronto (Canada)
-              </a>
-            
-              <a href="/germany/berlin" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Berlin (Germany)
-              </a>
-            
-              <a href="/italy/rome" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Rome (Italy)
-              </a>
-            
-              <a href="/singapore/singapore" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Singapore (Singapore)
-              </a>
-            
-              <a href="/turkey/istanbul" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Istanbul (Turkey)
-              </a>
-            
-              <a href="/saudi-arabia/riyadh" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Riyadh (Saudi Arabia)
-              </a>
-            
-              <a href="/egypt/cairo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Cairo (Egypt)
-              </a>
-            
-              <a href="/spain/madrid" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Madrid (Spain)
-              </a>
-            
-              <a href="/pakistan/karachi" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Karachi (Pakistan)
-              </a>
-            
-              <a href="/usa/new-york" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> New York (United States)
-              </a>
-          </div>
-        </div>
-      </div>
+        <article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">Why are Miami winters often so mild?</h4>
+          <p>Miami’s tropical setting and warm Atlantic waters usually keep winter days pleasant, with freezing weather very rare.</p>
+        </article>
+        <article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">When is Miami’s rainy season?</h4>
+          <p>Rain is most frequent roughly from May to October, when heavy showers and thunderstorms can build during warm afternoons.</p>
+        </article>
+        <article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">How does humidity affect a Miami summer day?</h4>
+          <p>High humidity slows sweat evaporation, so shade, water and rest breaks matter even when the temperature looks familiar.</p>
+        </article>
+        <article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">When should Miami watch tropical storms most closely?</h4>
+          <p>Late summer and early autumn deserve the closest attention, and official hurricane guidance should always override a general forecast.</p>
+        </article>
+        <article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">Can Miami streets flood without a hurricane?</h4>
+          <p>Yes, intense rain, high tides and low ground can flood Miami streets even outside a named tropical storm.</p>
+        </article>
+        <article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">What should visitors pack for Miami weather?</h4>
+          <p>Light clothing, sun protection, a rain jacket and shoes that cope with wet pavements suit most Miami trips.</p>
+        </article>
+      </section>
     </article>
   </main>
 
@@ -390,7 +311,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">
-            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
+            Miami forecasts with city pages from Florida, the United States and farther afield.
           </p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
@@ -405,7 +326,6 @@
           <ul class="footer-links">
             <li><a href="/index" class="footer-link">Home</a></li>
             <li><a href="/forecast-10day" class="footer-link">10-Day Forecast</a></li>
-            <li><a href="/hourly" class="footer-link">Hourly Forecast</a></li>
             <li><a href="/aqi" class="footer-link">AQI &amp; Smog</a></li>
             <li><a href="/blog" class="footer-link">Blog</a></li>
           </ul>
@@ -424,7 +344,7 @@
         <div>
           <h4 class="footer-col-title">Worldwide Coverage</h4>
           <div class="footer-desc" style="font-size: 13px;">
-            Weather forecasts for cities in Pakistan and around the world.
+            Tropical, coastal and inland cities each keep notes suited to their climate.
           </div>
 </div>
       </div>
@@ -467,7 +387,6 @@
       };
 
       const weatherContainer = document.getElementById('weatherCardContainer');
-      const forecastContainer = document.getElementById('forecastContainer');
       const aqiContainer = document.getElementById('aqiContainer');
 
       API.getWeather(cityInfo.lat, cityInfo.lon)
@@ -475,7 +394,6 @@
           if (!data) throw new Error('No weather data returned');
           const parsed = Weather.parseWeatherData(data);
           Weather.renderHeroCard(weatherContainer, cityInfo, parsed);
-          Weather.render7DayRow(forecastContainer, parsed.daily);
         })
         .catch(err => {
           console.error('Weather load error:', err);
