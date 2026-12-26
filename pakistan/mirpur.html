@@ -5,55 +5,99 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" href="/images/logo.png">
   <link rel="apple-touch-icon" href="/images/logo.png">
-  <title>Mirpur Weather Today &amp; 10-Day Forecast — Weather Tomorrow</title>
-  <meta name="description" content="Live Mirpur weather forecast today, hourly temperature updates, rain in millimetres, humidity, and 10-day meteorological outlook from MET Norway.">
+  <title>Mirpur Weather Today &amp; 7-Day Outlook — Weather Tomorrow</title>
+  <meta name="description" content="Check Mirpur weather today near Mangla Dam, with rain, humidity and wind, plus tomorrow and a 7-day MET Norway outlook for lake-side heat and monsoon rain.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.weathertomorrow.website/pakistan/mirpur">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Mirpur Weather Today &amp; 10-Day Forecast — Weather Tomorrow">
-  <meta property="og:description" content="Live Mirpur (Pakistan) weather updates, real-time hourly forecasts, and 10-day projections powered by MET Norway.">
+  <meta property="og:title" content="Mirpur Weather Today &amp; 7-Day Outlook — Weather Tomorrow">
+  <meta property="og:description" content="Check Mirpur weather today near Mangla Dam, with rain, humidity and wind, plus tomorrow and a 7-day MET Norway outlook for lake-side heat and monsoon rain.">
   <meta property="og:url" content="https://www.weathertomorrow.website/pakistan/mirpur">
   <meta property="og:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Mirpur Weather — Weather Tomorrow">
-  <meta name="twitter:description" content="Real-time Mirpur weather forecast, hourly breakdown, and 10-day outlook.">
+  <meta name="twitter:title" content="Mirpur Weather Today &amp; 7-Day Outlook — Weather Tomorrow">
+  <meta name="twitter:description" content="Check Mirpur weather today near Mangla Dam, with rain, humidity and wind, plus tomorrow and a 7-day MET Norway outlook for lake-side heat and monsoon rain.">
   <meta name="twitter:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <script>try{var __wt=localStorage.getItem('wt-theme');if(__wt==='dark'||__wt==='light')document.documentElement.setAttribute('data-theme',__wt);}catch(e){}</script>
   <link rel="stylesheet" href="/css/styles.css?v=blog2">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.weathertomorrow.website/pakistan/mirpur#breadcrumb",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.weathertomorrow.website/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Countries",
-            "item": "https://www.weathertomorrow.website/countries"
-          },
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.weathertomorrow.website/pakistan/mirpur#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.weathertomorrow.website/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Countries",
+          "item": "https://www.weathertomorrow.website/countries"
+        },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Mirpur",
-            "item": "https://www.weathertomorrow.website/pakistan/mirpur"
+            "name": "Pakistan",
+            "item": "https://www.weathertomorrow.website/pakistan"
+          },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Mirpur",
+          "item": "https://www.weathertomorrow.website/pakistan/mirpur"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.weathertomorrow.website/pakistan/mirpur#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Mangla Lake affect Mirpur weather?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The reservoir can bring a welcome breeze and add humidity, but Mirpur still turns hot in summer and wet during monsoon spells, so the forecast figures matter most."
           }
-        ]
-      }
-    ]
-  }
+        },
+        {
+          "@type": "Question",
+          "name": "When does Mirpur usually get heavy rain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Heavy rain is most likely during monsoon spells, when humid air over the hills and reservoir can build strong showers after a hot, still day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How cold does Mirpur feel in winter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Winter mornings and evenings feel chilly and fog can form, while sunny afternoons are often mild enough for a lighter layer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where does the Mirpur forecast on this page come from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The figures come from MET Norway model output for Mirpur, and official warnings should still be checked during heavy rain or storms."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
   <link rel="manifest" href="/manifest.webmanifest">
   <meta name="theme-color" content="#38BDF8">
@@ -61,6 +105,22 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Weather Tomorrow">
   <script src="/pwa.js" defer></script>
+  <style>
+    .wt-skeleton{position:relative;overflow:hidden;background:var(--border-color);border-radius:8px;color:transparent!important}
+    .wt-skeleton::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);animation:wt-shimmer 1.4s infinite}
+    @keyframes wt-shimmer{100%{transform:translateX(100%)}}
+    .wt-skeleton-line{display:block;height:14px;margin:8px 0}
+    .wt-skeleton-temp{display:block;width:150px;max-width:70%;height:52px;margin:6px 0}
+    .wt-skeleton-icon{display:block;width:72px;height:72px;border-radius:50%}
+    .metric-item .wt-skeleton-line{width:64px}
+    .wt-skeleton-gauge{flex:0 0 auto;width:132px;height:132px;border-radius:50%}
+    .wt-skeleton-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+    .wt-skeleton-pill{width:128px;height:38px;border-radius:99px}
+    .wt-skeleton-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-top:16px}
+    .wt-skeleton-card{min-height:118px;border:1px solid var(--border-color);border-radius:12px;padding:16px;background:var(--card-bg)}
+    @media (prefers-reduced-motion:reduce){.wt-skeleton::after{animation:none}}
+    .seo-prose a{color:var(--accent-blue,#2563EB);text-decoration:underline;text-underline-offset:2px}
+  </style>
 </head>
 <body>
 
@@ -77,17 +137,12 @@
       <nav class="main-nav" aria-label="Main Navigation">
         <a href="/index" class="nav-link">Home</a>
         <a href="/forecast-10day" class="nav-link">10-Day</a>
-        <a href="/hourly" class="nav-link">Hourly</a>
         <a href="/aqi" class="nav-link">AQI/Smog</a>
         <a href="/about" class="nav-link">About</a>
         <a href="/blog" class="nav-link">Blog</a>
       </nav>
 
       <div class="header-actions">
-
-
-        <!-- Mobile Menu Toggle -->
-        <!-- Theme Toggle (Light / Dark) -->
         <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Dark mode">
           <svg class="theme-icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
           <svg class="theme-icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
@@ -102,22 +157,19 @@
     <div id="mobileDrawer" class="mobile-drawer" role="menu">
       <a href="/index" class="mobile-nav-link">Home</a>
       <a href="/forecast-10day" class="mobile-nav-link">10-Day</a>
-      <a href="/hourly" class="mobile-nav-link">Hourly</a>
       <a href="/aqi" class="mobile-nav-link">AQI/Smog</a>
       <a href="/about" class="mobile-nav-link">About</a>
       <a href="/blog" class="mobile-nav-link">Blog</a>
     </div>
-
-
   </header>
 
   <!-- City Page Banner -->
   <section class="page-banner">
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
-      <h1 class="banner-title">Weather Mirpur</h1>
-      <p class="banner-subtitle">Check the weather Mirpur today — live temperature and 7-day outlook for Mirpur, Azad Jammu &amp; Kashmir, Pakistan. See rain in Mirpur, humidity, wind speed and air quality, powered by MET Norway.</p>
-      <p class="banner-subtitle">Mirpur • Azad Jammu & Kashmir, Pakistan • Elevation: 459 m</p>
+      <h1 class="banner-title">Tomorrow’s Weather in Mirpur</h1>
+      <p class="banner-subtitle">Mirpur in Azad Jammu &amp; Kashmir lies near the Mangla Dam reservoir on the Jhelum. Use today’s temperature, rain, humidity and wind here, then the seven-day cards before a lake-side outing or a road journey.</p>
+      <p class="banner-subtitle">Mirpur • Azad Jammu &amp; Kashmir, Pakistan • Elevation: 459 m</p>
 
       <div class="banner-search-wrap">
         <div class="search-container" style="max-width: 520px; width: 100%; margin-bottom: 0;">
@@ -133,213 +185,83 @@
   </section>
 
   <main class="container" style="margin-top: 30px; margin-bottom: 50px;">
-    <!-- Main Live Weather Card -->
-    <div id="weatherCardContainer">
-      <div class="weather-hero-card">
+    <nav aria-label="Breadcrumb" style="margin-bottom: 16px; font-size: 13px; color: var(--text-muted);"><a href="/index" style="color: var(--text-muted);">Home</a> &rsaquo; <a href="/countries" style="color: var(--text-muted);">Countries</a> &rsaquo; <a href="/pakistan" style="color: var(--text-muted);">Pakistan</a> &rsaquo; <span aria-current="page">Mirpur</span></nav>
+    <!-- Main Weather Card -->
+    <section id="weatherCardContainer" role="status" aria-label="Bringing in the Mirpur forecast from the Mangla side…">
+      <article class="weather-hero-card">
         <div class="card-head">
           <div class="city-title-group">
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Mirpur, Pakistan</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
+          <div class="updated-time">Bringing in the Mirpur forecast from the Mangla side…</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
-            <div class="weather-icon-large">
-              <svg viewBox="0 0 64 64" fill="none" class="w-icon"><circle cx="32" cy="32" r="16" fill="#FBBF24" /></svg>
-            </div>
+            <div class="weather-icon-large"><span class="wt-skeleton wt-skeleton-icon" aria-hidden="true"></span></div>
             <div class="temp-badge">
-              <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching live data...</span>
-              <span class="feels-label">Feels like --°C</span>
+              <span class="temp-big wt-skeleton wt-skeleton-temp" aria-hidden="true"></span>
+              <span class="cond-label">Reading conditions beside the reservoir…</span>
+              <span class="feels-label wt-skeleton wt-skeleton-line" aria-hidden="true"></span>
             </div>
           </div>
           <div class="metrics-grid">
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val">--%</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val">-- km/h</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val">--</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val">-- hPa</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val">-- km</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F59E0B" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></span><span class="metric-label">UV Index</span><span class="metric-val">--</span></div>
+            <div class="metric-item"><span class="metric-label">Feels like</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div><div class="metric-item"><span class="metric-label">Humidity</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div><div class="metric-item"><span class="metric-label">Wind Speed</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div>
           </div>
         </div>
-      </div>
-    </div>
+      </article>
+    </section>
 
-    <!-- 7-Day & 10-Day Projections Container -->
-    <div id="forecastContainer" style="margin-top: 24px;"></div>
+    <!-- 7-Day Forecast Container -->
+    <section id="forecastContainer" style="margin-top: 24px;" role="status" aria-label="Loading the Mirpur seven-day cards…">
+      <div class="strip-header"><span class="strip-title">Loading the Mirpur seven-day cards…</span></div>
+      <div class="wt-skeleton-grid"><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div></div>
+    </section>
 
     <!-- Air Quality / Smog Block -->
-    <div id="aqiContainer" style="margin-top: 24px;"></div>
+    <section id="aqiContainer" style="margin-top: 24px;" role="status" aria-label="Checking the air reading for Mirpur…"><div style="background: var(--card-bg); border-radius: var(--card-radius); padding: 24px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><p style="margin:0;color:var(--text-muted);font-weight:600;">Checking the air reading for Mirpur…</p><div style="display:flex;align-items:center;gap:20px;padding:8px 0 4px"><span class="wt-skeleton wt-skeleton-gauge" aria-hidden="true"></span><span style="flex:1;min-width:140px"><span class="wt-skeleton wt-skeleton-line" aria-hidden="true"></span><span class="wt-skeleton wt-skeleton-line" style="width:65%" aria-hidden="true"></span></span></div><div class="wt-skeleton-pills" aria-hidden="true"><span class="wt-skeleton wt-skeleton-pill"></span><span class="wt-skeleton wt-skeleton-pill"></span><span class="wt-skeleton wt-skeleton-pill"></span></div></div></section>
 
-    <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Live Weather Radar for Mirpur">
-      <div class="radar-card-header">
-        <div style="display: flex; align-items: center; gap: 10px;">
-          <span class="live-pulse-dot" aria-hidden="true"></span>
-          <div>
-            <h3 style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Live Doppler Weather Radar — Mirpur</h3>
-            <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Continuous satellite telemetry, precipitation reflectivity &amp; storm tracking</p>
-          </div>
-        </div>
-        <div class="radar-layer-pills" role="tablist">
-          <span class="radar-pill active" role="tab">Radar</span>
-          <span class="radar-pill" role="tab">Satellite</span>
-          <span class="radar-pill" role="tab">Precipitation</span>
-          <span class="radar-pill" role="tab">Wind Flow</span>
-        </div>
-      </div>
-
-      <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for Mirpur" width="1200" height="340" loading="lazy">
-        <div class="radar-badge-active">
-          <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
-          <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
-        </div>
-        <div class="radar-scale-bar">
-          <span style="color: #94A3B8;">Precipitation Intensity:</span>
-          <div class="scale-grad"></div>
-          <span style="font-weight: 700; color: #EF4444;">Severe</span>
-        </div>
-      </div>
-
-      <div class="radar-card-footer">
-        <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Continuous real-time sweep • Live MET Norway location telemetry
-        </span>
-        <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
-          Explore Worldwide Radar Stations &rarr;
-        </a>
-      </div>
-    </section>
-  
-
-    <!-- Comprehensive Real SEO Article Specific to This World City -->
     <article class="seo-section" style="margin-top: 40px;">
-      <h2 class="seo-title">Mirpur Weather, Climate &amp; Meteorological Overview</h2>
-      <div class="seo-prose">
-        <p>
-          Welcome to the authoritative weather intelligence report for <strong>Mirpur</strong>, located in Azad Jammu & Kashmir, Pakistan (Coordinates: 33.1489°N, 73.7537°E; approximate elevation: 459 m). Weather Tomorrow streams continuous high-resolution numerical forecasts computed by the Norwegian Meteorological Institute (MET Norway), ensuring that residents, travelers, and meteorologists receive verifiable data free from estimation bias.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Atmospheric &amp; Seasonal Patterns in Mirpur</h3>
-        <p>
-Mirpur's geographic location in the hills of Azad Jammu & Kashmir exposes it to distinct atmospheric dynamics throughout the annual cycle. The surrounding hilly topography, altitude of 459 m, and valley position govern prevailing wind patterns, cloud formations, and temperature fluctuations.
-        </p>
-        <p>
-          During the summer months, temperatures stay moderate compared with the plains, while winter periods bring cold air masses. The monsoon season typically delivers the heaviest precipitation of the year, with seasonal transitions frequently inducing rapid shifts in dew point and relative humidity.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Hourly Breakdown &amp; 10-Day Extended Projections</h3>
-        <p>
-          To plan daily outdoor schedules, travel, or logistics in Mirpur, consult the hourly page, linked from the top menu. Temperatures undergo characteristic diurnal cycles, cooling significantly between midnight and dawn before climbing after sunrise. The 10-day forecast extends your planning horizon with ensemble forecasts tracking barometric frontal transitions.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Mirpur Weather Tomorrow</h3>
-        <p>
-          For mirpur weather tomorrow, this page shows tomorrow's forecast for Mirpur as soon as the latest MET Norway model run is available. The 10-day page includes tomorrow's expected high and low temperatures, rain in millimetres, humidity, and wind, so you can plan the next day without guessing. The forecast is recalculated every hour from fresh model data, which means the numbers you see for tomorrow stay current as the day approaches.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Mirpur Weather 10 Days — Extended Forecast</h3>
-        <p>
-          The mirpur weather 10 days outlook on the 10-day page covers ten full days for Mirpur, with a daily high and low temperature, expected rain in millimetres, average humidity, and the weather symbol for each day. The first three to five days carry the highest confidence, while days six to ten come from ensemble model runs that are refreshed hourly. A summary at the top of the 10-day view shows the period's maximum temperature, minimum temperature, average humidity, and total rain, so the whole stretch is visible at a glance.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Mirpur Weather Hourly</h3>
-        <p>
-          The hourly page lists temperature, humidity, wind speed, and precipitation hour by hour for Mirpur, together with a temperature curve that shows how the day rises and falls. This is the view to use before stepping out, because it shows the exact hours when rain is expected and when temperatures peak or drop. The hourly data comes from the same MET Norway model as the daily forecast, so the two views always agree with each other.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Today's Weather in Mirpur</h3>
-        <p>
-          Today's weather in Mirpur is shown at the top of this page, with the current temperature, what it feels like, humidity, wind speed, and pressure, The 7-day strip below it gives the week ahead. The hourly and 10-day forecasts are on their own pages, linked from the top menu. All of it comes from the MET Norway model and updates hourly, so the numbers always reflect the latest available forecast for Mirpur.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather in mirpur — Current Conditions</h3>
-        <p>
-          For weather in mirpur, the current conditions card at the top of this page shows the live temperature for Mirpur, what it feels like, humidity, wind speed and direction, atmospheric pressure, and visibility. The card also shows the current weather symbol, so the present conditions are clear in one glance without reading a table. Below the card, four tiles summarise feels-like temperature, humidity, wind, and the UV index, and the line underneath gives the day's high and low. Every value comes from the MET Norway model for the exact coordinates of Mirpur, and the card refreshes whenever the page loads with the newest model run.
-        </p>
-        <p>
-          For weather in mirpur, the 7-day strip below the current conditions gives the week ahead at a glance, with a daily high and low, rain in millimetres, and the weather symbol for each day. The radar section adds a live Doppler view for Mirpur, with layers for radar, satellite, precipitation, and wind flow, and the AQI and smog page tracks air quality where station sensors report. Together, the current conditions and the 7-day strip on this page, the hourly and 10-day pages linked from the top menu, and the radar cover everything needed to plan the day or the week in Mirpur.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Mirpur Weather</h3>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather in mirpur?</p>
-          <p>This page shows the live forecast for Mirpur, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Mirpur weather today?</p>
-          <p>This page shows the live forecast for Mirpur, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Mirpur weather tomorrow?</p>
-          <p>Tomorrow's forecast for Mirpur is in the 7-day strip on this page, with the expected high and low, rain in millimetres, humidity, and wind. The full 10-day forecast is on the 10-day page, linked from the top menu. It updates every hour from the latest MET Norway model run.</p>
-        </div>
-
-        <!-- Internal Links to Other Major World Cities -->
-        <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-color);">
-          <h4 style="font-size: 16px; font-weight: 700; margin-bottom: 12px;">Explore Other Major World Cities</h4>
-          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-            
-              <a href="/united-kingdom/london" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> London (United Kingdom)
-              </a>
-              <a href="/pakistan/karachi" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Karachi (Pakistan)
-              </a>
-            
-              <a href="/usa/new-york" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> New York (United States)
-              </a>
-            
-              <a href="/japan/tokyo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Tokyo (Japan)
-              </a>
-            
-              <a href="/france/paris" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Paris (France)
-              </a>
-            
-              <a href="/united-arab-emirates/dubai" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Dubai (United Arab Emirates)
-              </a>
-            
-              <a href="/australia/sydney" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Sydney (Australia)
-              </a>
-            
-              <a href="/canada/toronto" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Toronto (Canada)
-              </a>
-            
-              <a href="/germany/berlin" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Berlin (Germany)
-              </a>
-            
-              <a href="/italy/rome" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Rome (Italy)
-              </a>
-            
-              <a href="/singapore/singapore" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Singapore (Singapore)
-              </a>
-            
-              <a href="/turkey/istanbul" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Istanbul (Turkey)
-              </a>
-            
-              <a href="/saudi-arabia/riyadh" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Riyadh (Saudi Arabia)
-              </a>
-            
-              <a href="/egypt/cairo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Cairo (Egypt)
-              </a>
-            
-              <a href="/spain/madrid" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Madrid (Spain)
-              </a>
-            
-          </div>
-        </div>
-      </div>
+      <h2 class="seo-title">Mirpur Weather Tomorrow</h2>
+      <section class="seo-prose">
+        <p>Mirpur weather carries the mark of Mangla Dam and the wide reservoir held back on the Jhelum river. Open water can let a breeze reach the town on some days, yet summer heat still builds strongly over the town, and monsoon air arriving over the hills can turn a bright morning into a wet afternoon. People travelling onward often compare <a href="/pakistan/jhelum">Jhelum</a> before setting out, because conditions along the river towns do not always match.</p>
+        <p>The figures here are drawn from <a href="https://www.met.no/" rel="noopener">MET Norway</a> model output for Mirpur. Today’s temperature alone tells only part of the story, so read it with humidity, wind and the rain amount in millimetres. This page shows a seven-day outlook in the cards above; the menu’s 10-day page is for featured cities, and Mirpur plans are best made from the seven days shown here.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Summer Heat Beside Mangla Lake</h3>
+        <p>Summer days in Mirpur are hot, and humidity can make the heat feel heavier than the thermometer suggests. Streets and rooftops hold warmth into the evening, while any breeze off the reservoir feels welcome after a still afternoon. Outdoor work, sport and long walks sit better in the early morning or after sunset during the hottest weeks.</p>
+        <p>For tomorrow in summer, compare the expected high and low with the rain amount before fixing a plan. Water, shade breaks and a cap are simple protection, especially for children and older family members. If thunder is mentioned, keep an indoor option ready rather than relying on a lakeside plan.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Monsoon Rain over the Reservoir</h3>
+        <p>The monsoon is Mirpur’s main wet season, when humid spells bring heavy showers that can arrive quickly over the hills and reservoir. Rain may drum on roofs for a short burst, leave roads slick and fill low spots, then ease into a grey, damp evening. Between spells, sunshine returns and the air can feel steamy.</p>
+        <p>Drivers should slow down during heavy rain, watch for water across low road sections and allow extra time for journeys around the lake. At home, clearing roof drains before a wet spell prevents small leaks becoming bigger problems. The rain amount on each day card helps separate a light shower from a proper soaking.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">What to Wear in Mirpur</h3>
+        <p>Light, breathable clothing suits most summer days in Mirpur, with a hat and sun protection for open places near the water. A compact umbrella or light rain jacket earns its place through the monsoon, when a dry start guarantees nothing by afternoon. Shoes with grip help on wet steps and sloping streets.</p>
+        <p>Winter calls for a warm jacket in the morning and evening, even if midday feels pleasant in the sun. Layers handle that swing well: a sweater under a jacket can be adjusted as the day warms. Checking the overnight low helps decide how much warmth an early start needs.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Winter and Spring in Mirpur</h3>
+        <p>Winter in Mirpur is cool rather than severe, with chilly mornings, mild afternoons in sunshine and occasional rain from passing weather systems. Fog can settle on some mornings, slowing traffic and making the reservoir look quiet and grey. By midday, clear skies often make outdoor errands comfortable.</p>
+        <p>Spring warms gradually and can bring a mix of bright days, gusty wind and thundery showers. It is a pleasant season for visiting, provided plans stay flexible when rain is forecast. Travellers heading further into Azad Jammu &amp; Kashmir may compare <a href="/pakistan/rawalakot">Rawalakot</a>, where higher ground usually feels cooler than Mirpur.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Mangla Dam, the Lake and Road Plans</h3>
+        <p>A visit towards Mangla Dam and the reservoir shore depends on wind as much as temperature. A fresh breeze can make the water choppy and the shore feel cooler, while a still, hot afternoon offers little shade in open spots. Morning visits usually feel kinder in summer, and any shore plan should follow local safety guidance.</p>
+        <p>Road journeys from Mirpur often pass through river towns such as <a href="/pakistan/sarai-alamgir">Sarai Alamgir</a>, so checking that forecast too can warn of rain or fog along the way. In winter, an early start in fog deserves patience and dipped headlights. In the monsoon, extra time matters more than a tight schedule.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Mirpur Weather Today</h3>
+        <p>Today’s card at the top of this page brings together temperature, feels-like temperature, humidity and wind for Mirpur, with an air-quality block underneath. Humidity is the figure to watch in summer, because damp air slows cooling and makes exercise or outdoor work harder. Wind matters most for lake-side plans and for how quickly a shower may arrive.</p>
+        <p>Tomorrow’s card is worth rechecking in the evening during monsoon spells or when a cooler change is expected. Later days in the seven-day row show the trend, not a guarantee, and onward travel to <a href="/pakistan/muzaffarabad">Muzaffarabad</a> needs its own check because hill weather there can differ sharply.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Mirpur Weather: Common Questions</h3>
+        <article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">Does Mangla Lake affect Mirpur weather?</h4>
+          <p>The reservoir can bring a welcome breeze and add humidity, but Mirpur still turns hot in summer and wet during monsoon spells, so the forecast figures matter most.</p>
+        </article>
+        <article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">When does Mirpur usually get heavy rain?</h4>
+          <p>Heavy rain is most likely during monsoon spells, when humid air over the hills and reservoir can build strong showers after a hot, still day.</p>
+        </article>
+        <article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">How cold does Mirpur feel in winter?</h4>
+          <p>Winter mornings and evenings feel chilly and fog can form, while sunny afternoons are often mild enough for a lighter layer.</p>
+        </article>
+        <article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">Where does the Mirpur forecast on this page come from?</h4>
+          <p>The figures come from MET Norway model output for Mirpur, and official warnings should still be checked during heavy rain or storms.</p>
+        </article>
+      </section>
     </article>
   </main>
 
@@ -350,7 +272,7 @@ Mirpur's geographic location in the hills of Azad Jammu & Kashmir exposes it to 
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">
-            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
+            Mirpur forecasts with local notes on Mangla lake air, heat and monsoon rain.
           </p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
@@ -365,7 +287,6 @@ Mirpur's geographic location in the hills of Azad Jammu & Kashmir exposes it to 
           <ul class="footer-links">
             <li><a href="/index" class="footer-link">Home</a></li>
             <li><a href="/forecast-10day" class="footer-link">10-Day Forecast</a></li>
-            <li><a href="/hourly" class="footer-link">Hourly Forecast</a></li>
             <li><a href="/aqi" class="footer-link">AQI &amp; Smog</a></li>
             <li><a href="/blog" class="footer-link">Blog</a></li>
           </ul>
@@ -384,9 +305,9 @@ Mirpur's geographic location in the hills of Azad Jammu & Kashmir exposes it to 
         <div>
           <h4 class="footer-col-title">Worldwide Coverage</h4>
           <div class="footer-desc" style="font-size: 13px;">
-            Weather forecasts for cities in Pakistan and around the world.
+            From reservoir towns to mountain capitals, each page keeps its own local notes.
           </div>
-</div>
+        </div>
       </div>
 
       <div class="footer-bottom">

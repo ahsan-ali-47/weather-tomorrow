@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" href="/images/logo.png">
   <link rel="apple-touch-icon" href="/images/logo.png">
-  <title>Malakand Weather Today &amp; 10-Day Forecast — Weather Tomorrow</title>
-  <meta name="description" content="Live Malakand weather forecast today, hourly temperature updates, rain in millimetres, humidity, and 10-day meteorological outlook from MET Norway.">
+  <title>Malakand Weather &amp; 7-Day Forecast — Weather Tomorrow</title>
+  <meta name="description" content="Malakand weather today and tomorrow for the Malakand Pass road, with rain, humidity, wind and a 7-day MET Norway outlook for this KP hill district.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.weathertomorrow.website/pakistan/malakand">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Malakand Weather Today &amp; 10-Day Forecast — Weather Tomorrow">
-  <meta property="og:description" content="Live Malakand (Pakistan) weather updates, real-time hourly forecasts, and 10-day projections powered by MET Norway.">
+  <meta property="og:title" content="Malakand Weather &amp; 7-Day Forecast — Weather Tomorrow">
+  <meta property="og:description" content="Malakand weather today and tomorrow for the Malakand Pass road, with rain, humidity, wind and a 7-day MET Norway outlook for this KP hill district.">
   <meta property="og:url" content="https://www.weathertomorrow.website/pakistan/malakand">
   <meta property="og:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Malakand Weather — Weather Tomorrow">
-  <meta name="twitter:description" content="Real-time Malakand weather forecast, hourly breakdown, and 10-day outlook.">
+  <meta name="twitter:title" content="Malakand Weather &amp; 7-Day Forecast — Weather Tomorrow">
+  <meta name="twitter:description" content="Malakand weather today and tomorrow for the Malakand Pass road, with rain, humidity, wind and a 7-day MET Norway outlook for this KP hill district.">
   <meta name="twitter:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <script>try{var __wt=localStorage.getItem('wt-theme');if(__wt==='dark'||__wt==='light')document.documentElement.setAttribute('data-theme',__wt);}catch(e){}</script>
@@ -47,8 +47,52 @@
           {
             "@type": "ListItem",
             "position": 3,
+            "name": "Pakistan",
+            "item": "https://www.weathertomorrow.website/pakistan"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
             "name": "Malakand",
             "item": "https://www.weathertomorrow.website/pakistan/malakand"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.weathertomorrow.website/pakistan/malakand#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does the Malakand Pass feel colder than Batkhela town?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It often can, because the road climbs into the hills where the breeze is stronger, so travellers should carry a layer even on a warm day in town."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When does Malakand usually get its heaviest rain?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The summer monsoon brings the heaviest bursts, while winter and spring systems bring cooler, steadier rain that can cloud the hills for a day or more."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is frost common in Malakand in winter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Frost can form on clear, calm winter nights in sheltered low spots, although sunny afternoons usually feel much milder than the early morning."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How far ahead should I trust the Malakand outlook?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The first few day cards are the clearest guide for a pass journey, and later cards are better used as a trend for warming, cooling or rain."
+            }
           }
         ]
       }
@@ -61,6 +105,22 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Weather Tomorrow">
   <script src="/pwa.js" defer></script>
+  <style>
+    .wt-skeleton{position:relative;overflow:hidden;background:var(--border-color);border-radius:8px;color:transparent!important}
+    .wt-skeleton::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);animation:wt-shimmer 1.4s infinite}
+    @keyframes wt-shimmer{100%{transform:translateX(100%)}}
+    .wt-skeleton-line{display:block;height:14px;margin:8px 0}
+    .wt-skeleton-temp{display:block;width:150px;max-width:70%;height:52px;margin:6px 0}
+    .wt-skeleton-icon{display:block;width:72px;height:72px;border-radius:50%}
+    .metric-item .wt-skeleton-line{width:64px}
+    .wt-skeleton-gauge{flex:0 0 auto;width:132px;height:132px;border-radius:50%}
+    .wt-skeleton-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+    .wt-skeleton-pill{width:128px;height:38px;border-radius:99px}
+    .wt-skeleton-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-top:16px}
+    .wt-skeleton-card{min-height:118px;border:1px solid var(--border-color);border-radius:12px;padding:16px;background:var(--card-bg)}
+    @media (prefers-reduced-motion:reduce){.wt-skeleton::after{animation:none}}
+    .seo-prose a{color:var(--accent-blue,#2563EB);text-decoration:underline;text-underline-offset:2px}
+  </style>
 </head>
 <body>
 
@@ -77,7 +137,6 @@
       <nav class="main-nav" aria-label="Main Navigation">
         <a href="/index" class="nav-link">Home</a>
         <a href="/forecast-10day" class="nav-link">10-Day</a>
-        <a href="/hourly" class="nav-link">Hourly</a>
         <a href="/aqi" class="nav-link">AQI/Smog</a>
         <a href="/about" class="nav-link">About</a>
         <a href="/blog" class="nav-link">Blog</a>
@@ -102,7 +161,6 @@
     <div id="mobileDrawer" class="mobile-drawer" role="menu">
       <a href="/index" class="mobile-nav-link">Home</a>
       <a href="/forecast-10day" class="mobile-nav-link">10-Day</a>
-      <a href="/hourly" class="mobile-nav-link">Hourly</a>
       <a href="/aqi" class="mobile-nav-link">AQI/Smog</a>
       <a href="/about" class="mobile-nav-link">About</a>
       <a href="/blog" class="mobile-nav-link">Blog</a>
@@ -115,8 +173,8 @@
   <section class="page-banner">
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
-      <h1 class="banner-title">Weather Malakand</h1>
-      <p class="banner-subtitle">Check the weather Malakand today — live temperature and 7-day outlook for Malakand, Khyber Pakhtunkhwa, Pakistan. See rain in Malakand, humidity, wind speed and air quality, powered by MET Norway.</p>
+      <h1 class="banner-title">Malakand Weather Tomorrow</h1>
+      <p class="banner-subtitle">Hills around the Malakand Pass shape the day here, so a calm start in Batkhela can still turn breezy on the road. Check today's temperature and wind, then read the seven-day cards before travelling.</p>
       <p class="banner-subtitle">Malakand • Khyber Pakhtunkhwa, Pakistan • Elevation: 789 m</p>
 
       <div class="banner-search-wrap">
@@ -133,239 +191,85 @@
   </section>
 
   <main class="container" style="margin-top: 30px; margin-bottom: 50px;">
-    <!-- Main Live Weather Card -->
-    <div id="weatherCardContainer">
-      <div class="weather-hero-card">
+    <nav aria-label="Breadcrumb" style="margin-bottom: 16px; font-size: 13px; color: var(--text-muted);"><a href="/index" style="color: var(--text-muted);">Home</a> &rsaquo; <a href="/countries" style="color: var(--text-muted);">Countries</a> &rsaquo; <a href="/pakistan" style="color: var(--text-muted);">Pakistan</a> &rsaquo; <span aria-current="page">Malakand</span></nav>
+    <!-- Main Weather Card -->
+    <section id="weatherCardContainer" role="status" aria-label="Bringing in the Malakand forecast for the pass road…">
+      <article class="weather-hero-card">
         <div class="card-head">
           <div class="city-title-group">
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Malakand, Pakistan</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
+          <div class="updated-time">Bringing in the Malakand forecast for the pass road…</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
-            <div class="weather-icon-large">
-              <svg viewBox="0 0 64 64" fill="none" class="w-icon"><circle cx="32" cy="32" r="16" fill="#FBBF24" /></svg>
-            </div>
+            <div class="weather-icon-large"><span class="wt-skeleton wt-skeleton-icon" aria-hidden="true"></span></div>
             <div class="temp-badge">
-              <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching live data...</span>
-              <span class="feels-label">Feels like --°C</span>
+              <span class="temp-big wt-skeleton wt-skeleton-temp" aria-hidden="true"></span>
+              <span class="cond-label">Reading conditions near the Malakand hills…</span>
+              <span class="feels-label wt-skeleton wt-skeleton-line" aria-hidden="true"></span>
             </div>
           </div>
-          <div class="metrics-grid">
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val">--%</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val">-- km/h</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val">--</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val">-- hPa</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val">-- km</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F59E0B" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></span><span class="metric-label">UV Index</span><span class="metric-val">--</span></div>
-          </div>
+          <div class="metrics-grid"><div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"></path></svg></span><span class="metric-label">Feels like</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div><div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div><div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div></div>
         </div>
-      </div>
-    </div>
+      </article>
+    </section>
 
-    <!-- 7-Day & 10-Day Projections Container -->
-    <div id="forecastContainer" style="margin-top: 24px;"></div>
-
-    <!-- Air Quality / Smog Block -->
-    <div id="aqiContainer" style="margin-top: 24px;"></div>
-
-    <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Live Weather Radar for Malakand">
-      <div class="radar-card-header">
-        <div style="display: flex; align-items: center; gap: 10px;">
-          <span class="live-pulse-dot" aria-hidden="true"></span>
-          <div>
-            <h3 style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Live Doppler Weather Radar — Malakand</h3>
-            <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Continuous satellite telemetry, precipitation reflectivity &amp; storm tracking</p>
-          </div>
-        </div>
-        <div class="radar-layer-pills" role="tablist">
-          <span class="radar-pill active" role="tab">Radar</span>
-          <span class="radar-pill" role="tab">Satellite</span>
-          <span class="radar-pill" role="tab">Precipitation</span>
-          <span class="radar-pill" role="tab">Wind Flow</span>
-        </div>
-      </div>
-
-      <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for Malakand" width="1200" height="340" loading="lazy">
-        <div class="radar-badge-active">
-          <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
-          <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
-        </div>
-        <div class="radar-scale-bar">
-          <span style="color: #94A3B8;">Precipitation Intensity:</span>
-          <div class="scale-grad"></div>
-          <span style="font-weight: 700; color: #EF4444;">Severe</span>
-        </div>
-      </div>
-
-      <div class="radar-card-footer">
-        <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Continuous real-time sweep • Live MET Norway location telemetry
-        </span>
-        <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
-          Explore Worldwide Radar Stations &rarr;
-        </a>
+    <!-- 7-Day Forecast Container -->
+    <section id="forecastContainer" style="margin-top: 24px;" role="status" aria-label="Loading the Malakand seven-day cards…">
+      <div class="forecast-strip-section">
+        <div class="strip-header"><span class="strip-title">Loading the Malakand seven-day cards…</span></div>
+        <div class="wt-skeleton-grid" style="margin-top:0"><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div></div>
       </div>
     </section>
+
+    <!-- Air Quality / Smog Block -->
+    <section id="aqiContainer" style="margin-top: 24px;" role="status" aria-label="Checking the air reading for Malakand district…"><div style="background: var(--card-bg); border-radius: var(--card-radius); padding: 24px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><p style="margin:0;color:var(--text-muted);font-weight:600;">Checking the air reading for Malakand district…</p><div style="display:flex;align-items:center;gap:20px;padding:8px 0 4px"><span class="wt-skeleton wt-skeleton-gauge" aria-hidden="true"></span><span style="flex:1;min-width:140px"><span class="wt-skeleton wt-skeleton-line" aria-hidden="true"></span><span class="wt-skeleton wt-skeleton-line" style="width:65%" aria-hidden="true"></span></span></div><div class="wt-skeleton-pills" aria-hidden="true"><span class="wt-skeleton wt-skeleton-pill"></span><span class="wt-skeleton wt-skeleton-pill"></span><span class="wt-skeleton wt-skeleton-pill"></span></div></div></section>
+
   
 
-    <!-- Comprehensive Real SEO Article Specific to This World City -->
     <article class="seo-section" style="margin-top: 40px;">
-      <h2 class="seo-title">Malakand Weather, Climate &amp; Meteorological Overview</h2>
-      <div class="seo-prose">
-        <p>
-          Welcome to the authoritative weather intelligence report for <strong>Malakand</strong>, located in Khyber Pakhtunkhwa, Pakistan (Coordinates: 34.5730°N, 71.9319°E; approximate elevation: 789 m). Weather Tomorrow streams continuous high-resolution numerical forecasts computed by the Norwegian Meteorological Institute (MET Norway), ensuring that residents, travelers, and meteorologists receive verifiable data free from estimation bias.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Atmospheric &amp; Seasonal Patterns in Malakand</h3>
-        <p>
-          Malakand sits in hilly country at the Malakand Pass, the gateway between the Peshawar valley and Swat, in Khyber Pakhtunkhwa. The surrounding hills and the pass itself steer local winds, cloud, and temperature through the year.
-        </p>
-        <p>
-          During the summer months, convective activity and solar elevation contribute to seasonal peak temperatures, while winter periods bring cooler polar or maritime air masses. Precipitation models indicate that seasonal transitions frequently induce rapid shifts in dew point and relative humidity.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Hourly Breakdown &amp; 10-Day Extended Projections</h3>
-        <p>
-          To plan daily outdoor schedules, travel, or logistics in Malakand, consult the hourly page, linked from the top menu. Temperatures undergo characteristic diurnal cycles, cooling significantly between midnight and dawn before climbing after sunrise. The 10-day forecast extends your planning horizon with ensemble forecasts tracking barometric frontal transitions.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Malakand Weather Tomorrow</h3>
-        <p>
-          For malakand weather tomorrow, this page shows tomorrow's forecast for Malakand as soon as the latest MET Norway model run is available. The 10-day page includes tomorrow's expected high and low temperatures, rain in millimetres, humidity, and wind, so you can plan the next day without guessing. The forecast is recalculated every hour from fresh model data, which means the numbers you see for tomorrow stay current as the day approaches.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Malakand Weather 10 Days — Extended Forecast</h3>
-        <p>
-          The malakand weather 10 days outlook on the 10-day page covers ten full days for Malakand, with a daily high and low temperature, expected rain in millimetres, average humidity, and the weather symbol for each day. The first three to five days carry the highest confidence, while days six to ten come from ensemble model runs that are refreshed hourly. A summary at the top of the 10-day view shows the period's maximum temperature, minimum temperature, average humidity, and total rain, so the whole stretch is visible at a glance.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Malakand Weather Hourly</h3>
-        <p>
-          The hourly page lists temperature, humidity, wind speed, and precipitation hour by hour for Malakand, together with a temperature curve that shows how the day rises and falls. This is the view to use before stepping out, because it shows the exact hours when rain is expected and when temperatures peak or drop. The hourly data comes from the same MET Norway model as the daily forecast, so the two views always agree with each other.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Malakand Weather Rain</h3>
-        <p>
-          For malakand weather rain, the forecast on this page reports rain as millimetres of expected precipitation rather than a percentage, because that is what the MET Norway model actually produces. The 7-day strip and the 10-day forecast both show the rain amount for each day, and the hourly page shows when during the day the rain is expected. A day with a small millimetre value means light rain, while a larger value means steadier or heavier rain.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Malakand Weather 30 Days</h3>
-        <p>
-          For malakand weather 30 days, the 10-day page provides a detailed 10-day forecast for Malakand, which is the reliable range of the MET Norway model. Forecasts beyond ten days lose accuracy quickly because small changes in the atmosphere grow into large differences, so no honest source can promise exact daily temperatures a month ahead. The practical way to plan further out is to follow the 10-day outlook as it rolls forward each day, since every new model run extends the reliable window by another day.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Malakand weather today — Current Conditions</h3>
-        <p>
-          For malakand weather today, the current conditions card at the top of this page shows the live temperature for Malakand, what it feels like, humidity, wind speed and direction, atmospheric pressure, and visibility. The card also shows the current weather symbol, so the present conditions are clear in one glance without reading a table. Below the card, four tiles summarise feels-like temperature, humidity, wind, and the UV index, and the line underneath gives the day's high and low. Every value comes from the MET Norway model for the exact coordinates of Malakand, and the card refreshes whenever the page loads with the newest model run.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Tomorrow Weather Malakand</h3>
-        <p>
-          For tomorrow weather malakand, the 7-day strip on this page includes tomorrow's expected high and low temperatures, rain in millimetres, humidity, and wind. The full 10-day forecast is on the 10-day page, linked from the top menu. The forecast is recalculated every hour from fresh MET Norway model data, so tomorrow's numbers stay current as the day approaches.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Malakand Weather</h3>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Malakand weather today?</p>
-          <p>This page shows the live forecast for Malakand, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather in malakand?</p>
-          <p>This page shows the live forecast for Malakand, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Malakand weather forecast?</p>
-          <p>This page shows the live forecast for Malakand, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather today malakand?</p>
-          <p>This page shows the live forecast for Malakand, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Malakand weather tomorrow?</p>
-          <p>Tomorrow's forecast for Malakand is in the 7-day strip on this page, with the expected high and low, rain in millimetres, humidity, and wind. The full 10-day forecast is on the 10-day page, linked from the top menu. It updates every hour from the latest MET Norway model run.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Malakand weather hourly?</p>
-          <p>The hourly page lists temperature, humidity, wind, and precipitation hour by hour for Malakand, with a temperature curve showing how the day rises and falls.</p>
-        </div>
-
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Malakand weather 10 days?</p>
-          <p>The 10-day page shows a full 10-day forecast for Malakand, with daily highs and lows, rain in millimetres, average humidity, and a period summary.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Malakand weather rain?</p>
-          <p>Rain for Malakand is shown in millimetres on the 7-day strip, the 10-day forecast, and the hourly breakdown.</p>
-        </div>
-
-        <!-- Internal Links to Other Major World Cities -->
-        <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-color);">
-          <h4 style="font-size: 16px; font-weight: 700; margin-bottom: 12px;">Explore Other Major World Cities</h4>
-          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-            
-              <a href="/united-kingdom/london" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> London (United Kingdom)
-              </a>
-              <a href="/pakistan/karachi" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Karachi (Pakistan)
-              </a>
-            
-              <a href="/usa/new-york" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> New York (United States)
-              </a>
-            
-              <a href="/japan/tokyo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Tokyo (Japan)
-              </a>
-            
-              <a href="/france/paris" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Paris (France)
-              </a>
-            
-              <a href="/united-arab-emirates/dubai" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Dubai (United Arab Emirates)
-              </a>
-            
-              <a href="/australia/sydney" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Sydney (Australia)
-              </a>
-            
-              <a href="/canada/toronto" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Toronto (Canada)
-              </a>
-            
-              <a href="/germany/berlin" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Berlin (Germany)
-              </a>
-            
-              <a href="/italy/rome" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Rome (Italy)
-              </a>
-            
-              <a href="/singapore/singapore" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Singapore (Singapore)
-              </a>
-            
-              <a href="/turkey/istanbul" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Istanbul (Turkey)
-              </a>
-            
-              <a href="/saudi-arabia/riyadh" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Riyadh (Saudi Arabia)
-              </a>
-            
-              <a href="/egypt/cairo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Cairo (Egypt)
-              </a>
-            
-              <a href="/spain/madrid" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Madrid (Spain)
-              </a>
-            
-          </div>
-        </div>
-      </div>
+      <h2 class="seo-title">Tomorrow's Weather in Malakand and on the Pass Road</h2>
+      <section class="seo-prose">
+        <p>Malakand is a hill district in Khyber Pakhtunkhwa, and the Malakand Pass is the road most travellers know it by. The pass links the Peshawar valley side with <a href="/pakistan/swat">Swat</a>, while the Swat River runs through the wider area below the hills. Batkhela is the main town for daily business, and Dargai serves many villages on the valley side, so one district forecast has to cover both slopes and flatter ground.</p>
+        <p>That mix of height and valley is why Malakand weather tomorrow deserves a proper look before a journey. A clear morning can still bring a fresher breeze on the higher road, and cloud can sit on the hills while the town below stays dry. The figures on this page come from <a href="https://www.met.no/" rel="noopener">MET Norway</a> model output for the district, and the day cards above show how the coming week is expected to unfold.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Summer Heat Between the Hills</h3>
+        <p>Summer in Malakand is hot, even though the hills take some edge off the worst of the plains heat. Afternoons in Batkhela and other low spots can feel heavy before the monsoon arrives, especially when the air is still and dust hangs over the road. Shade, water and a slower pace at midday make a real difference for anyone working outdoors or waiting for transport.</p>
+        <p>Evenings usually bring relief, and a breeze through the pass can cool things faster than in the open valley around <a href="/pakistan/mardan">Mardan</a>. Still, a warm night can follow a very hot day, so the overnight low on the day card is worth checking in June and July. Travellers heading further into the hills should also compare conditions beyond the pass, because the next valley can be noticeably cooler.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Rain: Monsoon Showers and Winter Systems</h3>
+        <p>Most of Malakand's rain arrives with the summer monsoon and with winter and spring weather systems crossing Khyber Pakhtunkhwa. Monsoon rain can fall in heavy bursts, filling roadside drains quickly and making the pass road slippery where loose gravel washes across it. A small rain figure in millimetres suggests light showers, while a larger figure points to steadier rain that can slow a journey.</p>
+        <p>Winter and spring rain tends to be cooler and more drawn out, and it can settle cloud over the hills for a full day. After heavy rain, drivers should allow extra time and watch for stones or mud on bends, particularly on smaller village roads. Checking the rain amount for tomorrow, rather than only the weather symbol, helps decide whether the trip can wait a day.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Winter Cold, Frost and Clear Mornings</h3>
+        <p>Winter days in Malakand are often mild in the sun, but nights turn cold, and frost can form in sheltered spots away from the main road. Early starts may mean a chilly wait at a bus stop, followed by a pleasant afternoon once the sun reaches the valley floor. This swing is normal for hill country, so layers work better than one heavy coat worn all day.</p>
+        <p>Fog is less of a daily problem here than on the Punjab plains, although mist can gather near the river and in low ground after rain. When a winter system arrives, cloud and rain can drop the daytime temperature sharply for two or three days. People travelling towards <a href="/pakistan/peshawar">Peshawar</a> should expect the valley floor to feel different again once they leave the hills behind.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">What to Wear in Malakand</h3>
+        <p>In summer, light loose clothing, a cap and comfortable shoes suit Batkhela's bazaars and short walks, with water carried for any time spent in the sun. A light layer is still useful for an evening journey over the pass, when moving air can feel cool after a hot day. During the monsoon, a compact rain jacket and shoes with grip are worth more than an umbrella on a windy road.</p>
+        <p>From late autumn to early spring, keep a warm jacket for mornings and evenings, even if the afternoon looks bright. Gloves and a warm cap help on a motorcycle, where the wind strips heat quickly on the higher road. Checking the feels-like value on the card above gives a fairer guide than the temperature alone.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Reading Today's Card and the Seven-Day Outlook</h3>
+        <p>The card at the top of this page gathers today's temperature, feels-like temperature, humidity and wind for Malakand, and the air quality block below the seven-day cards adds a separate reading. Inside the seven-day cards you will find highs, lows, rain in millimetres and a symbol for each day. The first few days are the most useful for planning a trip over the pass, while later cards show the general trend.</p>
+        <p>This page itself covers seven days, so plan the week from these cards; the menu's 10-day page covers featured cities only. If rain is expected tomorrow, look at the amount as well as the symbol, and check again in the evening because hill weather can shift. For severe weather, follow official warnings alongside these model figures.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Best Time to Travel Through Malakand</h3>
+        <p>Spring and autumn usually give the most comfortable travelling weather in Malakand, with warm days, cool nights and less of the summer glare. October often brings clear views from the pass, while March and April can still see passing rain between bright spells. Either season suits a road journey better than the peak heat of June or the heaviest monsoon weeks.</p>
+        <p>Winter travel is fine on most days, provided you dress for cold mornings and keep an eye on rain systems. Summer journeys are best started early, before the road and the towns heat up. Whatever the season, a quick look at tomorrow's card the night before saves surprises on the pass.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Malakand Weather Questions, Answered</h3>
+        <article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">Does the Malakand Pass feel colder than Batkhela town?</h4>
+          <p>It often can, because the road climbs into the hills where the breeze is stronger, so travellers should carry a layer even on a warm day in town.</p>
+        </article>
+        <article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">When does Malakand usually get its heaviest rain?</h4>
+          <p>The summer monsoon brings the heaviest bursts, while winter and spring systems bring cooler, steadier rain that can cloud the hills for a day or more.</p>
+        </article>
+        <article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">Is frost common in Malakand in winter?</h4>
+          <p>Frost can form on clear, calm winter nights in sheltered low spots, although sunny afternoons usually feel much milder than the early morning.</p>
+        </article>
+        <article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">How far ahead should I trust the Malakand outlook?</h4>
+          <p>The first few day cards are the clearest guide for a pass journey, and later cards are better used as a trend for warming, cooling or rain.</p>
+        </article>
+      </section>
     </article>
   </main>
 
@@ -376,7 +280,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">
-            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
+            Malakand forecasts for the pass road, Batkhela and the Swat River side of Khyber Pakhtunkhwa.
           </p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
@@ -391,7 +295,6 @@
           <ul class="footer-links">
             <li><a href="/index" class="footer-link">Home</a></li>
             <li><a href="/forecast-10day" class="footer-link">10-Day Forecast</a></li>
-            <li><a href="/hourly" class="footer-link">Hourly Forecast</a></li>
             <li><a href="/aqi" class="footer-link">AQI &amp; Smog</a></li>
             <li><a href="/blog" class="footer-link">Blog</a></li>
           </ul>
