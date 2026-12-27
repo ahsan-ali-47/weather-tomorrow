@@ -5,62 +5,121 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" href="/images/logo.png">
   <link rel="apple-touch-icon" href="/images/logo.png">
-  <title>Alexandria Weather &amp; 10-Day Forecast — Weather Tomorrow</title>
-  <meta name="description" content="Live Alexandria weather forecast today, hourly temperature updates, rain in millimetres, humidity, and 10-day meteorological outlook from MET Norway.">
+  <title>Alexandria Weather Tomorrow: Sea Rain &amp; the Week Ahead</title>
+  <meta name="description" content="Alexandria by Egypt's Mediterranean coast: today's wind and humidity, tomorrow's high, low and rain, among seven days of daily cards to compare.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.weathertomorrow.website/egypt/alexandria">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Alexandria Weather Today &amp; 10-Day Forecast — Weather Tomorrow">
-  <meta property="og:description" content="Live Alexandria (Egypt) weather updates, real-time hourly forecasts, and 10-day projections powered by MET Norway.">
+  <meta property="og:title" content="Alexandria Weather Tomorrow: Sea Rain &amp; the Week Ahead">
+  <meta property="og:description" content="Alexandria by Egypt's Mediterranean coast: today's wind and humidity, tomorrow's high, low and rain, among seven days of daily cards to compare.">
   <meta property="og:url" content="https://www.weathertomorrow.website/egypt/alexandria">
   <meta property="og:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Alexandria Weather — Weather Tomorrow">
-  <meta name="twitter:description" content="Real-time Alexandria weather forecast, hourly breakdown, and 10-day outlook.">
+  <meta name="twitter:title" content="Alexandria Weather Tomorrow: Sea Rain &amp; the Week Ahead">
+  <meta name="twitter:description" content="Alexandria by Egypt's Mediterranean coast: today's wind and humidity, tomorrow's high, low and rain, among seven days of daily cards to compare.">
   <meta name="twitter:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <script>try{var __wt=localStorage.getItem('wt-theme');if(__wt==='dark'||__wt==='light')document.documentElement.setAttribute('data-theme',__wt);}catch(e){}</script>
   <link rel="stylesheet" href="/css/styles.css?v=blog2">
-
-    <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.weathertomorrow.website/egypt/alexandria#breadcrumb",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.weathertomorrow.website/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Countries",
-            "item": "https://www.weathertomorrow.website/countries"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Alexandria",
-            "item": "https://www.weathertomorrow.website/egypt/alexandria"
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.weathertomorrow.website/egypt/alexandria#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.weathertomorrow.website/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Countries",
+          "item": "https://www.weathertomorrow.website/countries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Egypt",
+          "item": "https://www.weathertomorrow.website/egypt"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Alexandria",
+          "item": "https://www.weathertomorrow.website/egypt/alexandria"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.weathertomorrow.website/egypt/alexandria#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is Alexandria cooler than Cairo in summer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Mediterranean sea breeze moves cooler air into the city through the afternoon, softening the heat, although humidity makes the air feel heavier."
           }
-        ]
-      }
-    ]
-  }
-  </script>
+        },
+        {
+          "@type": "Question",
+          "name": "When is the best time to visit Alexandria?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Spring and autumn are usually the most comfortable, with warm days, cooler evenings and less humidity than summer, while winter brings the rainy season."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does Alexandria winter feel chilly if temperatures are mild?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Damp air, coastal wind and homes built for heat make rainy winter days feel colder than the temperature alone suggests, especially along the Corniche."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Alexandria get much rain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Alexandria is among Egypt's wetter cities, with winter Mediterranean systems bringing rain that can flood low streets, while summer is almost entirely dry."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
   <link rel="manifest" href="/manifest.webmanifest">
   <meta name="theme-color" content="#38BDF8">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Weather Tomorrow">
   <script src="/pwa.js" defer></script>
+  <style>
+    .wt-skeleton{position:relative;overflow:hidden;background:var(--border-color);border-radius:8px;color:transparent!important}
+    .wt-skeleton::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);animation:wt-shimmer 1.4s infinite}
+    @keyframes wt-shimmer{100%{transform:translateX(100%)}}
+    .wt-skeleton-line{display:block;height:14px;margin:8px 0}
+    .wt-skeleton-temp{display:block;width:150px;max-width:70%;height:52px;margin:6px 0}
+    .wt-skeleton-icon{display:block;width:72px;height:72px;border-radius:50%}
+    .metric-item .wt-skeleton-line{width:64px}
+    .wt-skeleton-gauge{flex:0 0 auto;width:132px;height:132px;border-radius:50%}
+    .wt-skeleton-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+    .wt-skeleton-pill{width:128px;height:38px;border-radius:99px}
+    .wt-skeleton-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-top:16px}
+    .wt-skeleton-card{min-height:118px;border:1px solid var(--border-color);border-radius:12px;padding:16px;background:var(--card-bg)}
+    @media (prefers-reduced-motion:reduce){.wt-skeleton::after{animation:none}}
+    .seo-prose a{color:var(--accent-blue,#2563EB);text-decoration:underline;text-underline-offset:2px}
+  </style>
 </head>
 <body>
 
@@ -77,7 +136,6 @@
       <nav class="main-nav" aria-label="Main Navigation">
         <a href="/index" class="nav-link">Home</a>
         <a href="/forecast-10day" class="nav-link">10-Day</a>
-        <a href="/hourly" class="nav-link">Hourly</a>
         <a href="/aqi" class="nav-link">AQI/Smog</a>
         <a href="/about" class="nav-link">About</a>
         <a href="/blog" class="nav-link">Blog</a>
@@ -102,7 +160,6 @@
     <div id="mobileDrawer" class="mobile-drawer" role="menu">
       <a href="/index" class="mobile-nav-link">Home</a>
       <a href="/forecast-10day" class="mobile-nav-link">10-Day</a>
-      <a href="/hourly" class="mobile-nav-link">Hourly</a>
       <a href="/aqi" class="mobile-nav-link">AQI/Smog</a>
       <a href="/about" class="mobile-nav-link">About</a>
       <a href="/blog" class="mobile-nav-link">Blog</a>
@@ -115,9 +172,9 @@
   <section class="page-banner">
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
-      <h1 class="banner-title">Weather Alexandria</h1>
-      <p class="banner-subtitle">Check the weather Alexandria today — live temperature and 7-day outlook for Alexandria, Egypt. See rain in Alexandria, humidity and wind speed, powered by MET Norway.</p>
-      <p class="banner-subtitle">Alexandria • Egypt • Elevation: 5 m</p>
+      <h1 class="banner-title">Alexandria Weather Tomorrow</h1>
+      <p class="banner-subtitle">Alexandria's sea breeze softens Egypt's heat, while winter brings the rain the rest of the country rarely sees. Winter storms off the Mediterranean can flood the Corniche and close the harbour.</p>
+      <p class="banner-subtitle">Alexandria • Mediterranean Coast, Egypt • Elevation: 5 m</p>
 
       <div class="banner-search-wrap">
         <div class="search-container" style="max-width: 520px; width: 100%; margin-bottom: 0;">
@@ -133,246 +190,83 @@
   </section>
 
   <main class="container" style="margin-top: 30px; margin-bottom: 50px;">
-    <!-- Main Live Weather Card -->
-    <div id="weatherCardContainer">
-      <div class="weather-hero-card">
+    <nav aria-label="Breadcrumb" style="margin-bottom: 16px; font-size: 13px; color: var(--text-muted);"><a href="/index" style="color: var(--text-muted);">Home</a> &rsaquo; <a href="/countries" style="color: var(--text-muted);">Countries</a> &rsaquo; <a href="/egypt" style="color: var(--text-muted);">Egypt</a> &rsaquo; <span aria-current="page">Alexandria</span></nav>
+    <!-- Main Weather Card -->
+    <section id="weatherCardContainer" role="status" aria-label="Bringing in the Alexandria forecast for the Corniche…">
+      <article class="weather-hero-card">
         <div class="card-head">
           <div class="city-title-group">
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Alexandria, Egypt</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
+          <div class="updated-time">Bringing in the Alexandria forecast for the Corniche…</div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
-            <div class="weather-icon-large">
-              <svg viewBox="0 0 64 64" fill="none" class="w-icon"><circle cx="32" cy="32" r="16" fill="#FBBF24" /></svg>
-            </div>
+            <div class="weather-icon-large"><span class="wt-skeleton wt-skeleton-icon" aria-hidden="true"></span></div>
             <div class="temp-badge">
-              <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching live data...</span>
-              <span class="feels-label">Feels like --°C</span>
+              <span class="temp-big wt-skeleton wt-skeleton-temp" aria-hidden="true"></span>
+              <span class="cond-label">Reading conditions near the harbour…</span>
+              <span class="feels-label wt-skeleton wt-skeleton-line" aria-hidden="true"></span>
             </div>
           </div>
-          <div class="metrics-grid">
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val">--%</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val">-- km/h</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val">--</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val">-- hPa</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val">-- km</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F59E0B" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></span><span class="metric-label">UV Index</span><span class="metric-val">--</span></div>
-          </div>
+          <div class="metrics-grid"><div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"></path></svg></span><span class="metric-label">Feels like</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div><div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div><div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div></div>
         </div>
-      </div>
-    </div>
+      </article>
+    </section>
 
-    <!-- 7-Day & 10-Day Projections Container -->
-    <div id="forecastContainer" style="margin-top: 24px;"></div>
-
-    <!-- Air Quality / Smog Block -->
-    <div id="aqiContainer" style="margin-top: 24px;"></div>
-
-    <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Live Weather Radar for Alexandria">
-      <div class="radar-card-header">
-        <div style="display: flex; align-items: center; gap: 10px;">
-          <span class="live-pulse-dot" aria-hidden="true"></span>
-          <div>
-            <h3 style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Live Doppler Weather Radar — Alexandria</h3>
-            <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Continuous satellite telemetry, precipitation reflectivity &amp; storm tracking</p>
-          </div>
-        </div>
-        <div class="radar-layer-pills" role="tablist">
-          <span class="radar-pill active" role="tab">Radar</span>
-          <span class="radar-pill" role="tab">Satellite</span>
-          <span class="radar-pill" role="tab">Precipitation</span>
-          <span class="radar-pill" role="tab">Wind Flow</span>
-        </div>
-      </div>
-
-      <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for Alexandria" width="1200" height="340" loading="lazy">
-        <div class="radar-badge-active">
-          <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
-          <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
-        </div>
-        <div class="radar-scale-bar">
-          <span style="color: #94A3B8;">Precipitation Intensity:</span>
-          <div class="scale-grad"></div>
-          <span style="font-weight: 700; color: #EF4444;">Severe</span>
-        </div>
-      </div>
-
-      <div class="radar-card-footer">
-        <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Continuous real-time sweep • Live MET Norway location telemetry
-        </span>
-        <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
-          Explore Worldwide Radar Stations &rarr;
-        </a>
+    <!-- 7-Day Forecast Container -->
+    <section id="forecastContainer" style="margin-top: 24px;" role="status" aria-label="Loading the Alexandria seven-day cards…">
+      <div class="forecast-strip-section">
+        <div class="strip-header"><span class="strip-title">Loading the Alexandria seven-day cards…</span></div>
+        <div class="wt-skeleton-grid" style="margin-top:0"><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div></div>
       </div>
     </section>
-  
+
+    <!-- Air Quality / Smog Block -->
+    <section id="aqiContainer" style="margin-top: 24px;" role="status" aria-label="Checking the air reading for Alexandria…"><div style="background: var(--card-bg); border-radius: var(--card-radius); padding: 24px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><p style="margin:0;color:var(--text-muted);font-weight:600;">Checking the air reading for Alexandria…</p><div style="display:flex;align-items:center;gap:20px;padding:8px 0 4px"><span class="wt-skeleton wt-skeleton-gauge" aria-hidden="true"></span><span style="flex:1;min-width:140px"><span class="wt-skeleton wt-skeleton-line" aria-hidden="true"></span><span class="wt-skeleton wt-skeleton-line" style="width:65%" aria-hidden="true"></span></span></div><div class="wt-skeleton-pills" aria-hidden="true"><span class="wt-skeleton wt-skeleton-pill"></span><span class="wt-skeleton wt-skeleton-pill"></span><span class="wt-skeleton wt-skeleton-pill"></span></div></div></section>
 
     <article class="seo-section" style="margin-top: 40px;">
-      <h2 class="seo-title">Alexandria Weather, Climate &amp; Meteorological Overview</h2>
-      <div class="seo-prose">
-        <p>
-          Welcome to the authoritative weather intelligence report for <strong>Alexandria</strong>, located in Alexandria, Egypt (Coordinates: 31.2001°N, 29.9187°E; approximate elevation: 5 m). Alexandria stands on the Mediterranean coast of Egypt, at the western edge of the Nile Delta, on a narrow strip of land between the sea and Lake Mariout. It is the country's second-largest city and its main port, founded by Alexander the Great, with the Eastern Harbour, the long Corniche, the Qaitbey Citadel on the site of the ancient lighthouse, and the modern Bibliotheca Alexandrina. Its coastal position gives it a Mediterranean climate that is milder and wetter than the desert interior, with sea breezes that soften the summer heat. Weather Tomorrow streams continuous high-resolution numerical forecasts computed by the Norwegian Meteorological Institute (MET Norway), ensuring that residents, travelers, and meteorologists receive verifiable data free from estimation bias.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Atmospheric &amp; Seasonal Patterns in Alexandria</h3>
-        <p>
-          Alexandria sits where the Mediterranean meets the desert, and the sea sets the rhythm of its weather. Sea breezes blow in from the north-west for much of the year, keeping summer days cooler than Cairo and the interior, while the city's humidity stays high because the air has travelled over warm water. In winter, low-pressure systems crossing the Mediterranean bring wind and rain, and the city's low, flat site means storms can push waves over the Corniche. In spring, the khamsin wind from the desert can bring sudden heat and dust for a few days at a time, before the sea breeze returns and clears the air.
-        </p>
-        <p>
-          Winter, from December to February, is mild and wet, with cool days, frequent cloud, and most of the year's rain arriving in storms from the sea. Spring brings warming days and the khamsin, with dust and heat alternating with fresh sea air, and the city turns green after the winter rain. Summer, from June to September, is hot and humid, with bright sun, warm nights, and the sea breeze offering relief along the Corniche, and rain is almost unknown. Autumn stays warm well into October, with the sea still warm and the first winter storms arriving as the air cools and the humidity slowly drops.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Hourly Breakdown &amp; 10-Day Extended Projections</h3>
-        <p>
-          To plan daily outdoor schedules, travel, or logistics in Alexandria, consult the hourly page, linked from the top menu. Temperatures follow a clear diurnal cycle, cooling between midnight and dawn before climbing after sunrise, and the hourly view shows exactly when rain is expected. The 10-day forecast extends your planning horizon with ensemble forecasts that track frontal transitions. Whether you are walking along the Corniche, visiting the Qaitbey Citadel, or heading to the Montaza gardens, the hourly curve is the fastest way to see how the day will unfold.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Alexandria Weather Tomorrow</h3>
-        <p>
-          For Alexandria weather tomorrow, this page shows tomorrow's forecast for Alexandria as soon as the latest MET Norway model run is available. The 10-day page includes tomorrow's expected high and low temperatures, rain in millimetres, humidity, and wind, so you can plan the next day without guessing. The forecast is recalculated every hour from fresh model data, which means the numbers you see for tomorrow stay current as the day approaches.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Alexandria Weather 10 Days — Extended Forecast</h3>
-        <p>
-          The alexandria weather 10 days outlook on the 10-day page covers ten full days for Alexandria, with a daily high and low temperature, expected rain in millimetres, average humidity, and the weather symbol for each day. The first three to five days carry the highest confidence, while days six to ten come from ensemble model runs that are refreshed hourly. A summary at the top of the 10-day view shows the period's maximum temperature, minimum temperature, average humidity, and total rain, so the whole stretch is visible at a glance.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Alexandria Weather Hourly</h3>
-        <p>
-          The hourly page lists temperature, humidity, wind speed, and precipitation hour by hour for Alexandria, together with a temperature curve that shows how the day rises and falls. This is the view to use before stepping out, because it shows the exact hours when rain is expected and when temperatures peak or drop. The hourly data comes from the same MET Norway model as the daily forecast, so the two views always agree with each other.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Alexandria Weather Rain</h3>
-        <p>
-          For alexandria weather rain, the forecast on this page reports rain as millimetres of expected precipitation rather than a percentage, because that is what the MET Norway model actually produces. The 7-day strip and the 10-day forecast both show the rain amount for each day, and the hourly page shows when during the day the rain is expected. Rain in Alexandria falls almost entirely in the winter months, when Mediterranean storms bring most of the year's total in a series of wet spells, while summers are almost completely dry. The rain amounts on this page are shown in millimetres, and the hourly page shows when during the day the rain is expected, which matters most in winter when a clear morning can turn into a stormy afternoon. The city is the wettest major city in Egypt, because the sea feeds the winter storms that pass over it.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Alexandria Weather 30 Days</h3>
-        <p>
-          For alexandria weather 30 days, the 10-day page provides a detailed 10-day forecast for Alexandria, which is the reliable range of the MET Norway model. Forecasts beyond ten days lose accuracy quickly because small changes in the atmosphere grow into large differences, so no honest source can promise exact daily temperatures a month ahead. The practical way to plan further out is to follow the 10-day outlook as it rolls forward each day, since every new model run extends the reliable window by another day.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Alexandria weather today — Current Conditions</h3>
-        <p>
-          For alexandria weather today, the current conditions card at the top of this page shows the live temperature for Alexandria, what it feels like, humidity, wind speed and direction, atmospheric pressure, and visibility. The card also shows the current weather symbol, so the present conditions are clear in one glance without reading a table. Below the card, four tiles summarise feels-like temperature, humidity, wind, and the UV index, and the line underneath gives the day's high and low. Every value comes from the MET Norway model for the exact coordinates of Alexandria, and the card refreshes whenever the page loads with the newest model run. Summers are hot and humid with sea breezes, and winters are mild and wet, with storms arriving from the Mediterranean.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Alexandria Weather</h3>
-
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Alexandria weather today?</p>
-          <p>This page shows the live forecast for Alexandria, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather in Alexandria?</p>
-          <p>This page shows the live forecast for Alexandria, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Alexandria weather forecast?</p>
-          <p>This page shows the live forecast for Alexandria, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather today Alexandria?</p>
-          <p>This page shows the live forecast for Alexandria, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Alexandria weather tomorrow?</p>
-          <p>Tomorrow's forecast for Alexandria is in the 7-day strip on this page, with the expected high and low, rain in millimetres, humidity, and wind. The full 10-day forecast is on the 10-day page, linked from the top menu. It updates every hour from the latest MET Norway model run.</p>
-        </div>
-
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Alexandria weather hourly?</p>
-          <p>The hourly page lists temperature, humidity, wind, and precipitation hour by hour for Alexandria, with a temperature curve showing how the day rises and falls.</p>
-        </div>
-
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Alexandria weather 10 days?</p>
-          <p>The 10-day page shows a full 10-day forecast for Alexandria, with daily highs and lows, rain in millimetres, average humidity, and a period summary.</p>
-        </div>
-
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Alexandria weather rain?</p>
-          <p>Rain for Alexandria is shown in millimetres on the 7-day strip, the 10-day forecast, and the hourly breakdown.</p>
-        </div>
-<!-- Internal Links to Other Major World Cities -->
-        <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-color);">
-          <h4 style="font-size: 16px; font-weight: 700; margin-bottom: 12px;">Explore Other Major World Cities</h4>
-          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-            
-              <a href="/united-kingdom/london" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> London (United Kingdom)
-              </a>
-              <a href="/pakistan/karachi" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Karachi (Pakistan)
-              </a>
-            
-              <a href="/usa/new-york" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> New York (United States)
-              </a>
-            
-              <a href="/japan/tokyo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Tokyo (Japan)
-              </a>
-            
-              <a href="/france/paris" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Paris (France)
-              </a>
-            
-              <a href="/united-arab-emirates/dubai" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Dubai (United Arab Emirates)
-              </a>
-            
-              <a href="/australia/sydney" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Sydney (Australia)
-              </a>
-            
-              <a href="/canada/toronto" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Toronto (Canada)
-              </a>
-            
-              <a href="/germany/berlin" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Berlin (Germany)
-              </a>
-            
-              <a href="/italy/rome" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Rome (Italy)
-              </a>
-            
-              <a href="/singapore/singapore" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Singapore (Singapore)
-              </a>
-            
-              <a href="/turkey/istanbul" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Istanbul (Turkey)
-              </a>
-            
-              <a href="/saudi-arabia/riyadh" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Riyadh (Saudi Arabia)
-              </a>
-            
-              <a href="/egypt/cairo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Cairo (Egypt)
-              </a>
-            
-              <a href="/spain/madrid" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Madrid (Spain)
-              </a>
-            
-          </div>
-        </div>
-      </div>
+      <h2 class="seo-title">Tomorrow in Alexandria: Sea Breeze and Mediterranean Rain</h2>
+      <section class="seo-prose">
+        <p>Alexandria stretches along Egypt's Mediterranean coast, with the Corniche curving beside the sea and neighbourhoods running back from the harbour. The Mediterranean is the city's climate maker: it softens summer heat with a sea breeze, brings humidity, and sends winter rain that much of Egypt seldom sees. A walk by the water and a walk a few streets inland can feel like different days.</p>
+        <p>Alexandria weather tomorrow is worth checking before a Corniche stroll, a harbour trip or a drive along the coast. Here, this page uses <a href="https://www.met.no/" rel="noopener">MET Norway</a> model figures, presented as daily cards for the week ahead for Corniche strolls and harbour trips. In winter, the rain amount matters most; in summer, today's humidity and wind decide how the heat feels.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Wind, Waves and the Harbour</h3>
+        <p>Wind shapes daily life in Alexandria, from fishing boats in the harbour to flags snapping along the Corniche. A stronger wind raises waves against the sea wall, throws spray over the promenade and makes a seafront walk bracing rather than relaxing. In summer the same wind is welcome relief; in winter it drives rain sideways.</p>
+        <p>Today's wind speed is therefore worth reading beside the temperature, especially for anyone planning time on the water. Sheltered spots behind buildings can feel calm while the open Corniche takes the full force. Comparing <a href="/turkey/istanbul">Istanbul</a> is interesting, since both are historic sea cities where wind off the water sets the mood of the day.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">The Sea Breeze That Cools the City</h3>
+        <p>Summer in Alexandria is warm and humid, but the sea breeze is the city's saving grace, moving cooler air off the Mediterranean through the afternoon. Along the Corniche the breeze can feel fresh even on a hot day, while sheltered inland streets hold the heat longer. Evenings by the water are the reward, drawing crowds to the seafront after sunset.</p>
+        <p>Humidity is the price of the coast, making summer air feel heavier than in dry inland cities. The humidity figure on today's card explains why two days with the same temperature feel different. Comparing <a href="/egypt/cairo">Cairo</a> shows the contrast clearly: the capital's heat is drier and stronger, without a sea breeze to soften it.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Spring and Autumn by the Sea</h3>
+        <p>Spring and autumn are Alexandria's gentlest seasons, with warm days, cooler evenings and the sea still inviting for walks along the shore. Spring can bring dusty wind episodes, while autumn keeps some summer warmth in the water even as the air cools. Both seasons suit sightseeing better than the humid peak of summer.</p>
+        <p>Rain becomes less frequent as spring advances and returns gradually through autumn. The seven-day cards help time a coastal trip around the first winter systems. Travellers comparing <a href="/france/marseille">Marseille</a> will recognise a Mediterranean rhythm there too, although Alexandria's winters are milder and its summers more humid.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Reading the Alexandria Cards</h3>
+        <p>On every card you will find a high, a low, a rain amount and a daily symbol. Read the millimetre figure closely in winter; in summer, today's humidity and wind on the top card show how heavy the air feels.</p>
+        <p>Alexandria's harbour days and Corniche evenings are covered a week at a time here. Coastal systems can shift timing, so check again in the evening before a harbour trip. For severe weather, follow official Egyptian warnings alongside these model figures.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">What to Wear in Alexandria</h3>
+        <p>Summer calls for light, breathable clothing, sun protection and shoes suited to long seafront walks, with a light layer for breezy evenings by the water. Modest, loose clothing suits the city's customs and the climate at once. Carry water during humid spells, because the sea breeze can hide how much heat the body is carrying.</p>
+        <p>Winter asks for a warm layer and a waterproof jacket, since damp coastal cold seeps in during rainy systems. Closed shoes handle flooded corners better than sandals. In spring and autumn, layers cover the swing between a warm afternoon and a cool evening breeze off the Mediterranean.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Winter Rain on the Coast</h3>
+        <p>Winter is Alexandria's rainy season, when Mediterranean systems bring cloud, rain and rough seas to the coast. Rain can fall heavily enough to flood low streets and slow traffic, a scene rare in most of Egypt. Between systems, bright, mild days return, and the sea turns calm and blue again.</p>
+        <p>Temperatures stay mild compared with cold-climate cities, yet damp air and coastal wind make a rainy day feel chilly, especially in homes built for heat. A proper rain jacket and shoes that handle wet pavement earn their place in these months. The rain figure on each day card separates a passing shower from a soaking system.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Alexandria Weather Questions, Answered</h3>
+<article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">Why is Alexandria cooler than Cairo in summer?</h4>
+          <p>The Mediterranean sea breeze moves cooler air into the city through the afternoon, softening the heat, although humidity makes the air feel heavier.</p>
+        </article>
+<article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">When is the best time to visit Alexandria?</h4>
+          <p>Spring and autumn are usually the most comfortable, with warm days, cooler evenings and less humidity than summer, while winter brings the rainy season.</p>
+        </article>
+<article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">Why does Alexandria winter feel chilly if temperatures are mild?</h4>
+          <p>Damp air, coastal wind and homes built for heat make rainy winter days feel colder than the temperature alone suggests, especially along the Corniche.</p>
+        </article>
+<article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">Does Alexandria get much rain?</h4>
+          <p>Alexandria is among Egypt's wetter cities, with winter Mediterranean systems bringing rain that can flood low streets, while summer is almost entirely dry.</p>
+        </article>
+</section>
     </article>
   </main>
 
@@ -383,7 +277,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">
-            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
+            Alexandria forecasts for the Corniche, the harbour and Egypt's Mediterranean coast.
           </p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
@@ -398,7 +292,6 @@
           <ul class="footer-links">
             <li><a href="/index" class="footer-link">Home</a></li>
             <li><a href="/forecast-10day" class="footer-link">10-Day Forecast</a></li>
-            <li><a href="/hourly" class="footer-link">Hourly Forecast</a></li>
             <li><a href="/aqi" class="footer-link">AQI &amp; Smog</a></li>
             <li><a href="/blog" class="footer-link">Blog</a></li>
           </ul>
