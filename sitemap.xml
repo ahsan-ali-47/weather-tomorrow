@@ -32,19 +32,9 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.weathertomorrow.website/atlanta</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://www.weathertomorrow.website/pakistan/attock</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.weathertomorrow.website/austin</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.weathertomorrow.website/pakistan/bahawalnagar</loc>
@@ -127,11 +117,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.weathertomorrow.website/charlotte</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://www.weathertomorrow.website/usa/chicago</loc>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -150,11 +135,6 @@
     <loc>https://www.weathertomorrow.website/current-location</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.weathertomorrow.website/dallas</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.weathertomorrow.website/denver</loc>
@@ -237,11 +217,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.weathertomorrow.website/indianapolis</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://www.weathertomorrow.website/pakistan/islamabad</loc>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -320,11 +295,6 @@
     <loc>https://www.weathertomorrow.website/pakistan/larkana</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.weathertomorrow.website/las-vegas</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.weathertomorrow.website/pakistan/layyah</loc>
@@ -422,11 +392,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.weathertomorrow.website/nashville</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://www.weathertomorrow.website/pakistan/nathia-gali</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -452,11 +417,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.weathertomorrow.website/orlando</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://www.weathertomorrow.website/france/paris</loc>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -468,11 +428,6 @@
   </url>
   <url>
     <loc>https://www.weathertomorrow.website/philadelphia</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.weathertomorrow.website/pittsburgh</loc>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -517,11 +472,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.weathertomorrow.website/sacramento</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://www.weathertomorrow.website/pakistan/sadiqabad</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -537,11 +487,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.weathertomorrow.website/san-diego</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://www.weathertomorrow.website/usa/san-francisco</loc>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -553,11 +498,6 @@
   </url>
   <url>
     <loc>https://www.weathertomorrow.website/pakistan/sargodha</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.weathertomorrow.website/seattle</loc>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -580,11 +520,6 @@
     <loc>https://www.weathertomorrow.website/pakistan/sialkot</loc>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.weathertomorrow.website/singapore</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.weathertomorrow.website/pakistan/skardu</loc>
@@ -807,17 +742,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.weathertomorrow.website/cincinnati</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.weathertomorrow.website/phoenix</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.weathertomorrow.website/san-antonio</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -860,27 +785,7 @@
     <loc>https://www.weathertomorrow.website/subtropical-storm-kyle-atlantic-coast</loc>
   </url>
   <url>
-    <loc>https://www.weathertomorrow.website/detroit</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.weathertomorrow.website/baltimore</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.weathertomorrow.website/kansas-city</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.weathertomorrow.website/columbus</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.weathertomorrow.website/memphis</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
