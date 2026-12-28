@@ -5,55 +5,93 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" href="/images/logo.png">
   <link rel="apple-touch-icon" href="/images/logo.png">
-  <title>Manchester Weather &amp; 10-Day Forecast — Weather Tomorrow</title>
-  <meta name="description" content="Live Manchester weather forecast today, hourly temperature updates, rain in millimetres, humidity, and 10-day meteorological outlook from MET Norway.">
+  <title>Manchester Weather Tomorrow: Pennine Rain, Canal Days</title>
+  <meta name="description" content="Manchester weather tomorrow by the River Irwell: seven-day highs, lows and rain, with feels-like, humidity and wind shown on today's card.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.weathertomorrow.website/united-kingdom/manchester">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Manchester Weather Today &amp; 10-Day Forecast — Weather Tomorrow">
-  <meta property="og:description" content="Live Manchester (United Kingdom) weather updates, real-time hourly forecasts, and 10-day projections powered by MET Norway.">
+  <meta property="og:title" content="Manchester Weather Tomorrow: Pennine Rain, Canal Days">
+  <meta property="og:description" content="Manchester weather tomorrow by the River Irwell: seven-day highs, lows and rain, with feels-like, humidity and wind shown on today's card.">
   <meta property="og:url" content="https://www.weathertomorrow.website/united-kingdom/manchester">
   <meta property="og:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Manchester Weather — Weather Tomorrow">
-  <meta name="twitter:description" content="Real-time Manchester weather forecast, hourly breakdown, and 10-day outlook.">
+  <meta name="twitter:title" content="Manchester Weather Tomorrow: Pennine Rain, Canal Days">
+  <meta name="twitter:description" content="Manchester weather tomorrow by the River Irwell: seven-day highs, lows and rain, with feels-like, humidity and wind shown on today's card.">
   <meta name="twitter:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
   <script>try{var __wt=localStorage.getItem('wt-theme');if(__wt==='dark'||__wt==='light')document.documentElement.setAttribute('data-theme',__wt);}catch(e){}</script>
   <link rel="stylesheet" href="/css/styles.css?v=blog2">
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.weathertomorrow.website/united-kingdom/manchester#breadcrumb",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.weathertomorrow.website/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Countries",
-            "item": "https://www.weathertomorrow.website/countries"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Manchester",
-            "item": "https://www.weathertomorrow.website/united-kingdom/manchester"
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.weathertomorrow.website/united-kingdom/manchester#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.weathertomorrow.website/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Countries",
+          "item": "https://www.weathertomorrow.website/countries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Manchester",
+          "item": "https://www.weathertomorrow.website/united-kingdom/manchester"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.weathertomorrow.website/united-kingdom/manchester#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does it rain a lot in Manchester?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rain falls often in Manchester, even when each fall is light. Met Office averages at Woodford, in the south-east of Greater Manchester, for 1991 to 2020 record 868.4 mm of rain a year spread over about 156 days with at least 1 mm, so a dry week is never something to count on."
           }
-        ]
-      }
-    ]
-  }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Manchester month records the most rain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "December is the wettest month in the Met Office Woodford averages for 1991 to 2020, with 97.0 mm of rain, while March is the driest at 52.5 mm."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it snow in Manchester?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Snow can fall in a Manchester winter, but frost and cold rain are seen more often. The Met Office Woodford averages for 1991 to 2020 show about nine days of air frost in December and about nine in January, so icy pavements are a regular winter problem."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which season gives Manchester its best chance of dry days?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "March is the driest month in the Met Office Woodford averages for 1991 to 2020, at 52.5 mm, though it can still feel cold; late spring is warmer for Heaton Park or the Castlefield canals. Rain is possible in any month, so check the seven-day cards before a trip."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
   <link rel="manifest" href="/manifest.webmanifest">
   <meta name="theme-color" content="#38BDF8">
@@ -61,6 +99,22 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Weather Tomorrow">
   <script src="/pwa.js" defer></script>
+  <style>
+    .wt-skeleton{position:relative;overflow:hidden;background:var(--border-color);border-radius:8px;color:transparent!important}
+    .wt-skeleton::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);animation:wt-shimmer 1.4s infinite}
+    @keyframes wt-shimmer{100%{transform:translateX(100%)}}
+    .wt-skeleton-line{display:block;height:14px;margin:8px 0}
+    .wt-skeleton-temp{display:block;width:150px;max-width:70%;height:52px;margin:6px 0}
+    .wt-skeleton-icon{display:block;width:72px;height:72px;border-radius:50%}
+    .metric-item .wt-skeleton-line{width:64px}
+    .wt-skeleton-gauge{flex:0 0 auto;width:132px;height:132px;border-radius:50%}
+    .wt-skeleton-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+    .wt-skeleton-pill{width:128px;height:38px;border-radius:99px}
+    .wt-skeleton-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-top:16px}
+    .wt-skeleton-card{min-height:118px;border:1px solid var(--border-color);border-radius:12px;padding:16px;background:var(--card-bg)}
+    @media (prefers-reduced-motion:reduce){.wt-skeleton::after{animation:none}}
+    .seo-prose a{color:var(--accent-blue,#2563EB);text-decoration:underline;text-underline-offset:2px}
+  </style>
 </head>
 <body>
 
@@ -76,8 +130,8 @@
 
       <nav class="main-nav" aria-label="Main Navigation">
         <a href="/index" class="nav-link">Home</a>
+        <a href="/countries" class="nav-link">Countries</a>
         <a href="/forecast-10day" class="nav-link">10-Day</a>
-        <a href="/hourly" class="nav-link">Hourly</a>
         <a href="/aqi" class="nav-link">AQI/Smog</a>
         <a href="/about" class="nav-link">About</a>
         <a href="/blog" class="nav-link">Blog</a>
@@ -85,6 +139,14 @@
 
       <div class="header-actions">
 
+        <!-- Language Dropdown Button -->
+        <button id="langTrigger" class="lang-btn" type="button" aria-haspopup="dialog" aria-expanded="false" title="Select Language">
+          <span id="currentLangLabel">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" class="svg-ico"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            <span>English</span>
+          </span>
+          <span class="lang-caret">▼</span>
+        </button>
 
         <!-- Mobile Menu Toggle -->
         <!-- Theme Toggle (Light / Dark) -->
@@ -101,23 +163,30 @@
     <!-- Mobile Drawer -->
     <div id="mobileDrawer" class="mobile-drawer" role="menu">
       <a href="/index" class="mobile-nav-link">Home</a>
+      <a href="/countries" class="mobile-nav-link">Countries</a>
       <a href="/forecast-10day" class="mobile-nav-link">10-Day</a>
-      <a href="/hourly" class="mobile-nav-link">Hourly</a>
       <a href="/aqi" class="mobile-nav-link">AQI/Smog</a>
       <a href="/about" class="mobile-nav-link">About</a>
       <a href="/blog" class="mobile-nav-link">Blog</a>
     </div>
 
 
+    <!-- Language Searchable Modal -->
+    <div id="langModal" class="lang-modal" role="dialog" aria-label="Select Language">
+      <div class="lang-search-box">
+        <input type="text" id="langSearchInput" placeholder="Search language..." aria-label="Search language">
+      </div>
+      <ul id="langList" class="lang-list"></ul>
+    </div>
   </header>
 
   <!-- City Page Banner -->
   <section class="page-banner">
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
-      <h1 class="banner-title">Weather Manchester</h1>
-      <p class="banner-subtitle">Check the weather Manchester today — live temperature and 7-day outlook for Manchester, Greater Manchester, United Kingdom. See rain in Manchester, humidity, wind speed and air quality, powered by MET Norway.</p>
-      <p class="banner-subtitle">Manchester • Greater Manchester, United Kingdom • Elevation: 38 m</p>
+      <h1 class="banner-title">Manchester Weather Tomorrow</h1>
+      <p class="banner-subtitle">The River Irwell, the canals at Castlefield and the Pennine hills to the east shape Manchester weather: damp Atlantic air from the west, frequent rain and changeable days in every season.</p>
+      <p class="banner-subtitle">Manchester • Greater Manchester, United Kingdom</p>
 
       <div class="banner-search-wrap">
         <div class="search-container" style="max-width: 520px; width: 100%; margin-bottom: 0;">
@@ -133,233 +202,83 @@
   </section>
 
   <main class="container" style="margin-top: 30px; margin-bottom: 50px;">
-    <!-- Main Live Weather Card -->
-    <div id="weatherCardContainer">
-      <div class="weather-hero-card">
+    <nav aria-label="Breadcrumb" style="margin-bottom: 16px; font-size: 13px; color: var(--text-muted);"><a href="/index" style="color: var(--text-muted);">Home</a> &rsaquo; <a href="/countries" style="color: var(--text-muted);">Countries</a> &rsaquo; <span aria-current="page">Manchester</span></nav>
+    <!-- Main Weather Card -->
+    <section id="weatherCardContainer" role="status" aria-label="Manchester weather">
+      <article class="weather-hero-card">
         <div class="card-head">
           <div class="city-title-group">
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Manchester, United Kingdom</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
+          <div class="updated-time"></div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
-            <div class="weather-icon-large">
-              <svg viewBox="0 0 64 64" fill="none" class="w-icon"><circle cx="32" cy="32" r="16" fill="#FBBF24" /></svg>
-            </div>
+            <div class="weather-icon-large"><span class="wt-skeleton wt-skeleton-icon" aria-hidden="true"></span></div>
             <div class="temp-badge">
-              <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching live data...</span>
-              <span class="feels-label">Feels like --°C</span>
+              <span class="temp-big wt-skeleton wt-skeleton-temp" aria-hidden="true"></span>
+              <span class="cond-label wt-skeleton wt-skeleton-line" aria-hidden="true"></span>
+              <span class="feels-label wt-skeleton wt-skeleton-line" aria-hidden="true"></span>
             </div>
           </div>
-          <div class="metrics-grid">
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val">--%</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val">-- km/h</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val">--</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val">-- hPa</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val">-- km</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F59E0B" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></span><span class="metric-label">UV Index</span><span class="metric-val">--</span></div>
-          </div>
+          <div class="metrics-grid"><div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"></path></svg></span><span class="metric-label">Feels like</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div><div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div><div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div></div>
         </div>
-      </div>
-    </div>
+      </article>
+    </section>
 
-    <!-- 7-Day & 10-Day Projections Container -->
-    <div id="forecastContainer" style="margin-top: 24px;"></div>
-
-    <!-- Air Quality / Smog Block -->
-    <div id="aqiContainer" style="margin-top: 24px;"></div>
-
-    <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Live Weather Radar for Manchester">
-      <div class="radar-card-header">
-        <div style="display: flex; align-items: center; gap: 10px;">
-          <span class="live-pulse-dot" aria-hidden="true"></span>
-          <div>
-            <h3 style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Live Doppler Weather Radar — Manchester</h3>
-            <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Continuous satellite telemetry, precipitation reflectivity &amp; storm tracking</p>
-          </div>
-        </div>
-        <div class="radar-layer-pills" role="tablist">
-          <span class="radar-pill active" role="tab">Radar</span>
-          <span class="radar-pill" role="tab">Satellite</span>
-          <span class="radar-pill" role="tab">Precipitation</span>
-          <span class="radar-pill" role="tab">Wind Flow</span>
-        </div>
-      </div>
-
-      <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for Manchester" width="1200" height="340" loading="lazy">
-        <div class="radar-badge-active">
-          <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
-          <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
-        </div>
-        <div class="radar-scale-bar">
-          <span style="color: #94A3B8;">Precipitation Intensity:</span>
-          <div class="scale-grad"></div>
-          <span style="font-weight: 700; color: #EF4444;">Severe</span>
-        </div>
-      </div>
-
-      <div class="radar-card-footer">
-        <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Continuous real-time sweep • Live MET Norway location telemetry
-        </span>
-        <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
-          Explore Worldwide Radar Stations &rarr;
-        </a>
+    <!-- 7-Day Forecast Container -->
+    <section id="forecastContainer" style="margin-top: 24px;" role="status" aria-label="Manchester seven-day forecast">
+      <div class="forecast-strip-section">
+        <div class="strip-header"><span class="strip-title">7-Day Forecast</span></div>
+        <div class="wt-skeleton-grid" style="margin-top:0"><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div></div>
       </div>
     </section>
-  
+
+    <!-- Air Quality / Smog Block -->
+    <section id="aqiContainer" style="margin-top: 24px;" role="status" aria-label="Manchester air quality"><div style="background: var(--card-bg); border-radius: var(--card-radius); padding: 24px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><div style="display:flex;align-items:center;gap:20px;padding:8px 0 4px"><span class="wt-skeleton wt-skeleton-gauge" aria-hidden="true"></span><span style="flex:1;min-width:140px"><span class="wt-skeleton wt-skeleton-line" aria-hidden="true"></span><span class="wt-skeleton wt-skeleton-line" style="width:65%" aria-hidden="true"></span></span></div><div class="wt-skeleton-pills" aria-hidden="true"><span class="wt-skeleton wt-skeleton-pill"></span><span class="wt-skeleton wt-skeleton-pill"></span><span class="wt-skeleton wt-skeleton-pill"></span></div></div></section>
 
     <article class="seo-section" style="margin-top: 40px;">
-      <h2 class="seo-title">Manchester Weather, Climate &amp; Meteorological Overview</h2>
-      <div class="seo-prose">
-        <p>
-          Welcome to the authoritative weather intelligence report for <strong>Manchester</strong>, located in Greater Manchester, United Kingdom (Coordinates: 53.4808°N, 2.2426°W; approximate elevation: 38 m). Manchester stands on the River Irwell in the north-west of England, between the Pennine hills to the east and the Cheshire Plain to the south, and is one of Britain's largest cities, known for its industrial heritage, music, and football. Its inland position, low elevation, and exposure to moist Atlantic air give it a temperate maritime climate that is mild, changeable, and famously wet. Weather Tomorrow streams continuous high-resolution numerical forecasts computed by the Norwegian Meteorological Institute (MET Norway), ensuring that residents, travelers, and meteorologists receive verifiable data free from estimation bias.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Atmospheric &amp; Seasonal Patterns in Manchester</h3>
-        <p>
-          Manchester sits in a low basin where the rivers Irwell, Medlock, and Irk meet, with the Pennines rising to the east and the Irish Sea some 35 miles to the west. Moist air travelling in from the Atlantic is lifted over the Pennines, which wrings out rain over the city and the hills beyond. The urban area itself, with its dense buildings and roads, stays slightly warmer than the surrounding countryside, especially on calm, clear nights.
-        </p>
-        <p>
-          Winters, from December to February, are mild and damp, with frequent cloud, drizzle, and only occasional frost or snow. Spring brings longer days and slowly rising temperatures, though showers remain common. Summers are mild and changeable, with warm days often followed by cooler, showery spells, and the year's driest weather tends to arrive in late spring. Autumn, from September to November, is usually the wettest season, as Atlantic storms arrive more often and daylight shortens quickly.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Hourly Breakdown &amp; 10-Day Extended Projections</h3>
-        <p>
-          To plan daily outdoor schedules, travel, or logistics in Manchester, consult the hourly page, linked from the top menu. Temperatures follow a clear diurnal cycle, cooling between midnight and dawn before climbing after sunrise, and the hourly view shows exactly when rain is expected. The 10-day forecast extends your planning horizon with ensemble forecasts that track frontal transitions. Whether you are walking around the Northern Quarter, crossing Deansgate, or heading to Old Trafford, the hourly curve is the fastest way to see how the day will unfold.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Manchester Weather Tomorrow</h3>
-        <p>
-          For manchester weather tomorrow, this page shows tomorrow's forecast for Manchester as soon as the latest MET Norway model run is available. The 10-day page includes tomorrow's expected high and low temperatures, rain in millimetres, humidity, and wind, so you can plan the next day without guessing. The forecast is recalculated every hour from fresh model data, which means the numbers you see for tomorrow stay current as the day approaches.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Manchester Weather 10 Days — Extended Forecast</h3>
-        <p>
-          The manchester weather 10 days outlook on the 10-day page covers ten full days for Manchester, with a daily high and low temperature, expected rain in millimetres, average humidity, and the weather symbol for each day. The first three to five days carry the highest confidence, while days six to ten come from ensemble model runs that are refreshed hourly. A summary at the top of the 10-day view shows the period's maximum temperature, minimum temperature, average humidity, and total rain, so the whole stretch is visible at a glance.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Manchester Weather Hourly</h3>
-        <p>
-          The hourly page lists temperature, humidity, wind speed, and precipitation hour by hour for Manchester, together with a temperature curve that shows how the day rises and falls. This is the view to use before stepping out, because it shows the exact hours when rain is expected and when temperatures peak or drop. The hourly data comes from the same MET Norway model as the daily forecast, so the two views always agree with each other.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Manchester Weather Rain</h3>
-        <p>
-          For manchester weather rain, the forecast on this page reports rain as millimetres of expected precipitation rather than a percentage, because that is what the MET Norway model actually produces. The 7-day strip and the 10-day forecast both show the rain amount for each day, and the hourly page shows when during the day the rain is expected. Rain in Manchester most often arrives as light drizzle or steady light rain rather than heavy downpours, and it can appear on any day of the year. The wettest months are usually in autumn and winter, when Atlantic low-pressure systems pass over the region, while late spring and early summer tend to bring the driest spells.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Manchester Weather 30 Days</h3>
-        <p>
-          For manchester weather 30 days, the 10-day page provides a detailed 10-day forecast for Manchester, which is the reliable range of the MET Norway model. Forecasts beyond ten days lose accuracy quickly because small changes in the atmosphere grow into large differences, so no honest source can promise exact daily temperatures a month ahead. The practical way to plan further out is to follow the 10-day outlook as it rolls forward each day, since every new model run extends the reliable window by another day.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Manchester weather today — Current Conditions</h3>
-        <p>
-          For manchester weather today, the current conditions card at the top of this page shows the live temperature for Manchester, what it feels like, humidity, wind speed and direction, atmospheric pressure, and visibility. The card also shows the current weather symbol, so the present conditions are clear in one glance without reading a table. Below the card, four tiles summarise feels-like temperature, humidity, wind, and the UV index, and the line underneath gives the day's high and low. Every value comes from the MET Norway model for the exact coordinates of Manchester, and the card refreshes whenever the page loads with the newest model run. Summers are mild, with warm days that rarely turn hot, and winters are mild and damp, with frost and snow only occasional visitors.
-        </p>
+      <h2 class="seo-title">Irwell Rain, Pennine Cloud and Manchester Canal Streets</h2>
+      <section class="seo-prose">
+        <p>Manchester stands where the rivers Irwell, Medlock and Irk meet in the north-west of England, with the Rochdale Canal and the Bridgewater Canal crossing the centre at Castlefield and the Pennine hills rising to the east. The ground is mostly low and flat around Deansgate, Piccadilly and the Northern Quarter, so the weather here is set less by height than by the damp air that travels in from the Atlantic and is lifted as it reaches the hills.</p>
+        <p>That lift is why cloud, drizzle and bright spells so often share one Manchester day. Manchester weather tomorrow sits on tomorrow's card as a high, a low and a rain figure; today's humidity and wind speed are the numbers to check before leaving the house. <a href="https://www.met.no/" rel="noopener">MET Norway</a> modelling supplies the card figures for Manchester.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Manchester Rain Tomorrow: Frequent, Rarely Far Away</h3>
+        <p>Manchester has a wet name, and the honest picture is about frequency more than floods of rain. In <a href="https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcqrs0" rel="noopener">Met Office averages at Woodford</a>, in the south-east of Greater Manchester, for 1991 to 2020, the year brings 868.4 mm of rain over about 156 days with at least 1 mm. December is the wettest month at 97.0 mm and March the driest at 52.5 mm, so even the driest month still sees regular rain. Woodford sits south-east of the centre, so treat its figures as a guide for the area rather than a reading from Deansgate.</p>
+        <p>Manchester rain tomorrow is shown as millimetres on the card, beside a symbol for the day's general picture. Much of the rain here arrives as drizzle or steady light rain that soaks coats slowly, makes the stone streets of the Northern Quarter slippery and leaves the Castlefield towpaths muddy long after the sky clears. After long wet spells the Irwell runs high and fast, so keep to the higher paths beside the river. Between the tall buildings, where gusts swirl at corners, a long waterproof coat keeps drizzle off better than anything you have to hold up.</p>
         <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Manchester Weather</h3>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Manchester weather today?</p>
-          <p>This page shows the live forecast for Manchester, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather in manchester?</p>
-          <p>This page shows the live forecast for Manchester, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Manchester weather forecast?</p>
-          <p>This page shows the live forecast for Manchester, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather today manchester?</p>
-          <p>This page shows the live forecast for Manchester, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Manchester weather tomorrow?</p>
-          <p>Tomorrow's forecast for Manchester is in the 7-day strip on this page, with the expected high and low, rain in millimetres, humidity, and wind. The full 10-day forecast is on the 10-day page, linked from the top menu. It updates every hour from the latest MET Norway model run.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Manchester weather hourly?</p>
-          <p>The hourly page lists temperature, humidity, wind, and precipitation hour by hour for Manchester, with a temperature curve showing how the day rises and falls.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Manchester weather 10 days?</p>
-          <p>The 10-day page shows a full 10-day forecast for Manchester, with daily highs and lows, rain in millimetres, average humidity, and a period summary.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Manchester weather rain?</p>
-          <p>Rain for Manchester is shown in millimetres on the 7-day strip, the 10-day forecast, and the hourly breakdown.</p>
-        </div>
-
-        <!-- Internal Links to Other Major World Cities -->
-        <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-color);">
-          <h4 style="font-size: 16px; font-weight: 700; margin-bottom: 12px;">Explore Other Major World Cities</h4>
-          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-            
-              <a href="/united-kingdom/london" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> London (United Kingdom)
-              </a>
-              <a href="/pakistan/karachi" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Karachi (Pakistan)
-              </a>
-            
-              <a href="/usa/new-york" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> New York (United States)
-              </a>
-            
-              <a href="/japan/tokyo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Tokyo (Japan)
-              </a>
-            
-              <a href="/france/paris" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Paris (France)
-              </a>
-            
-              <a href="/united-arab-emirates/dubai" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Dubai (United Arab Emirates)
-              </a>
-            
-              <a href="/australia/sydney" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Sydney (Australia)
-              </a>
-            
-              <a href="/canada/toronto" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Toronto (Canada)
-              </a>
-            
-              <a href="/germany/berlin" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Berlin (Germany)
-              </a>
-            
-              <a href="/italy/rome" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Rome (Italy)
-              </a>
-            
-              <a href="/singapore/singapore" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Singapore (Singapore)
-              </a>
-            
-              <a href="/turkey/istanbul" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Istanbul (Turkey)
-              </a>
-            
-              <a href="/saudi-arabia/riyadh" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Riyadh (Saudi Arabia)
-              </a>
-            
-              <a href="/egypt/cairo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Cairo (Egypt)
-              </a>
-            
-              <a href="/spain/madrid" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Madrid (Spain)
-              </a>
-            
-          </div>
-        </div>
-      </div>
+<article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">Does it rain a lot in Manchester?</h4>
+          <p>Rain falls often in Manchester, even when each fall is light. Met Office averages at Woodford, in the south-east of Greater Manchester, for 1991 to 2020 record 868.4 mm of rain a year spread over about 156 days with at least 1 mm, so a dry week is never something to count on.</p>
+        </article>
+<article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">Which Manchester month records the most rain?</h4>
+          <p>December is the wettest month in the Met Office Woodford averages for 1991 to 2020, with 97.0 mm of rain, while March is the driest at 52.5 mm.</p>
+        </article>
+<article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">Does it snow in Manchester?</h4>
+          <p>Snow can fall in a Manchester winter, but frost and cold rain are seen more often. The Met Office Woodford averages for 1991 to 2020 show about nine days of air frost in December and about nine in January, so icy pavements are a regular winter problem.</p>
+        </article>
+<article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">Which season gives Manchester its best chance of dry days?</h4>
+          <p>March is the driest month in the Met Office Woodford averages for 1991 to 2020, at 52.5 mm, though it can still feel cold; late spring is warmer for Heaton Park or the Castlefield canals. Rain is possible in any month, so check the seven-day cards before a trip.</p>
+        </article>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Manchester Temperature Tomorrow Through the Seasons</h3>
+        <p>Judge Manchester temperature tomorrow against what Woodford usually records for the season. In the same Met Office Woodford averages for 1991 to 2020, the January average high is 7.1°C with an average low of 1.1°C, and the July average high is 20.7°C with an average low of 11.8°C. Winter here is more often damp than bitter, while summer warmth usually fades into a cool evening after a fine day in Heaton Park.</p>
+        <p>After a clear winter night, frost settles first on Fletcher Moss Park paths and on shaded canal steps that see little morning sun. In summer, long evenings keep Salford Quays and the Castlefield basin busy, but a shower can follow a fine morning, so check the card again before an outdoor market day. Spring warms slowly, and autumn cools fast once Atlantic storms return and the daylight shortens.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Pennine Wind, Trams and the Roads Out of Manchester</h3>
+        <p>Wind is the part of Manchester weather that changes most from street to street. Air moving in from the west feels stronger on open ground around Old Trafford and the Etihad side of the city than in the sheltered lanes of the Northern Quarter, and gusts funnel along Deansgate and between the towers near Piccadilly. Today's wind speed helps you judge a Bridgewater Canal ride or a walk across open ground near the stadiums before you set out.</p>
+        <p>Autumn and winter Atlantic storms bring Manchester heavy rain and gusts that can make the M62 crossing east to <a href="/united-kingdom/leeds">Leeds</a> slow and difficult, while the M6 south towards <a href="/united-kingdom/birmingham">Birmingham</a> fills with spray. On such days, allow extra time on wet roads, leave spare time for Metrolink and train journeys, and check Met Office warnings before setting out. High pressure can leave mist over the Irwell at dawn before the Pennines show clear to the east.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Planning the Week and What to Wear in Manchester</h3>
+<ol>
+<ul>
+<li>Read this Manchester weather forecast with the Pennines in mind: today's temperature, humidity and wind for a canal trip today, tomorrow's high, low and rain for tomorrow's plans, and the later cards for a drier window in the week. When a front reaches the Pennines, Manchester weather today can change during the day, so check again before an evening trip west to <a href="/united-kingdom/liverpool">Liverpool</a>. Before a long Heaton Park run on a calm day, the <a href="/aqi">AQI</a> reading matters too.</li>
+<li>Manchester local time follows Europe/London — Greenwich Mean Time (GMT, UTC+0) in winter, British Summer Time (BST, UTC+1) in summer — which matters beside train times for <a href="/united-kingdom/glasgow">Glasgow</a> or with friends in other countries: plan by Manchester local time, and remember the clocks change in spring and autumn.</li>
+<li>Manchester drizzle soaks slowly, so a proper waterproof outer layer over warm layers beats a light shower jacket. Sturdy soles help on the wet paving between Piccadilly, Market Street and the Northern Quarter, and in winter gloves and a hat earn their place on open ground near the stadiums, where wind cuts through a coat that felt warm enough beside the river.</li>
+<li>Summer days in Heaton Park or beside Castlefield basin still call for a light rain layer in your bag, even when the morning starts bright. A sheltered Northern Quarter lane is no guide to open ground near the stadiums, so be ready for Pennine rain once you leave the centre.</li>
+</ul>
+</ol>
+</section>
     </article>
   </main>
 
@@ -369,9 +288,7 @@
       <div class="footer-top">
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
-          <p class="footer-desc">
-            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
-          </p>
+          <p class="footer-desc">Manchester forecasts for the River Irwell, the canals and the Pennine edge of Greater Manchester.</p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
           </div>
@@ -384,8 +301,8 @@
           <h4 class="footer-col-title">Navigation</h4>
           <ul class="footer-links">
             <li><a href="/index" class="footer-link">Home</a></li>
+            <li><a href="/countries" class="footer-link">Countries</a></li>
             <li><a href="/forecast-10day" class="footer-link">10-Day Forecast</a></li>
-            <li><a href="/hourly" class="footer-link">Hourly Forecast</a></li>
             <li><a href="/aqi" class="footer-link">AQI &amp; Smog</a></li>
             <li><a href="/blog" class="footer-link">Blog</a></li>
           </ul>
@@ -395,6 +312,7 @@
           <h4 class="footer-col-title">Company</h4>
           <ul class="footer-links">
             <li><a href="/about" class="footer-link">About Us</a></li>
+            <li><a href="/contact" class="footer-link">Contact</a></li>
             <li><a href="/privacy" class="footer-link">Privacy Policy</a></li>
             <li><a href="/terms" class="footer-link">Terms of Service</a></li>
             <li><a href="/disclaimer" class="footer-link">Disclaimer</a></li>

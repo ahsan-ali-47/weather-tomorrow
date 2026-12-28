@@ -5,55 +5,62 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" href="/images/logo.png">
   <link rel="apple-touch-icon" href="/images/logo.png">
-  <title>Seville Weather &amp; 10-Day Forecast — Weather Tomorrow</title>
-  <meta name="description" content="Live Seville weather forecast today, hourly temperature updates, rain in millimetres, humidity, and 10-day meteorological outlook from MET Norway.">
+  <title>Seville Weather Tomorrow: Heat, Rain &amp; 7-Day Forecast</title>
+  <meta name="description" content="Seville weather tomorrow for Alcázar mornings and siesta shade: seven days of highs, lows and rain, with humidity and wind on today's card.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.weathertomorrow.website/spain/seville">
-
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Seville Weather Today &amp; 10-Day Forecast — Weather Tomorrow">
-  <meta property="og:description" content="Live Seville (Spain) weather updates, real-time hourly forecasts, and 10-day projections powered by MET Norway.">
+  <meta property="og:title" content="Seville Weather Tomorrow: Heat, Rain &amp; 7-Day Forecast">
+  <meta property="og:description" content="Seville weather tomorrow for Alcázar mornings and siesta shade: seven days of highs, lows and rain, with humidity and wind on today's card.">
   <meta property="og:url" content="https://www.weathertomorrow.website/spain/seville">
   <meta property="og:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
-
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Seville Weather — Weather Tomorrow">
-  <meta name="twitter:description" content="Real-time Seville weather forecast, hourly breakdown, and 10-day outlook.">
+  <meta name="twitter:title" content="Seville Weather Tomorrow: Heat, Rain &amp; 7-Day Forecast">
+  <meta name="twitter:description" content="Seville weather tomorrow for Alcázar mornings and siesta shade: seven days of highs, lows and rain, with humidity and wind on today's card.">
   <meta name="twitter:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
-
   <script>try{var __wt=localStorage.getItem('wt-theme');if(__wt==='dark'||__wt==='light')document.documentElement.setAttribute('data-theme',__wt);}catch(e){}</script>
   <link rel="stylesheet" href="/css/styles.css?v=blog2">
-
-    <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.weathertomorrow.website/spain/seville#breadcrumb",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.weathertomorrow.website/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Countries",
-            "item": "https://www.weathertomorrow.website/countries"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Seville",
-            "item": "https://www.weathertomorrow.website/spain/seville"
-          }
-        ]
-      }
-    ]
-  }
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.weathertomorrow.website/spain/seville#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.weathertomorrow.website/"},
+        {"@type": "ListItem", "position": 2, "name": "Countries", "item": "https://www.weathertomorrow.website/countries"},
+        {"@type": "ListItem", "position": 3, "name": "Seville", "item": "https://www.weathertomorrow.website/spain/seville"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.weathertomorrow.website/spain/seville#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Will Seville heat tomorrow change a sightseeing day?",
+          "acceptedAnswer": {"@type": "Answer", "text": "In summer it can. Check tomorrow's high and low, see the Alcázar and the cathedral early, then rest in shade through the siesta hours and go out again in the cooler evening."}
+        },
+        {
+          "@type": "Question",
+          "name": "When does Seville rain tomorrow matter most?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Mostly from autumn into winter, when Atlantic systems bring the year's main rain. Summers are usually dry, so a wet figure on tomorrow's card then deserves a second look before outdoor plans."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is spring weather like for Semana Santa and Feria?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Spring is often warm and bright, with orange blossom on the street trees, but showers can still arrive. For Semana Santa processions or the Feria fairground, check the rain figure the day before."}
+        },
+        {
+          "@type": "Question",
+          "name": "What should visitors carry for a Seville day out?",
+          "acceptedAnswer": {"@type": "Answer", "text": "In summer carry water, a hat and sunscreen, and plan shade at midday. In winter a warm layer for cool mornings and a small umbrella for a passing shower are usually enough."}
+        }
+      ]
+    }
+  ]
+}
   </script>
   <link rel="manifest" href="/manifest.webmanifest">
   <meta name="theme-color" content="#38BDF8">
@@ -61,33 +68,38 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Weather Tomorrow">
   <script src="/pwa.js" defer></script>
+  <style>
+    .wt-skeleton{position:relative;overflow:hidden;background:var(--border-color);border-radius:8px;color:transparent!important}
+    .wt-skeleton::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);animation:wt-shimmer 1.4s infinite}
+    @keyframes wt-shimmer{100%{transform:translateX(100%)}}
+    .wt-skeleton-line{display:block;height:14px;margin:8px 0}
+    .wt-skeleton-temp{display:block;width:150px;max-width:70%;height:52px;margin:6px 0}
+    .wt-skeleton-icon{display:block;width:72px;height:72px;border-radius:50%}
+    .metric-item .wt-skeleton-line{width:64px}
+    .wt-skeleton-gauge{flex:0 0 auto;width:132px;height:132px;border-radius:50%}
+    .wt-skeleton-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+    .wt-skeleton-pill{width:128px;height:38px;border-radius:99px}
+    .wt-skeleton-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-top:16px}
+    .wt-skeleton-card{min-height:118px;border:1px solid var(--border-color);border-radius:12px;padding:16px;background:var(--card-bg)}
+    @media (prefers-reduced-motion:reduce){.wt-skeleton::after{animation:none}}
+    .seo-prose a{color:var(--accent-blue,#2563EB);text-decoration:underline;text-underline-offset:2px}
+  </style>
 </head>
 <body>
-
-  <!-- Site Header -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="/index" class="brand" aria-label="Weather Tomorrow Home">
-        <div class="brand-icon">
-          <img src="/images/logo.png" alt="Weather Tomorrow logo" width="34" height="34">
-        </div>
+        <div class="brand-icon"><img src="/images/logo.png" alt="Weather Tomorrow logo" width="34" height="34"></div>
         <div class="brand-text">Weather<span>Tomorrow</span></div>
       </a>
-
       <nav class="main-nav" aria-label="Main Navigation">
         <a href="/index" class="nav-link">Home</a>
         <a href="/forecast-10day" class="nav-link">10-Day</a>
-        <a href="/hourly" class="nav-link">Hourly</a>
         <a href="/aqi" class="nav-link">AQI/Smog</a>
         <a href="/about" class="nav-link">About</a>
         <a href="/blog" class="nav-link">Blog</a>
       </nav>
-
       <div class="header-actions">
-
-
-        <!-- Mobile Menu Toggle -->
-        <!-- Theme Toggle (Light / Dark) -->
         <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Dark mode">
           <svg class="theme-icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
           <svg class="theme-icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
@@ -97,28 +109,20 @@
         </button>
       </div>
     </div>
-
-    <!-- Mobile Drawer -->
     <div id="mobileDrawer" class="mobile-drawer" role="menu">
       <a href="/index" class="mobile-nav-link">Home</a>
       <a href="/forecast-10day" class="mobile-nav-link">10-Day</a>
-      <a href="/hourly" class="mobile-nav-link">Hourly</a>
       <a href="/aqi" class="mobile-nav-link">AQI/Smog</a>
       <a href="/about" class="mobile-nav-link">About</a>
       <a href="/blog" class="mobile-nav-link">Blog</a>
     </div>
-
-
   </header>
-
-  <!-- City Page Banner -->
   <section class="page-banner">
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
-      <h1 class="banner-title">Weather Seville</h1>
-      <p class="banner-subtitle">Check the weather Seville today — live temperature and 7-day outlook for Seville, Andalusia, Spain. See rain in Seville, humidity and wind speed, powered by MET Norway.</p>
+      <h1 class="banner-title">Seville Weather Tomorrow</h1>
+      <p class="banner-subtitle">A low inland city on the Guadalquivir in Andalusia, where orange trees line the streets and summer heat, not winter cold, shapes the day.</p>
       <p class="banner-subtitle">Seville • Andalusia, Spain • Elevation: 7 m</p>
-
       <div class="banner-search-wrap">
         <div class="search-container" style="max-width: 520px; width: 100%; margin-bottom: 0;">
           <div class="search-bar">
@@ -131,303 +135,113 @@
       </div>
     </div>
   </section>
-
   <main class="container" style="margin-top: 30px; margin-bottom: 50px;">
-    <!-- Main Live Weather Card -->
-    <div id="weatherCardContainer">
-      <div class="weather-hero-card">
+    <nav aria-label="Breadcrumb" style="margin-bottom: 16px; font-size: 13px; color: var(--text-muted);"><a href="/index" style="color: var(--text-muted);">Home</a> &rsaquo; <a href="/countries" style="color: var(--text-muted);">Countries</a> &rsaquo; <span aria-current="page">Seville</span></nav>
+    <section id="weatherCardContainer" role="status" aria-label="Seville forecast">
+      <article class="weather-hero-card">
         <div class="card-head">
           <div class="city-title-group">
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Seville, Spain</span>
           </div>
-          <div class="updated-time">Connecting to MET Norway Live Telemetry...</div>
+          <div class="updated-time"></div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
-            <div class="weather-icon-large">
-              <svg viewBox="0 0 64 64" fill="none" class="w-icon"><circle cx="32" cy="32" r="16" fill="#FBBF24" /></svg>
-            </div>
+            <div class="weather-icon-large"><span class="wt-skeleton wt-skeleton-icon" aria-hidden="true"></span></div>
             <div class="temp-badge">
-              <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching live data...</span>
-              <span class="feels-label">Feels like --°C</span>
+              <span class="temp-big wt-skeleton wt-skeleton-temp" aria-hidden="true"></span>
+              <span class="cond-label wt-skeleton wt-skeleton-line" aria-hidden="true"></span>
+              <span class="feels-label wt-skeleton wt-skeleton-line" aria-hidden="true"></span>
             </div>
           </div>
-          <div class="metrics-grid">
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val">--%</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val">-- km/h</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val">--</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val">-- hPa</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val">-- km</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F59E0B" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></span><span class="metric-label">UV Index</span><span class="metric-val">--</span></div>
-          </div>
+          <div class="metrics-grid"><div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"></path></svg></span><span class="metric-label">Feels like</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div><div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div><div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div></div>
         </div>
-      </div>
-    </div>
-
-    <!-- 7-Day & 10-Day Projections Container -->
-    <div id="forecastContainer" style="margin-top: 24px;"></div>
-
-    <!-- Air Quality / Smog Block -->
-    <div id="aqiContainer" style="margin-top: 24px;"></div>
-
-    <!-- Live Doppler Radar & Satellite Map Section (Matching Reference Design) -->
-    <section class="radar-visual-card" aria-label="Live Weather Radar for Seville">
-      <div class="radar-card-header">
-        <div style="display: flex; align-items: center; gap: 10px;">
-          <span class="live-pulse-dot" aria-hidden="true"></span>
-          <div>
-            <h3 style="font-size: 17px; font-weight: 700; color: var(--text-main); margin: 0;">Live Doppler Weather Radar — Seville</h3>
-            <p style="font-size: 12px; color: var(--text-muted); margin: 2px 0 0 0;">Continuous satellite telemetry, precipitation reflectivity &amp; storm tracking</p>
-          </div>
-        </div>
-        <div class="radar-layer-pills" role="tablist">
-          <span class="radar-pill active" role="tab">Radar</span>
-          <span class="radar-pill" role="tab">Satellite</span>
-          <span class="radar-pill" role="tab">Precipitation</span>
-          <span class="radar-pill" role="tab">Wind Flow</span>
-        </div>
-      </div>
-
-      <div class="radar-viewport">
-        <img src="/images/maps-radar.webp" alt="Live Doppler Weather Radar and Satellite Cloud Imagery for Seville" width="1200" height="340" loading="lazy">
-        <div class="radar-badge-active">
-          <span style="display: inline-block; width: 8px; height: 8px; background: #22C55E; border-radius: 50%;"></span>
-          <span>DOPPLER RADAR • MET NORWAY TELEMETRY</span>
-        </div>
-        <div class="radar-scale-bar">
-          <span style="color: #94A3B8;">Precipitation Intensity:</span>
-          <div class="scale-grad"></div>
-          <span style="font-weight: 700; color: #EF4444;">Severe</span>
-        </div>
-      </div>
-
-      <div class="radar-card-footer">
-        <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 6px;">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          Continuous real-time sweep • Live MET Norway location telemetry
-        </span>
-        <a href="/countries" style="color: var(--primary); font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">
-          Explore Worldwide Radar Stations &rarr;
-        </a>
+      </article>
+    </section>
+    <section id="forecastContainer" style="margin-top: 24px;" role="status" aria-label="Seville seven-day forecast">
+      <div class="forecast-strip-section">
+        <div class="strip-header"><span class="strip-title">7-Day Forecast</span></div>
+        <div class="wt-skeleton-grid" style="margin-top:0"><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div></div>
       </div>
     </section>
-  
-
+    <section id="aqiContainer" style="margin-top: 24px;" role="status" aria-label="Seville air quality"><div style="background: var(--card-bg); border-radius: var(--card-radius); padding: 24px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><div style="display:flex;align-items:center;gap:20px;padding:8px 0 4px"><span class="wt-skeleton wt-skeleton-gauge" aria-hidden="true"></span><span style="flex:1;min-width:140px"><span class="wt-skeleton wt-skeleton-line" aria-hidden="true"></span><span class="wt-skeleton wt-skeleton-line" style="width:65%" aria-hidden="true"></span></span></div><div class="wt-skeleton-pills" aria-hidden="true"><span class="wt-skeleton wt-skeleton-pill"></span><span class="wt-skeleton wt-skeleton-pill"></span><span class="wt-skeleton wt-skeleton-pill"></span></div></div></section>
     <article class="seo-section" style="margin-top: 40px;">
-      <h2 class="seo-title">Seville Weather, Climate &amp; Meteorological Overview</h2>
-      <div class="seo-prose">
-        <p>
-          Welcome to the authoritative weather intelligence report for <strong>Seville</strong>, located in Andalusia, Spain (Coordinates: 37.3891°N, 5.9845°W; approximate elevation: 7 m). Seville stands on the banks of the River Guadalquivir in the low, flat valley of Andalusia, in southern Spain, between the Sierra Morena hills to the north and the plains that run down to the Atlantic. It is the capital of Andalusia and one of the largest cities in Spain, known for the Giralda tower, the Alcázar palace, the Triana quarter across the river, and streets lined with orange trees. Its low, inland valley position gives it a Mediterranean climate with very hot, dry summers and mild winters, and it is one of the hottest cities in Europe. Weather Tomorrow streams continuous high-resolution numerical forecasts computed by the Norwegian Meteorological Institute (MET Norway), ensuring that residents, travelers, and meteorologists receive verifiable data free from estimation bias.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Atmospheric &amp; Seasonal Patterns in Seville</h3>
-        <p>
-          Seville sits in a broad river valley that traps heat in summer and shelters the city from cooler sea air, so temperatures climb higher here than on the nearby coast. The Guadalquivir brings moisture to the surrounding farmland, but the valley floor is flat and open, and hot air from the interior of Spain settles over it for weeks at a time. Atlantic weather systems reach the city mainly in autumn and winter, bringing the year's rain, while in summer the Azores high pressure system parks over the region and keeps the sky clear. Warm winds from Africa can add extra heat in summer, and the river and the city's many shaded courtyards and fountains are the traditional answer to it.
-        </p>
-        <p>
-          Winters, from December to February, are mild and changeable, with cool nights, sunny days, and most of the year's rain falling in short, sometimes heavy spells. Spring is warm and bright, with orange blossom scenting the streets and the city's festivals filling the squares, though showers still arrive. Summers are very hot and dry, with long days of clear sky and warm nights that offer little relief, and the hottest weather usually arrives in July and August. Autumn stays warm well into October, with the first rains returning as Atlantic systems find their way back into the valley, and the air slowly cooling toward winter.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Hourly Breakdown &amp; 10-Day Extended Projections</h3>
-        <p>
-          To plan daily outdoor schedules, travel, or logistics in Seville, consult the hourly page, linked from the top menu. Temperatures follow a clear diurnal cycle, cooling between midnight and dawn before climbing after sunrise, and the hourly view shows exactly when rain is expected. The 10-day forecast extends your planning horizon with ensemble forecasts that track frontal transitions. Whether you are walking around the Alcázar, crossing the Triana Bridge, or heading to the María Luisa Park, the hourly curve is the fastest way to see how the day will unfold.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Seville Weather Tomorrow</h3>
-        <p>
-          For Seville weather tomorrow, this page shows tomorrow's forecast for Seville as soon as the latest MET Norway model run is available. The 10-day page includes tomorrow's expected high and low temperatures, rain in millimetres, humidity, and wind, so you can plan the next day without guessing. The forecast is recalculated every hour from fresh model data, which means the numbers you see for tomorrow stay current as the day approaches.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Seville Weather 10 Days — Extended Forecast</h3>
-        <p>
-          The seville weather 10 days outlook on the 10-day page covers ten full days for Seville, with a daily high and low temperature, expected rain in millimetres, average humidity, and the weather symbol for each day. The first three to five days carry the highest confidence, while days six to ten come from ensemble model runs that are refreshed hourly. A summary at the top of the 10-day view shows the period's maximum temperature, minimum temperature, average humidity, and total rain, so the whole stretch is visible at a glance.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Seville Weather Hourly</h3>
-        <p>
-          The hourly page lists temperature, humidity, wind speed, and precipitation hour by hour for Seville, together with a temperature curve that shows how the day rises and falls. This is the view to use before stepping out, because it shows the exact hours when rain is expected and when temperatures peak or drop. The hourly data comes from the same MET Norway model as the daily forecast, so the two views always agree with each other.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Seville Weather Rain</h3>
-        <p>
-          For seville weather rain, the forecast on this page reports rain as millimetres of expected precipitation rather than a percentage, because that is what the MET Norway model actually produces. The 7-day strip and the 10-day forecast both show the rain amount for each day, and the hourly page shows when during the day the rain is expected. Rain in Seville is concentrated in autumn and winter, when Atlantic systems bring most of the year's total in a few wet spells, and the long summer is almost completely dry. Summer rain is rare enough that a single thunderstorm can be the talk of the city, while winter rain can be heavy for a few hours and then give way to clear skies. The rain amounts on this page are shown in millimetres, and the hourly page shows when during the day the rain is expected, which matters most in the wet months when showers arrive suddenly.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Seville Weather 30 Days</h3>
-        <p>
-          For seville weather 30 days, the 10-day page provides a detailed 10-day forecast for Seville, which is the reliable range of the MET Norway model. Forecasts beyond ten days lose accuracy quickly because small changes in the atmosphere grow into large differences, so no honest source can promise exact daily temperatures a month ahead. The practical way to plan further out is to follow the 10-day outlook as it rolls forward each day, since every new model run extends the reliable window by another day.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Seville weather today — Current Conditions</h3>
-        <p>
-          For seville weather today, the current conditions card at the top of this page shows the live temperature for Seville, what it feels like, humidity, wind speed and direction, atmospheric pressure, and visibility. The card also shows the current weather symbol, so the present conditions are clear in one glance without reading a table. Below the card, four tiles summarise feels-like temperature, humidity, wind, and the UV index, and the line underneath gives the day's high and low. Every value comes from the MET Norway model for the exact coordinates of Seville, and the card refreshes whenever the page loads with the newest model run. Summers are very hot and dry with clear skies, and winters are mild with sunny days and most of the year's rain.
-        </p>
-
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Seville Weather</h3>
-
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Seville weather today?</p>
-          <p>This page shows the live forecast for Seville, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather in Seville?</p>
-          <p>This page shows the live forecast for Seville, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Seville weather forecast?</p>
-          <p>This page shows the live forecast for Seville, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Weather today Seville?</p>
-          <p>This page shows the live forecast for Seville, with current conditions and a 7-day strip from the MET Norway model, refreshed hourly. The hourly and 10-day forecasts are on their own pages, linked from the top menu.</p>
-        </div>
-
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Seville weather tomorrow?</p>
-          <p>Tomorrow's forecast for Seville is in the 7-day strip on this page, with the expected high and low, rain in millimetres, humidity, and wind. The full 10-day forecast is on the 10-day page, linked from the top menu. It updates every hour from the latest MET Norway model run.</p>
-        </div>
-
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Seville weather hourly?</p>
-          <p>The hourly page lists temperature, humidity, wind, and precipitation hour by hour for Seville, with a temperature curve showing how the day rises and falls.</p>
-        </div>
-
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Seville weather 10 days?</p>
-          <p>The 10-day page shows a full 10-day forecast for Seville, with daily highs and lows, rain in millimetres, average humidity, and a period summary.</p>
-        </div>
-
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Seville weather rain?</p>
-          <p>Rain for Seville is shown in millimetres on the 7-day strip, the 10-day forecast, and the hourly breakdown.</p>
-        </div>
-<!-- Internal Links to Other Major World Cities -->
-        <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-color);">
-          <h4 style="font-size: 16px; font-weight: 700; margin-bottom: 12px;">Explore Other Major World Cities</h4>
-          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-            
-              <a href="/united-kingdom/london" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> London (United Kingdom)
-              </a>
-              <a href="/pakistan/karachi" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Karachi (Pakistan)
-              </a>
-            
-              <a href="/usa/new-york" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> New York (United States)
-              </a>
-            
-              <a href="/japan/tokyo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Tokyo (Japan)
-              </a>
-            
-              <a href="/france/paris" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Paris (France)
-              </a>
-            
-              <a href="/united-arab-emirates/dubai" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Dubai (United Arab Emirates)
-              </a>
-            
-              <a href="/australia/sydney" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Sydney (Australia)
-              </a>
-            
-              <a href="/canada/toronto" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Toronto (Canada)
-              </a>
-            
-              <a href="/germany/berlin" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Berlin (Germany)
-              </a>
-            
-              <a href="/italy/rome" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Rome (Italy)
-              </a>
-            
-              <a href="/singapore/singapore" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Singapore (Singapore)
-              </a>
-            
-              <a href="/turkey/istanbul" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Istanbul (Turkey)
-              </a>
-            
-              <a href="/saudi-arabia/riyadh" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Riyadh (Saudi Arabia)
-              </a>
-            
-              <a href="/egypt/cairo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Cairo (Egypt)
-              </a>
-            
-              <a href="/spain/madrid" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Madrid (Spain)
-              </a>
-            
-          </div>
-        </div>
-      </div>
+      <h2 class="seo-title">Seville Heat, Orange Trees and Guadalquivir Weather</h2>
+      <section class="seo-prose">
+<p>Seville stands low and inland on the Guadalquivir river in Andalusia, so sea air softens a summer afternoon less here than on the coast. The old town answers that heat with narrow shaded lanes, courtyards, fountains and rows of orange trees, while Triana waits across the river. For Seville weather today, the first card shows the heat to plan around, and tomorrow's high tells you when to hide from the sun.</p>
+        <p><a href="https://www.met.no/" rel="noopener">MET Norway</a> model data sits behind the cards above, set for the Guadalquivir valley. In this city the gap between a pleasant morning and a punishing afternoon can decide the whole plan, so read today's feels-like figure for today and tomorrow's high and rain amount in millimetres for tomorrow.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">How Should You Plan a Seville Day Around the Heat?</h3>
+        <p>Plan exposed walking for the edges of the day: a morning crossing to Triana for ceramics and market streets, then shaded lanes and courtyards when the sun is high. María Luisa Park and the Plaza de España are kinder early or late, when tree shade covers more of the paths.</p>
+        <p>Winter asks for the opposite care: cool mornings, mild afternoons and a chance of rain, so layers beat one heavy coat. In every season, plan the siesta hours around tomorrow's high and rain amount, and use today's feels-like figure only for today.</p>
+      
+        <p>Read Seville weather tomorrow in three parts: humidity and wind from today's card, the high and rain figure from tomorrow's, and the remaining days for the trend. Evening walks run on Seville local time, Europe/Madrid: CET (UTC+1) in winter, CEST (UTC+2) in summer.</p>
+        <p>For official warnings during heavy rain or extreme heat, follow <a href="https://www.aemet.es/en/eltiempo/prediccion/municipios/sevilla-id41091" rel="noopener">AEMET, Spain's State Meteorological Agency</a>, alongside these model figures. If your trip continues south-east to <a href="/spain/malaga">Malaga</a> on the coast or north-east to <a href="/spain/barcelona">Barcelona</a>, check those cards too, since sea air can change the feel of a day.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Seville Rain Tomorrow: When Does It Matter Most?</h3>
+        <p>Seville rain tomorrow is a seasonal question before it is a daily one. Summer rain is uncommon under long clear spells, so a wet figure then is worth noticing. From autumn into winter, Atlantic systems reach the Guadalquivir valley and bring most of the year's rain, sometimes in a heavy spell between sunny days.</p>
+        <p>Use the millimetre figure on tomorrow's card as your guide, and keep covered plans ready in the wet months: the cathedral, a museum, or tapas under an awning instead of a river walk. If dust or poor air drifts over the valley in a dry spell, check the <a href="/aqi">AQI</a> first if a riverside run is the plan.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">What Is Spring Like in Seville, From Semana Santa to Feria?</h3>
+        <p>Spring is the season Seville shows off. Orange blossom scents the streets, Semana Santa processions move slowly through the old town, and the Feria fairground fills with tents, music and horses. Days are often warm and bright, which is why crowds plan outdoor hours with confidence.</p>
+        <p>Confidence still needs a check, because spring showers can arrive and wet a procession route or a fairground afternoon. Look at the rain figure the day before and keep a light layer for the evening. A side trip to <a href="/spain/valencia">Valencia</a> on the Mediterranean coast can feel breezier than inland Seville in the same week.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Seville Temperature Tomorrow: Why Check the Low as Well as the High?</h3>
+        <p>For Seville temperature tomorrow, look at the high and the low together, not only at the afternoon high. In summer the city runs on a siesta rhythm for a reason: sightseeing early, shutters closed and streets quiet through the hottest hours, then squares and river walks filling again once the sun drops.</p>
+        <p>The long-term record shows why: <a href="https://www.aemet.es/en/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?k=arn&amp;l=5783" rel="noopener">AEMET climate values for the Sevilla Aeropuerto station (1981–2010)</a> average a July high of 36.0°C and low of 20.3°C with only 2 mm of rain, against 99 mm in December, the wettest month, in an average year of 539 mm. Copy that rhythm rather than fighting it. See the Alcázar gardens or climb the Giralda in the morning, keep water with you, and save a long lunch or a rest for midday. Travellers heading on to <a href="/spain/madrid">Madrid</a> will find a higher, drier capital where summer nights usually cool more than they do here.</p>
+        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Siesta Heat, Winter Rain and Spring Crowds: Seville Questions</h3>
+<article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">Will Seville heat tomorrow change a sightseeing day?</h4>
+          <p>In summer it can. Check tomorrow's high and low, see the Alcázar and the cathedral early, then rest in shade through the siesta hours and go out again in the cooler evening.</p>
+        </article>
+<article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">When does Seville rain tomorrow matter most?</h4>
+          <p>Mostly from autumn into winter, when Atlantic systems bring the year's main rain. Summers are usually dry, so a wet figure on tomorrow's card then deserves a second look before outdoor plans.</p>
+        </article>
+<article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">What is spring weather like for Semana Santa and Feria?</h4>
+          <p>Spring is often warm and bright, with orange blossom on the street trees, but showers can still arrive. For Semana Santa processions or the Feria fairground, check the rain figure the day before.</p>
+        </article>
+<article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">What should visitors carry for a Seville day out?</h4>
+          <p>In summer carry water, a hat and sunscreen, and plan shade at midday. In winter a warm layer for cool mornings and a small umbrella for a passing shower are usually enough.</p>
+        </article>
+      </section>
     </article>
   </main>
-
-  <!-- Site Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
-          <p class="footer-desc">
-            Accurate, real-time meteorological intelligence and multi-day forecasts for countries and cities worldwide.
-          </p>
-          <div class="footer-attribution">
-            Data from MET Norway (api.met.no, CC BY 4.0)
-          </div>
-          <div style="font-size: 11px; color: #64748B; margin-top: 2px;">
-            Search data © OpenStreetMap contributors
-          </div>
+          <p class="footer-desc">Seville forecasts for Guadalquivir walks, Triana evenings, orange-tree streets and siesta-hour shade.</p>
+          <div class="footer-attribution">Data from MET Norway (api.met.no, CC BY 4.0)</div>
+          <div style="font-size: 11px; color: #64748B; margin-top: 2px;">Search data © OpenStreetMap contributors</div>
         </div>
-
         <div>
           <h4 class="footer-col-title">Navigation</h4>
           <ul class="footer-links">
             <li><a href="/index" class="footer-link">Home</a></li>
             <li><a href="/forecast-10day" class="footer-link">10-Day Forecast</a></li>
-            <li><a href="/hourly" class="footer-link">Hourly Forecast</a></li>
             <li><a href="/aqi" class="footer-link">AQI &amp; Smog</a></li>
             <li><a href="/blog" class="footer-link">Blog</a></li>
           </ul>
         </div>
-
         <div>
           <h4 class="footer-col-title">Company</h4>
           <ul class="footer-links">
             <li><a href="/about" class="footer-link">About Us</a></li>
+            <li><a href="/contact" class="footer-link">Contact</a></li>
             <li><a href="/privacy" class="footer-link">Privacy Policy</a></li>
             <li><a href="/terms" class="footer-link">Terms of Service</a></li>
             <li><a href="/disclaimer" class="footer-link">Disclaimer</a></li>
           </ul>
         </div>
-
         <div>
           <h4 class="footer-col-title">Worldwide Coverage</h4>
-          <div class="footer-desc" style="font-size: 13px;">
-            Weather forecasts for cities in Pakistan and around the world.
-          </div>
-</div>
+          <div class="footer-desc" style="font-size: 13px;">Weather forecasts for cities in Pakistan and around the world.</div>
+        </div>
       </div>
-
-      <div class="footer-bottom">
-        <div>© 2026 Weather Tomorrow. All rights reserved.</div>
-      </div>
+      <div class="footer-bottom"><div>© 2026 Weather Tomorrow. All rights reserved.</div></div>
     </div>
   </footer>
-
   <script src="/js/theme.js"></script>
   <script src="/js/config.js?v=3"></script>
   <script src="/js/i18n.js?v=3"></script>
