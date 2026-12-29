@@ -5,21 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" href="/images/logo.png">
   <link rel="apple-touch-icon" href="/images/logo.png">
-  <title>Virginia Beach Weather Tomorrow: Wind, Rain & Temperature</title>
-  <meta name="description" content="Virginia Beach weather tomorrow with temperature, rain, humidity and coastal wind, plus a 7-day Atlantic outlook from MET Norway. Check the beach wind first.">
+  <title>Virginia Beach Weather Tomorrow: Atlantic Coast 7-Day Guide</title>
+  <meta name="description" content="Virginia Beach weather tomorrow with seven-day highs, lows and rain for the boardwalk, Sandbridge and Chesapeake Bay, plus wind on today’s card.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.weathertomorrow.website/usa/virginia-beach">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Virginia Beach Weather Tomorrow: Wind, Rain & Temperature">
-  <meta property="og:description" content="Virginia Beach weather tomorrow with temperature, rain, humidity and coastal wind, plus a 7-day Atlantic outlook from MET Norway. Check the beach wind first.">
+  <meta property="og:title" content="Virginia Beach Weather Tomorrow: Atlantic Coast 7-Day Guide">
+  <meta property="og:description" content="Virginia Beach weather tomorrow with seven-day highs, lows and rain for the boardwalk, Sandbridge and Chesapeake Bay, plus wind on today’s card.">
   <meta property="og:url" content="https://www.weathertomorrow.website/usa/virginia-beach">
-  <meta property="og:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
 
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Virginia Beach Weather — Weather Tomorrow">
-  <meta name="twitter:description" content="Current Virginia Beach weather forecast, current conditions, and 7-day outlook.">
-  <meta name="twitter:image" content="https://www.weathertomorrow.website/images/hero-mountain-lake.webp">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Virginia Beach Weather Tomorrow: Atlantic Coast 7-Day Guide">
+  <meta name="twitter:description" content="Virginia Beach weather tomorrow with seven-day highs, lows and rain for the boardwalk, Sandbridge and Chesapeake Bay, plus wind on today’s card.">
 
   <script>try{var __wt=localStorage.getItem('wt-theme');if(__wt==='dark'||__wt==='light')document.documentElement.setAttribute('data-theme',__wt);}catch(e){}</script>
   <link rel="stylesheet" href="/css/styles.css?v=blog2">
@@ -58,50 +56,34 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is the weather like in Virginia Beach today?",
+          "name": "Does it snow in Virginia Beach?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The forecast card at the top of this page shows the current forecast for Virginia Beach, including temperature, feels-like temperature, humidity, and wind speed. The data comes from the MET Norway model for the selected forecast coordinates near Virginia Beach city center. Below the card, the 7-day strip shows the week ahead."
+            "text": "Snow does fall in some winters, although it often melts quickly near the ocean. The NOAA Norfolk International Airport averages for 1991 to 2020 record 15.7 centimeters of snow in a year, with January the snowiest month at 8.1 centimeters."
           }
         },
         {
           "@type": "Question",
-          "name": "How good is the Virginia Beach forecast for the next days?",
+          "name": "Which month is wettest in Virginia Beach?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Days one to three are generally the most reliable, with temperature and general rain or storm patterns usually close to what is observed. Days four onwards show the likely trend rather than exact detail, as forecast uncertainty grows further ahead."
+            "text": "July is the wettest month in the NOAA Norfolk International Airport averages for 1991 to 2020, with 154.4 millimeters of precipitation, out of 1,249.2 millimeters in a year. Rain is spread through all seasons on this coast."
           }
         },
         {
           "@type": "Question",
-          "name": "Where can I see the 10-day forecast for Virginia Beach?",
+          "name": "Why does the oceanfront feel cooler than inland in summer?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The 10-day forecast for Virginia Beach is on the 10-day page, linked from the top menu. It shows a daily high and low, rain in millimetres, average humidity, and a weather symbol for each day, plus a summary of the whole period."
+            "text": "The Atlantic warms more slowly than the land, so a sea breeze pushes cooler ocean air onto the boardwalk on many summer afternoons. Streets further inland miss that breeze and feel the full heat and humidity."
           }
         },
         {
           "@type": "Question",
-          "name": "Where can I see the hourly weather for Virginia Beach?",
+          "name": "Are Norfolk averages the same as the forecast for Virginia Beach?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The hourly weather for Virginia Beach is on the hourly page, linked from the top menu. It lists temperature, humidity, wind, and rain hour by hour, with a temperature curve that shows how each day rises and falls."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does it get very hot in Virginia Beach?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Virginia Beach gets hot in summer, and damp air can make the heat feel stronger. Mornings and evenings are cooler, and ocean breezes help near the beach. Shade, water, and a morning plan help on the hottest days."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "When is hurricane season in Virginia Beach?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hurricane season runs from June to November. Virginia Beach watches storm news in those months, and a storm can bring rain, wind, and high water even if it stays out at sea. Follow local warnings at once when a storm is near."
+            "text": "The Norfolk International Airport station is in neighboring Norfolk, inland from the oceanfront, so its 1991 to 2020 averages are a guide to the area climate rather than a reading for the beach on a given day. For the forecast itself use the cards above."
           }
         }
       ]
@@ -115,13 +97,29 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Weather Tomorrow">
   <script src="/pwa.js" defer></script>
+  <style>
+    .wt-skeleton{position:relative;overflow:hidden;background:var(--border-color);border-radius:8px;color:transparent!important}
+    .wt-skeleton::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);animation:wt-shimmer 1.4s infinite}
+    @keyframes wt-shimmer{100%{transform:translateX(100%)}}
+    .wt-skeleton-line{display:block;height:14px;margin:8px 0}
+    .wt-skeleton-temp{display:block;width:150px;max-width:70%;height:52px;margin:6px 0}
+    .wt-skeleton-icon{display:block;width:72px;height:72px;border-radius:50%}
+    .metric-item .wt-skeleton-line{width:64px}
+    .wt-skeleton-gauge{flex:0 0 auto;width:132px;height:132px;border-radius:50%}
+    .wt-skeleton-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+    .wt-skeleton-pill{width:128px;height:38px;border-radius:99px}
+    .wt-skeleton-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-top:16px}
+    .wt-skeleton-card{min-height:118px;border:1px solid var(--border-color);border-radius:12px;padding:16px;background:var(--card-bg)}
+    @media (prefers-reduced-motion:reduce){.wt-skeleton::after{animation:none}}
+    .seo-prose a{color:var(--accent-blue,#2563EB);text-decoration:underline;text-underline-offset:2px}
+  </style>
 </head>
 <body>
 
   <!-- Site Header -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="/index" class="brand" aria-label="Weather Tomorrow Home">
+      <a href="/" class="brand" aria-label="Weather Tomorrow Home">
         <div class="brand-icon">
           <img src="/images/logo.png" alt="Weather Tomorrow logo" width="34" height="34">
         </div>
@@ -129,9 +127,8 @@
       </a>
 
       <nav class="main-nav" aria-label="Main Navigation">
-        <a href="/index" class="nav-link">Home</a>
-        <a href="/forecast-10day" class="nav-link">10-Day</a>
-        <a href="/hourly" class="nav-link">Hourly</a>
+        <a href="/" class="nav-link">Home</a>
+        <a href="/countries" class="nav-link">Countries</a>
         <a href="/aqi" class="nav-link">AQI/Smog</a>
         <a href="/about" class="nav-link">About</a>
         <a href="/blog" class="nav-link">Blog</a>
@@ -154,9 +151,8 @@
 
     <!-- Mobile Drawer -->
     <div id="mobileDrawer" class="mobile-drawer" role="menu">
-      <a href="/index" class="mobile-nav-link">Home</a>
-      <a href="/forecast-10day" class="mobile-nav-link">10-Day</a>
-      <a href="/hourly" class="mobile-nav-link">Hourly</a>
+      <a href="/" class="mobile-nav-link">Home</a>
+      <a href="/countries" class="mobile-nav-link">Countries</a>
       <a href="/aqi" class="mobile-nav-link">AQI/Smog</a>
       <a href="/about" class="mobile-nav-link">About</a>
       <a href="/blog" class="mobile-nav-link">Blog</a>
@@ -166,12 +162,12 @@
   </header>
 
   <!-- City Page Banner -->
-  <section class="page-banner">
+  <section class="page-banner" style="background:linear-gradient(135deg,#0c4a6e,#0284c7 55%,#eab308);">
     <div class="container">
       <div class="banner-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="white" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></div>
       <h1 class="banner-title">Virginia Beach Weather Tomorrow</h1>
-      <p class="banner-subtitle">Check Virginia Beach weather today. See the current temperature, rain, humidity, and wind for Virginia Beach, United States, from MET Norway. The 7-day outlook is on this page, and the hourly and 10-day forecasts are one click away.</p>
-      <p class="banner-subtitle">Virginia Beach • United States</p>
+      <p class="banner-subtitle">Atlantic surf, Chesapeake Bay calm and Back Bay marshes give this coast sea breezes and coastal storms.</p>
+      <p class="banner-subtitle">Virginia Beach • Virginia, United States</p>
 
       <div class="banner-search-wrap">
         <div class="search-container" style="max-width: 520px; width: 100%; margin-bottom: 0;">
@@ -187,219 +183,82 @@
   </section>
 
   <main class="container" style="margin-top: 30px; margin-bottom: 50px;">
+    <nav aria-label="Breadcrumb" style="margin-bottom: 16px; font-size: 13px; color: var(--text-muted);"><a href="/" style="color: var(--text-muted);">Home</a> &rsaquo; <a href="/countries" style="color: var(--text-muted);">Countries</a> &rsaquo; <span aria-current="page">Virginia Beach</span></nav>
     <!-- Main Weather Card -->
-    <div id="weatherCardContainer">
-      <div class="weather-hero-card">
+    <section id="weatherCardContainer" role="status" aria-label="Virginia Beach weather forecast">
+      <article class="weather-hero-card">
         <div class="card-head">
           <div class="city-title-group">
             <span class="location-pin"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#2563EB" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>
             <span class="city-name">Virginia Beach, United States</span>
           </div>
-          <div class="updated-time">Loading weather data...</div>
+          <div class="updated-time"></div>
         </div>
         <div class="card-body-row">
           <div class="current-left">
-            <div class="weather-icon-large">
-              <svg viewBox="0 0 64 64" fill="none" class="w-icon"><circle cx="32" cy="32" r="16" fill="#FBBF24" /></svg>
-            </div>
+            <div class="weather-icon-large"><span class="wt-skeleton wt-skeleton-icon" aria-hidden="true"></span></div>
             <div class="temp-badge">
-              <span class="temp-big">--°C</span>
-              <span class="cond-label">Fetching forecast data...</span>
-              <span class="feels-label">Feels like --°C</span>
+              <span class="temp-big wt-skeleton wt-skeleton-temp" aria-hidden="true"></span>
+              <span class="cond-label wt-skeleton wt-skeleton-line" aria-hidden="true"></span>
+              <span class="feels-label wt-skeleton wt-skeleton-line" aria-hidden="true"></span>
             </div>
           </div>
-          <div class="metrics-grid">
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val">--%</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val">-- km/h</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg></span><span class="metric-label">Wind Direction</span><span class="metric-val">--</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"></path></svg></span><span class="metric-label">Pressure</span><span class="metric-val">-- hPa</span></div>
-            <div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="metric-label">Visibility</span><span class="metric-val">-- km</span></div>
-          </div>
+          <div class="metrics-grid"><div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"></path></svg></span><span class="metric-label">Feels like</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div><div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span><span class="metric-label">Humidity</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div><div class="metric-item"><span class="metric-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#38BDF8" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg></span><span class="metric-label">Wind Speed</span><span class="metric-val wt-skeleton wt-skeleton-line" aria-hidden="true"></span></div></div>
         </div>
-      </div>
-    </div>
+      </article>
+    </section>
 
-    <!-- 7-Day & 10-Day Projections Container -->
-    <div id="forecastContainer" style="margin-top: 24px;"></div>
+    <!-- 7-Day Forecast Container -->
+    <section id="forecastContainer" style="margin-top: 24px;" role="status" aria-label="Virginia Beach seven-day forecast">
+      <div class="forecast-strip-section">
+        <div class="strip-header"><span class="strip-title">7-Day Forecast</span></div>
+        <div class="wt-skeleton-grid" style="margin-top:0"><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div></div>
+      </div>
+    </section>
 
     <!-- Air Quality / Smog Block -->
-    <div id="aqiContainer" style="margin-top: 24px;"></div>
+    <section id="aqiContainer" style="margin-top: 24px;" role="status" aria-label="Virginia Beach air quality"><div style="background: var(--card-bg); border-radius: var(--card-radius); padding: 24px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><div style="display:flex;align-items:center;gap:20px;padding:8px 0 4px"><span class="wt-skeleton wt-skeleton-gauge" aria-hidden="true"></span><span style="flex:1;min-width:140px"><span class="wt-skeleton wt-skeleton-line" aria-hidden="true"></span><span class="wt-skeleton wt-skeleton-line" style="width:65%" aria-hidden="true"></span></span></div><div class="wt-skeleton-pills" aria-hidden="true"><span class="wt-skeleton wt-skeleton-pill"></span><span class="wt-skeleton wt-skeleton-pill"></span><span class="wt-skeleton wt-skeleton-pill"></span></div></div></section>
 
     <article class="seo-section" style="margin-top: 40px;">
-      <h2 class="seo-title">Weather Tomorrow Virginia Beach</h2>
-      <div class="seo-prose">
-        <p>
-          Welcome to the weather report for <strong>Virginia Beach</strong>, in Virginia, United States (Coordinates: 36.7553°N, 76.0597°W). Virginia Beach sits on the Atlantic coast, where the ocean meets Chesapeake Bay. It is known for its long boardwalk, wide sandy beach, and resort area. The city is south-east of <a href="/usa/richmond">Richmond</a> and close to the North Carolina border.
-        </p>
-        <p>
-          Virginia Beach weather is warm and damp in summer, with sea breezes, and mild in winter. Summer afternoons often bring thunder and heavy rain that clears fast. The sea keeps nights warm, and ocean breezes can cool the beach in the late day. This page shows forecast data from the Norwegian Meteorological Institute (<a href="https://www.met.no/" rel="noopener">MET Norway</a>), so the forecast here comes from fresh model data, not guesswork.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Virginia Beach at Night and in the Morning</h3>
-        <p>
-          Nights in Virginia Beach stay warm in summer, with damp air and a chance of late thunder. Winter nights are cooler and often clear, and mornings can start fresh by the water. Early walks feel quiet on the boardwalk, while evenings suit outdoor dining near the beach.
-        </p>
-        <p>
-          Morning sun is strong, so plan beach time early in summer. Check the night forecast before late boat or beach plans. A clear dawn often gives calm ocean water and bright light over the city.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">What to Wear in Virginia Beach</h3>
-        <p>
-          Light, loose clothes suit Virginia Beach for most of the year, with a hat, sun cream, and water for strong sun. Short sleeves work on most days, and sandals suit the beach and the boardwalk. A light jacket helps on cool winter evenings and in strong air conditioning.
-        </p>
-        <p>
-          In summer, add a rain jacket or umbrella for afternoon showers, and wear shoes that can cope with wet paths. In winter, add a warmer layer for mornings by the water. Check the card each morning, because a front can change the feel of the day.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Ocean, Boardwalk and Storm Season</h3>
-        <p>
-          Virginia Beach sits on the Atlantic coast, so sea air shapes its weather all year. Sea breezes meet warm land air in summer and help storms grow. The hurricane season runs from June to November, and people in Virginia Beach watch storm news in those months. A storm far out at sea can still bring rain, wind, and high water to the coast.
-        </p>
-        <p>
-          When a storm is near, follow local warnings at once and do not drive through flood water. On calm days, the ocean gives warm breezes and bright skies. Check the forecast each morning in storm season, and keep plans loose when a storm track is not yet clear.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Virginia Beach Weather Today</h3>
-        <p>
-          Virginia Beach weather today is shown on the forecast card at the top of this page. It shows the current temperature, what it feels like, humidity, and wind speed. At the beach, the feels-like number matters because damp air and strong sun can make warm days feel hotter.
-        </p>
-        <p>
-          If you want to know tomorrow's weather, look at the 7-day strip below the forecast card. It shows each coming day with a high and a low, rain in millimetres, and a weather symbol. Virginia Beach weather tomorrow often means warm sun in the morning and a chance of thunder in the afternoon. For the full ten days, the 10-day page extends the view, and the hourly page shows how each day rises and falls.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Best Time to Visit Virginia Beach</h3>
-        <p>
-          Late spring and early autumn are often the best times to visit Virginia Beach for warm days and clear skies. The days are warm, the nights are cool, and the ocean stays warm. Summer suits beach trips if you plan around afternoon storms.
-        </p>
-        <p>
-          If your trip is fixed for summer, plan outdoor time for the morning and keep water close. Travellers heading north to <a href="/usa/baltimore">Baltimore</a> should expect a similar coastal climate, with its own bay breezes. Check the card each morning before beach or boat plans.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Virginia Beach Weather in Spring and Autumn</h3>
-        <p>
-          Spring in Virginia Beach is warm and bright, with more sun and less rain than summer. Flowers bloom, and days grow longer. Autumn stays warm, with hot days at first and cooler, drier air later in the season. Both seasons suit the boardwalk, parks, and beach trips.
-        </p>
-        <p>
-          The weather can still change fast in spring and autumn, with a shower or a cool front. A light rain jacket and a layer for evenings are good choices. A daily check helps before beach trips, boat trips, or a day on the boardwalk.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather in Virginia Beach in Winter</h3>
-        <p>
-          Winter in Virginia Beach is mild, with cool mornings and cool, bright days. Frost is possible, and cold fronts can bring a few cold, windy days, but long cold spells are not common. The ocean keeps the coast warmer than inland towns on cold nights.
-        </p>
-        <p>
-          A jacket is often enough in Virginia Beach in winter, with a warmer layer for cool evenings by the water. Check the card before you leave, because a front can drop the day temperature for a short time. Rain is possible in winter, and a coastal storm can bring wind and high water.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Weather Forecast Virginia Beach United States</h3>
-        <p>
-          The weather forecast Virginia Beach United States is built from the MET Norway Locationforecast model. For locations outside the Nordic region, Locationforecast updates forecasts every six hours. The forecast card shows current conditions. The 7-day strip shows the week ahead. The 10-day page and the hourly page add detail, with daily summaries and hour-by-hour values. Rain is shown in millimetres, which is the amount the model expects. Weather symbols show sun, cloud, rain, and storms at a glance. Nothing on this page is typed in by hand, and no value is a guess.
-        </p>
-        <p>
-          Virginia Beach weather is warm, damp, and bright, with summer storms and mild winters. Travellers heading south-west to <a href="/usa/charlotte">Charlotte</a> should expect a similar warm climate, with its own coastal breezes. Use the 7-day strip to plan the week, the hourly page to plan the day, and the 10-day page to look further ahead. Check the page in the morning, and check it again before you head out, because a front or a sea breeze can change the day fast.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Boardwalk, Beach and First Landing</h3>
-        <p>
-          The boardwalk runs by the beach in the heart of Virginia Beach, and it is best in the morning or in the cool of the evening. First Landing State Park sits where the bay meets the ocean, with trails, dunes, and quiet beaches. The ocean stays warm for much of the summer, and the bay side suits calm swims.
-        </p>
-        <p>
-          On hot days, take breaks in the shade and drink water often. On storm days, follow beach advice and leave open water at once if lightning is near. A morning start helps you enjoy the beach before afternoon rain.
-        </p>
-        <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Virginia Beach Weather in Summer</h3>
-        <p>
-          Summer in Virginia Beach is hot, damp, and bright, with strong sun and warm nights. Thunderstorms build most afternoons, with heavy rain, lightning, and gusty wind. Mornings are often the best time for beach plans, before clouds build. Evenings stay warm, and the ocean breeze helps near the water.
-        </p>
-        <p>
-          Virginia Beach weather tomorrow in summer needs a quick check before plans are fixed. Plan beach and boardwalk time for the morning, and keep an indoor plan ready for the afternoon. Drink water through the day, and use shade and sun cream. The hourly page helps you see when rain may arrive.
-        </p>
-
-        <p>
-          For weather in Virginia Beach tomorrow, Atlantic wind and passing rain shape the coast, and the Virginia Beach temperature tomorrow feels cooler when the sea breeze is strong. You can also compare <a href="/usa/tampa">Tampa weather tomorrow</a> and <a href="/usa/st-louis">St. Louis weather tomorrow</a> before you plan a trip.
-        </p>
-        <h4 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Virginia Beach Weather</h4>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">What is the weather like in Virginia Beach today?</p>
-          <p>The forecast card at the top of this page shows the current forecast for Virginia Beach, including temperature, feels-like temperature, humidity, and wind speed. The data comes from the MET Norway model for the selected forecast coordinates near Virginia Beach city center. Below the card, the 7-day strip shows the week ahead.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">How good is the Virginia Beach forecast for the next days?</p>
-          <p>Days one to three are generally the most reliable, with temperature and general rain or storm patterns usually close to what is observed. Days four onwards show the likely trend rather than exact detail, as forecast uncertainty grows further ahead.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where can I see the 10-day forecast for Virginia Beach?</p>
-          <p>The 10-day forecast for Virginia Beach is on the 10-day page, linked from the top menu. It shows a daily high and low, rain in millimetres, average humidity, and a weather symbol for each day, plus a summary of the whole period.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Where can I see the hourly weather for Virginia Beach?</p>
-          <p>The hourly weather for Virginia Beach is on the hourly page, linked from the top menu. It lists temperature, humidity, wind, and rain hour by hour, with a temperature curve that shows how each day rises and falls.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">Does it get very hot in Virginia Beach?</p>
-          <p>Virginia Beach gets hot in summer, and damp air can make the heat feel stronger. Mornings and evenings are cooler, and ocean breezes help near the beach. Shade, water, and a morning plan help on the hottest days.</p>
-        </div>
-        <div style="margin-bottom: 14px;">
-          <p style="font-weight: 700; color: var(--text-main); margin-bottom: 4px;">When is hurricane season in Virginia Beach?</p>
-          <p>Hurricane season runs from June to November. Virginia Beach watches storm news in those months, and a storm can bring rain, wind, and high water even if it stays out at sea. Follow local warnings at once when a storm is near.</p>
-        </div>
-<!-- Internal Links to Other Major World Cities -->
-        <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-color);">
-          <h4 style="font-size: 16px; font-weight: 700; margin-bottom: 12px;">Explore Other Major World Cities</h4>
-          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-            
-              <a href="/united-kingdom/london" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> London (United Kingdom)
-              </a>
-              <a href="/pakistan/karachi" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Karachi (Pakistan)
-              </a>
-            
-              <a href="/usa/new-york" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> New York (United States)
-              </a>
-            
-              <a href="/japan/tokyo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Tokyo (Japan)
-              </a>
-            
-              <a href="/france/paris" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Paris (France)
-              </a>
-            
-              <a href="/united-arab-emirates/dubai" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Dubai (United Arab Emirates)
-              </a>
-            
-              <a href="/australia/sydney" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Sydney (Australia)
-              </a>
-            
-              <a href="/canada/toronto" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Toronto (Canada)
-              </a>
-            
-              <a href="/germany/berlin" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Berlin (Germany)
-              </a>
-            
-              <a href="/italy/rome" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Rome (Italy)
-              </a>
-            
-              <a href="/singapore/singapore" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Singapore (Singapore)
-              </a>
-            
-              <a href="/turkey/istanbul" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Istanbul (Turkey)
-              </a>
-            
-              <a href="/saudi-arabia/riyadh" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Riyadh (Saudi Arabia)
-              </a>
-            
-              <a href="/egypt/cairo" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Cairo (Egypt)
-              </a>
-            
-              <a href="/spain/madrid" class="badge-card" style="padding: 8px 14px; font-size: 13px; text-decoration: none;">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-2px;display:inline-block;margin-right:4px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"></path><circle cx="12" cy="9" r="2.5"></circle></svg> Madrid (Spain)
-              </a>
-            
-          </div>
-        </div>
-      </div>
+      <h2 class="seo-title">Oceanfront Boardwalk, Chesapeake Bay and Coastal Storms</h2>
+      <section class="seo-prose">
+        <p>Virginia Beach stretches along the Atlantic where the Chesapeake Bay meets the ocean, with the resort boardwalk and fishing pier at the oceanfront, calmer bay beaches near the Lynnhaven Inlet, and quieter Sandbridge and Back Bay to the south. The ocean softens both summer heat and winter cold, but it also feeds humidity, sea breezes and the coastal storms that can roll in from the Atlantic.</p>
+        <p>Before a boardwalk walk, a beach day at Sandbridge or a boat trip on the bay, check Virginia Beach weather tomorrow on tomorrow’s card for the high, the low and the rain figure. Today’s card is the one that carries the feels-like temperature, humidity and wind speed, and the wind figure matters here because an onshore breeze can make the beach feel much cooler than the town. Forecast figures on these cards are drawn from <a href="https://www.met.no/" rel="noopener">MET Norway</a> model data, and forecasts can change, so look again before going out on the water.</p>
+<h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Virginia Beach Temperature Tomorrow Against Norfolk Averages</h3>
+        <p>Norfolk airport averages put Virginia Beach temperature tomorrow against the usual coastal season. In the <a href="https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&amp;startDate=0001-01-01&amp;endDate=9996-12-31&amp;stations=USW00013737&amp;format=pdf" rel="noopener">NOAA climate averages for the Norfolk International Airport station</a> in neighboring Norfolk, covering 1991 to 2020, January averages a high of 10.4°C and a low of 0.9°C, while July averages a high of 31.9°C and a low of 22.7°C. The oceanfront itself often runs a little cooler than inland on summer afternoons when the sea breeze sets in.</p>
+        <p>Spring and fall are gentle seasons for the boardwalk, with mild afternoons and evenings that call for a light jacket against the ocean breeze. In summer, shade, water and sunscreen matter on the sand, because reflected light off the water and pale beach adds to the sun. Winter beach walks can be bracing, with wind off the Atlantic making a mild day feel cold.</p>
+<h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Virginia Beach Rain Tomorrow and Coastal Storms</h3>
+        <p>Rain falls through the year on this coast. The same NOAA Norfolk International Airport averages for 1991 to 2020 give 1,249.2 millimeters of precipitation in a year, with July the wettest month at 154.4 millimeters and January averaging 86.6 millimeters. Summer thunderstorms, tropical systems in late summer and fall, and slow coastal storms in winter all add to the total.</p>
+        <p>The Virginia Beach rain tomorrow total sits in millimeters beside the day symbol on tomorrow’s card. Heavy rain at high tide can flood low streets near the inlets and Back Bay, so never drive through water covering the road. For official hurricane, storm surge and flood warnings, follow the National Weather Service at <a href="https://www.weather.gov/" rel="noopener">weather.gov</a> and local emergency guidance.</p>
+        <ul style="line-height: 1.7; padding-left: 22px; margin: 0 0 14px 0;">
+          <li style="margin-bottom: 10px;"><strong>Oceanfront wind check:</strong> Read tomorrow’s wind beside the high, because an onshore breeze can cool the boardwalk while inland streets stay warm. Keep the week’s later cards as a guide, not a promise.</li>
+          <li style="margin-bottom: 10px;"><strong>Coastal time:</strong> Virginia Beach uses America/New_York time, EST (UTC-5) in winter and EDT (UTC-4) in summer, for fishing trips, flights and beach events alike.</li>
+          <li style="margin-bottom: 10px;"><strong>Clothing for the oceanfront:</strong> Light clothing and swimwear suit summer, with a layer for the sea breeze and air-conditioned rooms. In winter, a windproof coat, hat and gloves make boardwalk walks comfortable even when the temperature looks mild.</li>
+          <li style="margin-bottom: 10px;"><strong>Beach safety:</strong> Rip currents can form near piers and inlets even on sunny days, so swim near lifeguards where they are on duty and heed posted flags. When thunder is heard, leave the water and the sand until the storm passes.</li>
+        </ul>
+<h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Sea Breezes, Bay Air and Trips Around Hampton Roads</h3>
+        <p>The sea breeze is the oceanfront’s summer friend: land heats faster than the Atlantic, cooler air pushes onshore, and the boardwalk can feel several degrees kinder than streets a short drive inland. On still, humid days without that breeze, the heat sits heavily over the whole city and afternoon storms are more likely to build.</p>
+        <p>For trips around Hampton Roads, compare the cards with <a href="/usa/norfolk" style="color:#2563eb;text-decoration:underline;">Norfolk</a> inland to the northwest, where the same weather system usually arrives with slightly less ocean cooling, or with <a href="/usa/chesapeake" style="color:#2563eb;text-decoration:underline;">Chesapeake</a> to the southwest, where inland afternoons run warmer. Heading inland to <a href="/usa/richmond" style="color:#2563eb;text-decoration:underline;">Richmond</a>, summer heat is stronger and winter nights are colder than on the coast.</p>
+<h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">First Landing, Lynnhaven Calm and Back Bay Weather</h3>
+        <p>Virginia Beach is really several coasts in one city. The oceanfront boardwalk takes the full Atlantic breeze, Lynnhaven Inlet and the bay side can feel calmer for paddling, and Sandbridge and Back Bay have a quieter, marshy character where insects and humidity rise on still summer evenings. The same forecast can therefore feel different within a short drive.</p><p>Coastal storms and nor’easters can push water toward low roads and erode the beach even without a hurricane. Respect posted flags, swim near lifeguards where they are on duty, and leave the sand when thunder is heard. In winter, a bright boardwalk day may still need a windproof coat because the ocean breeze cuts through light clothing.</p>
+<h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Frequently Asked Questions About Virginia Beach Weather</h3>
+<article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">Does it snow in Virginia Beach?</h4>
+          <p>Snow does fall in some winters, although it often melts quickly near the ocean. The NOAA Norfolk International Airport averages for 1991 to 2020 record 15.7 centimeters of snow in a year, with January the snowiest month at 8.1 centimeters.</p>
+        </article>
+<article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">Which month is wettest in Virginia Beach?</h4>
+          <p>July is the wettest month in the NOAA Norfolk International Airport averages for 1991 to 2020, with 154.4 millimeters of precipitation, out of 1,249.2 millimeters in a year. Rain is spread through all seasons on this coast.</p>
+        </article>
+<article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">Why does the oceanfront feel cooler than inland in summer?</h4>
+          <p>The Atlantic warms more slowly than the land, so a sea breeze pushes cooler ocean air onto the boardwalk on many summer afternoons. Streets further inland miss that breeze and feel the full heat and humidity.</p>
+        </article>
+<article style="margin-bottom: 14px;">
+          <h4 style="font-size: 15px; line-height: 1.7; font-weight: 700; color: var(--text-main); margin: 0 0 4px 0;">Are Norfolk averages the same as the forecast for Virginia Beach?</h4>
+          <p>The Norfolk International Airport station is in neighboring Norfolk, inland from the oceanfront, so its 1991 to 2020 averages are a guide to the area climate rather than a reading for the beach on a given day. For the forecast itself use the cards above.</p>
+        </article>
+        </section>
     </article>
   </main>
 
@@ -409,9 +268,7 @@
       <div class="footer-top">
         <div class="footer-brand">
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
-          <p class="footer-desc">
-            Weather forecasts and multi-day outlooks for countries and cities worldwide.
-          </p>
+          <p class="footer-desc">Virginia Beach forecasts for the oceanfront boardwalk, Sandbridge and the Chesapeake Bay shore.</p>
           <div class="footer-attribution">
             Data from MET Norway (api.met.no, CC BY 4.0)
           </div>
@@ -423,9 +280,8 @@
         <div>
           <h4 class="footer-col-title">Navigation</h4>
           <ul class="footer-links">
-            <li><a href="/index" class="footer-link">Home</a></li>
-            <li><a href="/forecast-10day" class="footer-link">10-Day Forecast</a></li>
-            <li><a href="/hourly" class="footer-link">Hourly Forecast</a></li>
+            <li><a href="/" class="footer-link">Home</a></li>
+            <li><a href="/countries" class="footer-link">Countries</a></li>
             <li><a href="/aqi" class="footer-link">AQI &amp; Smog</a></li>
             <li><a href="/blog" class="footer-link">Blog</a></li>
           </ul>
@@ -435,6 +291,7 @@
           <h4 class="footer-col-title">Company</h4>
           <ul class="footer-links">
             <li><a href="/about" class="footer-link">About Us</a></li>
+            <li><a href="/contact" class="footer-link">Contact</a></li>
             <li><a href="/privacy" class="footer-link">Privacy Policy</a></li>
             <li><a href="/terms" class="footer-link">Terms of Service</a></li>
             <li><a href="/disclaimer" class="footer-link">Disclaimer</a></li>
@@ -444,7 +301,7 @@
         <div>
           <h4 class="footer-col-title">Worldwide Coverage</h4>
           <div class="footer-desc" style="font-size: 13px;">
-            Connecting cities worldwide to weather forecast data.
+            Weather forecasts for cities in Pakistan and around the world.
           </div>
 </div>
       </div>
