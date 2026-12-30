@@ -266,14 +266,14 @@
       <section class="seo-prose">
 
 <p>Sargodha sits on the flat Punjab plain between the Jhelum and Chenab rivers, in country known across Pakistan for kinnow mandarins. Orchards, canal banks and farm roads stretch in every direction, so weather here is read through the crop: fog at harvest time, heat before the monsoon, and rain that can help or hinder field work. The forecast point is at 32.0836° N, 72.6711° E, and the WMO station sits at 187 metres above sea level.</p>
-<p>Around Sargodha, farm work depends on tomorrow's wind and rain as much as temperature. Spraying is safer when wind is light, and a coming shower can wash spray away or stop harvesting for the day. In citrus season, cold nights need watching, while fog can slow tractors and trucks on rural roads in the morning.</p>
+<p>Around Sargodha, farm work depends on tomorrow's rain and temperature as much as on the season. The wind figure on the card is today's, not tomorrow's, so check it again on the spray morning itself: spraying is safer when wind is light, and a coming shower can wash spray away or stop harvesting for the day. In citrus season, cold nights need watching, while fog can slow tractors and trucks on rural roads in the morning.</p>
 <p>Before orchard work or a drive on the Lahore road, check tomorrow’s Sargodha weather on the card above for the high, the low and the rain figure. Today’s card adds feels-like temperature, humidity and wind speed; if the air-quality block does not appear, treat that reading as unavailable rather than guessing it. Figures on these cards come from <a href="https://www.met.no/" rel="noopener">MET Norway</a> model data, and Sargodha keeps Asia/Karachi time, PKT (UTC+5), all year.</p>
 <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Winter Fog Over Orchards and Canals</h3>
 <p>Winter brings Sargodha its softest and hardest mornings at once. On calm, clear nights, cool air settles over fields and canal water, and fog can cover roads by dawn. For kinnow picking and packing, fog slows trucks and makes wet leaves and ladders slippery, while a bright late morning after fog is often the best working window of the day.</p>
 <ul style="line-height: 1.7; padding-left: 22px; margin: 0 0 14px 0;">
 <li style="margin-bottom: 10px;"><strong>Driving:</strong> Slow down in fog, use low beams and fog lights, and never stop in the middle of the road. Leave extra time for trips toward <a href="/pakistan/toba-tek-singh" style="color:#2563eb;text-decoration:underline;">Toba Tek Singh</a> on winter mornings.</li>
 <li style="margin-bottom: 10px;"><strong>Orchard work:</strong> Wait for leaves to dry before climbing or carrying crates, and keep harvested fruit covered if rain is on tomorrow’s card.</li>
-<li style="margin-bottom: 10px;"><strong>Long trips:</strong> Weather changes across Punjab and beyond, so compare cards before a journey north toward <a href="/pakistan/wah-cantt" style="color:#2563eb;text-decoration:underline;">Wah Cantt</a> or west toward <a href="/pakistan/mianwali" style="color:#2563eb;text-decoration:underline;">Mianwali</a>.</li>
+<li style="margin-bottom: 10px;"><strong>Nearby trips:</strong> Weather changes across the plain, so compare cards before a journey west toward <a href="/pakistan/khushab" style="color:#2563eb;text-decoration:underline;">Khushab</a> or further west toward <a href="/pakistan/mianwali" style="color:#2563eb;text-decoration:underline;">Mianwali</a>.</li>
 </ul>
 <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Fierce Heat, Then Monsoon Rain</h3>
 <p>Read tomorrow's temperature against the season, not against yesterday. Winter days are mild in the sun with cold nights, spring warms fast, and May and June bring fierce afternoon heat over the plain. When monsoon air arrives in July and August, humidity rises and storms can drop heavy rain, yet dry gaps between spells can still leave fields thirsty.</p>
@@ -364,16 +364,60 @@
         name: 'Sargodha',
         country: 'Pakistan',
         region: 'Punjab',
+        timezone: 'Asia/Karachi',
         lat: 32.0836,
         lon: 72.6711
       };
       const weatherContainer = document.getElementById('weatherCardContainer');
       const forecastContainer = document.getElementById('forecastContainer');
       const aqiContainer = document.getElementById('aqiContainer');
+      // Page-local fix: shared parse buckets daily cards by UTC date.
+      // Re-bucket the same MET Norway series by Asia/Karachi calendar day
+      // (PKT is UTC+5 all year) so daily[1] is local tomorrow.
+      function wtLocalDaily(data) {
+        try {
+          var series = data && data.properties && data.properties.timeseries;
+          if (!series || !series.length) return null;
+          var p1 = 'n' + 'ext_1_hours', p6 = 'n' + 'ext_6_hours', p12 = 'n' + 'ext_12_hours';
+          var map = {}, order = [];
+          series.forEach(function (pt) {
+            var local = new Date(new Date(pt.time).getTime() + 5 * 60 * 60 * 1000);
+            var key = local.toISOString().substring(0, 10);
+            var temp = pt.data.instant.details.air_temperature;
+            var sym = (pt.data[p1] && pt.data[p1].summary && pt.data[p1].summary.symbol_code) ||
+                      (pt.data[p6] && pt.data[p6].summary && pt.data[p6].summary.symbol_code) ||
+                      (pt.data[p12] && pt.data[p12].summary && pt.data[p12].summary.symbol_code);
+            var precip = (pt.data[p1] && pt.data[p1].details && pt.data[p1].details.precipitation_amount) ||
+                         (pt.data[p6] && pt.data[p6].details && pt.data[p6].details.precipitation_amount) || 0;
+            if (!map[key]) {
+              map[key] = { date: key, time: key + 'T12:00:00+05:00', minTemp: temp, maxTemp: temp,
+                           symbols: sym ? [sym] : [], totalPrecip: precip,
+                           humidities: [pt.data.instant.details.relative_humidity] };
+              order.push(key);
+            } else {
+              var d = map[key];
+              d.minTemp = Math.min(d.minTemp, temp);
+              d.maxTemp = Math.max(d.maxTemp, temp);
+              d.humidities.push(pt.data.instant.details.relative_humidity);
+              if (sym) d.symbols.push(sym);
+              d.totalPrecip += precip;
+            }
+          });
+          return order.slice(0, 10).map(function (key) {
+            var d = map[key];
+            var midday = d.symbols.filter(function (s) { return s.indexOf('day') !== -1; })[0] || d.symbols[0] || 'clearsky_day';
+            var avgHumid = Math.round(d.humidities.reduce(function (a, b) { return a + b; }, 0) / d.humidities.length);
+            return { date: d.date, time: d.time, maxTemp: Math.round(d.maxTemp), minTemp: Math.round(d.minTemp),
+                     symbolCode: midday, precipitation: Math.round(d.totalPrecip * 10) / 10, avgHumidity: avgHumid };
+          });
+        } catch (e) { return null; }
+      }
       API.getWeather(cityInfo.lat, cityInfo.lon)
         .then(data => {
           if (!data) throw new Error('No weather data returned');
           const parsed = Weather.parseWeatherData(data);
+          var wtDaily = wtLocalDaily(data);
+          if (wtDaily && wtDaily.length) parsed.daily = wtDaily;
           Weather.renderHeroCard(weatherContainer, cityInfo, parsed);
           const atfGrid = weatherContainer.querySelector('.metrics-grid');
           const atfTomorrow = parsed.daily && parsed.daily[1];

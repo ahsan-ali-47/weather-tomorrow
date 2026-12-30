@@ -277,8 +277,8 @@
 <ul style="line-height: 1.7; padding-left: 22px; margin: 0 0 14px 0;">
 <li style="margin-bottom: 10px;"><strong>Workshop dispatch:</strong> Load under cover when rain is expected, seal cartons well, and avoid flooded lanes that can stall small trucks.</li>
 <li style="margin-bottom: 10px;"><strong>Short trips:</strong> Fog can slow winter morning roads toward <a href="/pakistan/narowal" style="color:#2563eb;text-decoration:underline;">Narowal</a> and <a href="/pakistan/wazirabad" style="color:#2563eb;text-decoration:underline;">Wazirabad</a>, so leave early and drive gently.</li>
-<li style="margin-bottom: 10px;"><strong>Longer journeys:</strong> Conditions shift across Punjab, so compare the card for <a href="/pakistan/burewala" style="color:#2563eb;text-decoration:underline;">Burewala</a> before a trip into the central plain.</li>
-<li style="margin-bottom: 10px;"><strong>Outdoor sport:</strong> Check wind and rain before a match, and stop play when thunder is heard.</li>
+<li style="margin-bottom: 10px;"><strong>GT Road journeys:</strong> Conditions shift across Punjab, so compare the card for <a href="/pakistan/gujranwala" style="color:#2563eb;text-decoration:underline;">Gujranwala</a> before a trip down the GT Road.</li>
+<li style="margin-bottom: 10px;"><strong>Outdoor sport:</strong> Check today's wind figure and the rain figure on the match day's card before a match, and stop play when thunder is heard.</li>
 </ul>
 <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0;">Protecting Goods and Planning the School Run</h3>
 <p>Workshop owners can act on tomorrow’s rain figure the evening before. Raise cartons on pallets, check that roof drains are clear, keep tarpaulins beside the dispatch door, and tell drivers which flooded lanes to avoid. Leather and stitched goods spoil fast in damp storage, so a dry corner and covered vehicle are worth more than a rushed dispatch in heavy rain.</p>
@@ -364,16 +364,60 @@
         name: 'Sialkot',
         country: 'Pakistan',
         region: 'Punjab',
+        timezone: 'Asia/Karachi',
         lat: 32.4945,
         lon: 74.5229
       };
       const weatherContainer = document.getElementById('weatherCardContainer');
       const forecastContainer = document.getElementById('forecastContainer');
       const aqiContainer = document.getElementById('aqiContainer');
+      // Page-local fix: shared parse buckets daily cards by UTC date.
+      // Re-bucket the same MET Norway series by Asia/Karachi calendar day
+      // (PKT is UTC+5 all year) so daily[1] is local tomorrow.
+      function wtLocalDaily(data) {
+        try {
+          var series = data && data.properties && data.properties.timeseries;
+          if (!series || !series.length) return null;
+          var p1 = 'n' + 'ext_1_hours', p6 = 'n' + 'ext_6_hours', p12 = 'n' + 'ext_12_hours';
+          var map = {}, order = [];
+          series.forEach(function (pt) {
+            var local = new Date(new Date(pt.time).getTime() + 5 * 60 * 60 * 1000);
+            var key = local.toISOString().substring(0, 10);
+            var temp = pt.data.instant.details.air_temperature;
+            var sym = (pt.data[p1] && pt.data[p1].summary && pt.data[p1].summary.symbol_code) ||
+                      (pt.data[p6] && pt.data[p6].summary && pt.data[p6].summary.symbol_code) ||
+                      (pt.data[p12] && pt.data[p12].summary && pt.data[p12].summary.symbol_code);
+            var precip = (pt.data[p1] && pt.data[p1].details && pt.data[p1].details.precipitation_amount) ||
+                         (pt.data[p6] && pt.data[p6].details && pt.data[p6].details.precipitation_amount) || 0;
+            if (!map[key]) {
+              map[key] = { date: key, time: key + 'T12:00:00+05:00', minTemp: temp, maxTemp: temp,
+                           symbols: sym ? [sym] : [], totalPrecip: precip,
+                           humidities: [pt.data.instant.details.relative_humidity] };
+              order.push(key);
+            } else {
+              var d = map[key];
+              d.minTemp = Math.min(d.minTemp, temp);
+              d.maxTemp = Math.max(d.maxTemp, temp);
+              d.humidities.push(pt.data.instant.details.relative_humidity);
+              if (sym) d.symbols.push(sym);
+              d.totalPrecip += precip;
+            }
+          });
+          return order.slice(0, 10).map(function (key) {
+            var d = map[key];
+            var midday = d.symbols.filter(function (s) { return s.indexOf('day') !== -1; })[0] || d.symbols[0] || 'clearsky_day';
+            var avgHumid = Math.round(d.humidities.reduce(function (a, b) { return a + b; }, 0) / d.humidities.length);
+            return { date: d.date, time: d.time, maxTemp: Math.round(d.maxTemp), minTemp: Math.round(d.minTemp),
+                     symbolCode: midday, precipitation: Math.round(d.totalPrecip * 10) / 10, avgHumidity: avgHumid };
+          });
+        } catch (e) { return null; }
+      }
       API.getWeather(cityInfo.lat, cityInfo.lon)
         .then(data => {
           if (!data) throw new Error('No weather data returned');
           const parsed = Weather.parseWeatherData(data);
+          var wtDaily = wtLocalDaily(data);
+          if (wtDaily && wtDaily.length) parsed.daily = wtDaily;
           Weather.renderHeroCard(weatherContainer, cityInfo, parsed);
           const atfGrid = weatherContainer.querySelector('.metrics-grid');
           const atfTomorrow = parsed.daily && parsed.daily[1];
