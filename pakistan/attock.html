@@ -161,6 +161,90 @@
     .seo-prose p.wt-faq-q{font-weight:700;color:var(--text-main);margin-bottom:4px}
     .site-footer .wt-footer-note{font-size:11px;color:#64748B;margin-top:2px}
     .site-footer .wt-footer-desc-sm{font-size:13px}
+  
+    /* Lahore above-the-fold template rules (same as pakistan/lahore.html) */
+.wt-skeleton{position:relative;overflow:hidden;background:var(--border-color);border-radius:8px;color:transparent}
+    .wt-skeleton::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);animation:wt-shimmer 1.4s infinite}
+    @keyframes wt-shimmer{100%{transform:translateX(100%)}}
+    .wt-skeleton-line{display:block;height:14px;margin:8px 0;max-width:100%}
+    /* Skeleton boxes match the loaded card layout: icon circle = icon box,
+       temp box = big temperature, lines = condition / feels-like text */
+    .wt-atf-main .current-left{width:100%;min-width:0;box-sizing:border-box}
+    .wt-atf-main .weather-icon-large{flex:0 0 auto}
+    .wt-atf-main .temp-badge{flex:1 1 auto;min-width:0;align-items:flex-start}
+    .wt-skeleton-temp{display:block;width:128px;max-width:72%;height:50px;margin:0;border-radius:10px}
+    .wt-skeleton-icon{display:block;width:100%;height:100%;border-radius:50%}
+    .wt-skeleton-cond{width:152px;max-width:86%;height:19px;margin:9px 0 0}
+    .wt-skeleton-feels{width:112px;max-width:68%;height:13px;margin:7px 0 0}
+    .wt-atf-main .metrics-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .wt-atf-main .metric-item{min-width:0;overflow:hidden}
+    .wt-atf-main .metric-label{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+    .metric-item .wt-skeleton-line{width:56px;max-width:100%;height:14px;margin:5px 0 1px}
+    .wt-skeleton-gauge{flex:0 0 auto;width:132px;max-width:34vw;height:132px;max-height:34vw;border-radius:50%}
+    .wt-skeleton-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+    .wt-skeleton-pill{flex:1 1 104px;max-width:148px;height:38px;border-radius:99px}
+    .wt-skeleton-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr));gap:12px;margin-top:16px}
+    .wt-skeleton-card{min-height:118px;min-width:0;box-sizing:border-box;border:1px solid var(--border-color);border-radius:12px;padding:16px;background:var(--card-bg);text-align:center}
+    .wt-skeleton-card .wt-skeleton-line{width:68%;margin:0 auto}
+    .wt-skeleton-card .wt-skeleton-icon{width:48px;height:48px;margin:14px auto}
+    @media (prefers-reduced-motion:reduce){.wt-skeleton::after{animation:none}}
+    .seo-prose a{color:var(--accent-blue,#2563EB);text-decoration:underline;text-underline-offset:2px}
+    /* Above-the-fold test (Lahore only, page-local): small banner, weather card on first screen */
+    .page-banner.wt-atf{min-height:0;padding:34px 0 28px}
+    .page-banner.wt-atf .banner-icon{display:none}
+    .page-banner.wt-atf .banner-title{font-size:38px;line-height:1.15;margin-bottom:4px}
+    .page-banner.wt-atf .banner-subtitle{font-size:14px;line-height:1.45;margin:0 auto 6px;max-width:640px}
+    .page-banner.wt-atf .banner-subtitle+.banner-subtitle{font-size:12.5px;margin-bottom:10px}
+    .page-banner.wt-atf .search-bar{height:46px}
+    main.wt-atf-main{margin-top:14px}
+    .wt-atf-main .weather-hero-card{padding:20px 22px}
+    .wt-atf-main .card-head{padding-bottom:10px;margin-bottom:14px}
+    .wt-atf-main .city-name{font-size:20px}
+    .wt-atf-main .card-body-row{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:20px;margin-bottom:16px}
+    .wt-atf-main .weather-icon-large{width:64px;height:64px}
+    .wt-atf-main .temp-big{font-size:50px}
+    .wt-atf-main .metrics-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0;background:transparent;backdrop-filter:none}
+    .wt-atf-main .metric-item{flex-direction:column;align-items:flex-start;gap:2px;padding:10px 12px;border-radius:12px;min-width:0}
+    .wt-atf-main .metric-label{flex:none;font-size:12px}
+    .wt-atf-main .metric-val{font-size:15px;white-space:nowrap}
+    .wt-atf-main .wt-metric-tomorrow{grid-column:span 2}
+    @media (max-width:640px){
+      .page-banner.wt-atf{padding:14px 0 12px}
+      .page-banner.wt-atf .banner-title{font-size:26px}
+      .page-banner.wt-atf .banner-subtitle{font-size:13px}
+      .page-banner.wt-atf .search-bar{height:44px}
+      main.wt-atf-main{margin-top:10px}
+      .wt-atf-main .wt-breadcrumb{display:none}
+      .wt-atf-main .weather-hero-card{padding:16px}
+      .wt-atf-main .card-body-row{grid-template-columns:minmax(0,1fr);gap:12px}
+      .wt-atf-main .current-left{flex-direction:row;text-align:left;gap:14px}
+      .wt-atf-main .weather-icon-large{width:56px;height:56px}
+      .wt-atf-main .temp-big{font-size:44px}
+      .wt-skeleton-temp{width:112px;height:44px}
+      .wt-skeleton-cond{width:138px;height:18px}
+      .wt-skeleton-feels{width:102px}
+      .wt-skeleton-gauge{width:96px;height:96px}
+      .wt-atf-main .metrics-grid{gap:8px}
+      .wt-atf-main .metric-item{padding:8px 10px}
+      .wt-atf-main .metric-icon{display:none}
+      .wt-atf-main .metric-label{font-size:11px}
+      .wt-atf-main .metric-val{font-size:13.5px}
+    }
+    @media (max-width:380px){
+      .page-banner.wt-atf .banner-title{font-size:23px}
+      .wt-atf-main .temp-big{font-size:40px}
+      .wt-skeleton-temp{width:102px;height:40px}
+      .wt-atf-main .current-left{gap:12px}
+    }
+
+    /* Layout guard: main is a normal block column like the Lahore page.
+       The old batch2 main class collided with a homepage dashboard rule
+       in shared css/styles.css (display:flex), which put every section
+       side-by-side in a flex row. Classes renamed, main forced block. */
+    main.container.wt-atf-main{display:block;width:100%;box-sizing:border-box}
+    main.wt-atf-main>section,main.wt-atf-main>article,main.wt-atf-main>nav,main.wt-atf-main>div{display:block;width:auto;max-width:100%;box-sizing:border-box}
+    .wt-atf-main .weather-hero-card,.wt-atf-main .seo-section{width:auto;max-width:100%;box-sizing:border-box}
+    .wt-atf-main img{max-width:100%}
   </style>
 </head>
 <body>

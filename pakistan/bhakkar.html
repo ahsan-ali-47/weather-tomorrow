@@ -168,30 +168,30 @@ main.wt-atf-main{margin-top:10px}
 .wt-skeleton-temp{width:102px;height:40px}
 .wt-atf-main .current-left{gap:12px}}
   
-.wt2-banner{position:relative;background:#0f172a}
-.wt2-banner-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.wt2-banner-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,6,23,.52),rgba(2,6,23,.38));display:block}
-.wt2-banner-inner{position:relative;z-index:1}
-.wt2-white{color:#fff}
-.wt2-banner-search{max-width:440px;width:100%;margin-bottom:0}
-.wt2-main{margin-bottom:50px}
-.wt2-breadcrumb{margin-bottom:16px;font-size:13px;color:var(--text-muted)}
-.wt2-breadcrumb a{color:var(--text-muted)}
-.wt2-section-space{margin-top:24px}
-.wt2-seo{margin-top:40px}
-.wt2-seo-h3{font-size:18px;font-weight:700;color:var(--text-main);margin:20px 0 10px 0}
-.wt2-faq-item{margin-bottom:14px}
-.wt2-faq-q{font-size:15px;line-height:1.7;font-weight:700;color:var(--text-main);margin:0 0 4px 0}
-.wt2-search-note{font-size:11px;color:#64748B;margin-top:2px}
-.wt2-footer-desc{font-size:13px}
-.wt2-banner,.wt-atf-main,.site-footer{box-sizing:border-box}
-.wt2-banner img,.wt-atf-main img{max-width:100%}
-.wt2-banner .search-bar{display:flex;max-width:100%;box-sizing:border-box}
-.wt2-banner .search-input{min-width:0;flex:1 1 auto}
-.wt2-banner .search-btn{flex:0 0 auto}
-.wt2-aqi-skeleton{padding:24px}
-.wt2-aqi-row{display:flex;align-items:center;gap:20px;padding:8px 0 4px;flex-wrap:wrap}
-.wt2-aqi-lines{flex:1 1 140px;min-width:0}
+.wtcp-banner{position:relative;background:#0f172a}
+.wtcp-banner-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.wtcp-banner-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,6,23,.52),rgba(2,6,23,.38));display:block}
+.wtcp-banner-inner{position:relative;z-index:1}
+.wtcp-white{color:#fff}
+.wtcp-banner-search{max-width:440px;width:100%;margin-bottom:0}
+.wtcp-main{margin-bottom:50px}
+.wtcp-breadcrumb{margin-bottom:16px;font-size:13px;color:var(--text-muted)}
+.wtcp-breadcrumb a{color:var(--text-muted)}
+.wtcp-section-space{margin-top:24px}
+.wtcp-seo{margin-top:40px}
+.wtcp-seo-h3{font-size:18px;font-weight:700;color:var(--text-main);margin:20px 0 10px 0}
+.wtcp-faq-item{margin-bottom:14px}
+.wtcp-faq-q{font-size:15px;line-height:1.7;font-weight:700;color:var(--text-main);margin:0 0 4px 0}
+.wtcp-search-note{font-size:11px;color:#64748B;margin-top:2px}
+.wtcp-footer-desc{font-size:13px}
+.wtcp-banner,.wt-atf-main,.site-footer{box-sizing:border-box}
+.wtcp-banner img,.wt-atf-main img{max-width:100%}
+.wtcp-banner .search-bar{display:flex;max-width:100%;box-sizing:border-box}
+.wtcp-banner .search-input{min-width:0;flex:1 1 auto}
+.wtcp-banner .search-btn{flex:0 0 auto}
+.wtcp-aqi-skeleton{padding:24px}
+.wtcp-aqi-row{display:flex;align-items:center;gap:20px;padding:8px 0 4px;flex-wrap:wrap}
+.wtcp-aqi-lines{flex:1 1 140px;min-width:0}
 .seo-prose{overflow-wrap:break-word}
 @media (min-width:641px) and (max-width:1024px){
 .page-banner.wt-atf{padding:24px 0 20px}
@@ -203,10 +203,94 @@ main.wt-atf-main{margin-top:10px}
 .nav-link{white-space:nowrap}
 .site-footer .footer-top{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){
-.wt2-aqi-skeleton{padding:16px}
-.wt2-aqi-row{gap:14px}
+.wtcp-aqi-skeleton{padding:16px}
+.wtcp-aqi-row{gap:14px}
 .site-footer .footer-top{grid-template-columns:minmax(0,1fr)}}
-</style>
+
+    /* Lahore above-the-fold template rules (same as pakistan/lahore.html) */
+.wt-skeleton{position:relative;overflow:hidden;background:var(--border-color);border-radius:8px;color:transparent}
+    .wt-skeleton::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);animation:wt-shimmer 1.4s infinite}
+    @keyframes wt-shimmer{100%{transform:translateX(100%)}}
+    .wt-skeleton-line{display:block;height:14px;margin:8px 0;max-width:100%}
+    /* Skeleton boxes match the loaded card layout: icon circle = icon box,
+       temp box = big temperature, lines = condition / feels-like text */
+    .wt-atf-main .current-left{width:100%;min-width:0;box-sizing:border-box}
+    .wt-atf-main .weather-icon-large{flex:0 0 auto}
+    .wt-atf-main .temp-badge{flex:1 1 auto;min-width:0;align-items:flex-start}
+    .wt-skeleton-temp{display:block;width:128px;max-width:72%;height:50px;margin:0;border-radius:10px}
+    .wt-skeleton-icon{display:block;width:100%;height:100%;border-radius:50%}
+    .wt-skeleton-cond{width:152px;max-width:86%;height:19px;margin:9px 0 0}
+    .wt-skeleton-feels{width:112px;max-width:68%;height:13px;margin:7px 0 0}
+    .wt-atf-main .metrics-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .wt-atf-main .metric-item{min-width:0;overflow:hidden}
+    .wt-atf-main .metric-label{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+    .metric-item .wt-skeleton-line{width:56px;max-width:100%;height:14px;margin:5px 0 1px}
+    .wt-skeleton-gauge{flex:0 0 auto;width:132px;max-width:34vw;height:132px;max-height:34vw;border-radius:50%}
+    .wt-skeleton-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+    .wt-skeleton-pill{flex:1 1 104px;max-width:148px;height:38px;border-radius:99px}
+    .wt-skeleton-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr));gap:12px;margin-top:16px}
+    .wt-skeleton-card{min-height:118px;min-width:0;box-sizing:border-box;border:1px solid var(--border-color);border-radius:12px;padding:16px;background:var(--card-bg);text-align:center}
+    .wt-skeleton-card .wt-skeleton-line{width:68%;margin:0 auto}
+    .wt-skeleton-card .wt-skeleton-icon{width:48px;height:48px;margin:14px auto}
+    @media (prefers-reduced-motion:reduce){.wt-skeleton::after{animation:none}}
+    .seo-prose a{color:var(--accent-blue,#2563EB);text-decoration:underline;text-underline-offset:2px}
+    /* Above-the-fold test (Lahore only, page-local): small banner, weather card on first screen */
+    .page-banner.wt-atf{min-height:0;padding:34px 0 28px}
+    .page-banner.wt-atf .banner-icon{display:none}
+    .page-banner.wt-atf .banner-title{font-size:38px;line-height:1.15;margin-bottom:4px}
+    .page-banner.wt-atf .banner-subtitle{font-size:14px;line-height:1.45;margin:0 auto 6px;max-width:640px}
+    .page-banner.wt-atf .banner-subtitle+.banner-subtitle{font-size:12.5px;margin-bottom:10px}
+    .page-banner.wt-atf .search-bar{height:46px}
+    main.wt-atf-main{margin-top:14px}
+    .wt-atf-main .weather-hero-card{padding:20px 22px}
+    .wt-atf-main .card-head{padding-bottom:10px;margin-bottom:14px}
+    .wt-atf-main .city-name{font-size:20px}
+    .wt-atf-main .card-body-row{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:20px;margin-bottom:16px}
+    .wt-atf-main .weather-icon-large{width:64px;height:64px}
+    .wt-atf-main .temp-big{font-size:50px}
+    .wt-atf-main .metrics-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0;background:transparent;backdrop-filter:none}
+    .wt-atf-main .metric-item{flex-direction:column;align-items:flex-start;gap:2px;padding:10px 12px;border-radius:12px;min-width:0}
+    .wt-atf-main .metric-label{flex:none;font-size:12px}
+    .wt-atf-main .metric-val{font-size:15px;white-space:nowrap}
+    .wt-atf-main .wt-metric-tomorrow{grid-column:span 2}
+    @media (max-width:640px){
+      .page-banner.wt-atf{padding:14px 0 12px}
+      .page-banner.wt-atf .banner-title{font-size:26px}
+      .page-banner.wt-atf .banner-subtitle{font-size:13px}
+      .page-banner.wt-atf .search-bar{height:44px}
+      main.wt-atf-main{margin-top:10px}
+      .wt-atf-main .wt-breadcrumb{display:none}
+      .wt-atf-main .weather-hero-card{padding:16px}
+      .wt-atf-main .card-body-row{grid-template-columns:minmax(0,1fr);gap:12px}
+      .wt-atf-main .current-left{flex-direction:row;text-align:left;gap:14px}
+      .wt-atf-main .weather-icon-large{width:56px;height:56px}
+      .wt-atf-main .temp-big{font-size:44px}
+      .wt-skeleton-temp{width:112px;height:44px}
+      .wt-skeleton-cond{width:138px;height:18px}
+      .wt-skeleton-feels{width:102px}
+      .wt-skeleton-gauge{width:96px;height:96px}
+      .wt-atf-main .metrics-grid{gap:8px}
+      .wt-atf-main .metric-item{padding:8px 10px}
+      .wt-atf-main .metric-icon{display:none}
+      .wt-atf-main .metric-label{font-size:11px}
+      .wt-atf-main .metric-val{font-size:13.5px}
+    }
+    @media (max-width:380px){
+      .page-banner.wt-atf .banner-title{font-size:23px}
+      .wt-atf-main .temp-big{font-size:40px}
+      .wt-skeleton-temp{width:102px;height:40px}
+      .wt-atf-main .current-left{gap:12px}
+    }
+
+    /* Layout guard: main is a normal block column like the Lahore page.
+       The old batch2 main class collided with a homepage dashboard rule
+       in shared css/styles.css (display:flex), which put every section
+       side-by-side in a flex row. Classes renamed, main forced block. */
+    main.container.wt-atf-main{display:block;width:100%;box-sizing:border-box}
+    main.wt-atf-main>section,main.wt-atf-main>article,main.wt-atf-main>nav,main.wt-atf-main>div{display:block;width:auto;max-width:100%;box-sizing:border-box}
+    .wt-atf-main .weather-hero-card,.wt-atf-main .seo-section{width:auto;max-width:100%;box-sizing:border-box}
+    .wt-atf-main img{max-width:100%}
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -246,15 +330,15 @@ main.wt-atf-main{margin-top:10px}
       <a href="/contact" class="mobile-nav-link">Contact</a>
     </div>
   </header>
-  <section class="page-banner wt-atf wt2-banner">
-    <img src="/images/pakistan/bhakkar-weather-tomorrow.webp" alt="Thal desert sand beside green fields and a canal near Bhakkar on a clear hot morning" width="1024" height="576" fetchpriority="high" loading="eager" decoding="async" class="wt2-banner-img">
-    <span aria-hidden="true" class="wt2-banner-shade"></span>
-    <div class="container wt2-banner-inner">
-      <h1 class="banner-title wt2-white">Bhakkar Weather Tomorrow</h1>
-      <p class="banner-subtitle wt2-white">Thal sand, canal fields and dusty wind shape the day here. Check heat, rain and fog before farm work or a road trip.</p>
-      <p class="banner-subtitle wt2-white">Bhakkar • Punjab, Pakistan</p>
+  <section class="page-banner wt-atf wtcp-banner">
+    <img src="/images/pakistan/bhakkar-weather-tomorrow.webp" alt="Thal desert sand beside green fields and a canal near Bhakkar on a clear hot morning" width="1024" height="576" fetchpriority="high" loading="eager" decoding="async" class="wtcp-banner-img">
+    <span aria-hidden="true" class="wtcp-banner-shade"></span>
+    <div class="container wtcp-banner-inner">
+      <h1 class="banner-title wtcp-white">Bhakkar Weather Tomorrow</h1>
+      <p class="banner-subtitle wtcp-white">Thal sand, canal fields and dusty wind shape the day here. Check heat, rain and fog before farm work or a road trip.</p>
+      <p class="banner-subtitle wtcp-white">Bhakkar • Punjab, Pakistan</p>
       <div class="banner-search-wrap">
-        <div class="search-container wt2-banner-search">
+        <div class="search-container wtcp-banner-search">
           <div class="search-bar">
             <span class="search-bar-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></span>
             <input type="text" id="citySearchInput" class="search-input" placeholder="Search another world city..." autocomplete="off">
@@ -265,8 +349,8 @@ main.wt-atf-main{margin-top:10px}
       </div>
     </div>
   </section>
-  <main class="container wt-atf-main wt2-main">
-    <nav class="wt-breadcrumb wt2-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/countries">Countries</a> &rsaquo; <span aria-current="page">Bhakkar</span></nav>
+  <main class="container wt-atf-main wtcp-main">
+    <nav class="wt-breadcrumb wtcp-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/countries">Countries</a> &rsaquo; <span aria-current="page">Bhakkar</span></nav>
     <section id="weatherCardContainer" aria-busy="true" role="status" aria-label="Bhakkar weather forecast">
       <article class="weather-hero-card">
         <div class="card-head">
@@ -289,14 +373,14 @@ main.wt-atf-main{margin-top:10px}
         </div>
       </article>
     </section>
-    <section id="forecastContainer" aria-busy="true" class="wt2-section-space" role="status" aria-label="Bhakkar forecast for the coming days">
+    <section id="forecastContainer" aria-busy="true" class="wtcp-section-space" role="status" aria-label="Bhakkar forecast for the coming days">
       <div class="forecast-strip-section">
         <div class="strip-header"><span class="strip-title">Coming Days Forecast</span></div>
         <div class="wt-skeleton-grid" style="margin-top:0"><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div><div class="wt-skeleton-card" aria-hidden="true"><span class="wt-skeleton wt-skeleton-line"></span><span class="wt-skeleton wt-skeleton-icon" style="margin:14px auto"></span><span class="wt-skeleton wt-skeleton-line"></span></div></div>
       </div>
     </section>
-    <section id="aqiContainer" aria-busy="true" class="wt2-section-space" role="status" aria-label="Bhakkar air quality"><div class="wt2-aqi-skeleton" style="background: var(--card-bg); border-radius: var(--card-radius); box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><div class="wt2-aqi-row"><span class="wt-skeleton wt-skeleton-gauge" aria-hidden="true"></span><span class="wt2-aqi-lines"><span class="wt-skeleton wt-skeleton-line" aria-hidden="true"></span><span class="wt-skeleton wt-skeleton-line" style="width:65%" aria-hidden="true"></span></span></div><div class="wt-skeleton-pills" aria-hidden="true"><span class="wt-skeleton wt-skeleton-pill"></span><span class="wt-skeleton wt-skeleton-pill"></span><span class="wt-skeleton wt-skeleton-pill"></span></div></div></section>
-    <article class="seo-section wt2-seo">
+    <section id="aqiContainer" aria-busy="true" class="wtcp-section-space" role="status" aria-label="Bhakkar air quality"><div class="wtcp-aqi-skeleton" style="background: var(--card-bg); border-radius: var(--card-radius); box-shadow: var(--shadow-sm); border: 1px solid var(--border-color);"><div class="wtcp-aqi-row"><span class="wt-skeleton wt-skeleton-gauge" aria-hidden="true"></span><span class="wtcp-aqi-lines"><span class="wt-skeleton wt-skeleton-line" aria-hidden="true"></span><span class="wt-skeleton wt-skeleton-line" style="width:65%" aria-hidden="true"></span></span></div><div class="wt-skeleton-pills" aria-hidden="true"><span class="wt-skeleton wt-skeleton-pill"></span><span class="wt-skeleton wt-skeleton-pill"></span><span class="wt-skeleton wt-skeleton-pill"></span></div></div></section>
+    <article class="seo-section wtcp-seo">
       <h2 class="seo-title">Desert Edge Heat and River-Side Fog</h2>
       <section class="seo-prose">
 <p>Checking Bhakkar weather tomorrow matters because the town sits where sandy Thal ground meets farmed land west of the Indus, south of <a href="/pakistan/mianwali">Mianwali</a>.</p>
@@ -304,30 +388,30 @@ main.wt-atf-main{margin-top:10px}
 <p>The forecast point used for the cards on this page is 31.6303° N, 71.0677° E. The <a href="https://www.pmd.gov.pk/Observatories/index.html" rel="noopener">Pakistan Meteorological Department station list</a> (checked 2 January 2027) gives its Bhakkar station elevation as 162 metres above sea level.</p>
 <p>Card figures come from <a href="https://www.met.no/" rel="noopener">MET Norway</a> model data, and official warnings should guide travel in dust, heat or fog.</p>
 <p>Near Darya Khan and Kalurkot, canal and Indus-side fields stay greener for longer. Towards Mankera, sandy rain-fed land dries faster after a shower. This east-west change is why one rain figure can mean different things for gram fields across the district.</p>
-<h3 class="wt2-seo-h3">Tomorrow's outlook in Bhakkar</h3>
+<h3 class="wtcp-seo-h3">Tomorrow's outlook in Bhakkar</h3>
 <p>For tomorrow, compare the afternoon high with the night low and the rain shown in millimetres. In hot months, start outdoor work early, carry drinking water and rest in shade at noon.</p>
 <p>A small rain figure may only damp the dust, so do not plan farm work as if the soil will be soaked.</p>
-<h3 class="wt2-seo-h3">Rain in Bhakkar</h3>
+<h3 class="wtcp-seo-h3">Rain in Bhakkar</h3>
 <p>Rain here is welcome but not regular, and dry spells can stretch for weeks. Winter rain helps wheat and gram when it falls gently, while a short heavy shower may run off hard, dry ground. Anyone heading toward <a href="/pakistan/layyah">Layyah</a> should still check dust and visibility before leaving.</p>
-<h3 class="wt2-seo-h3">Current conditions in Bhakkar</h3>
+<h3 class="wtcp-seo-h3">Current conditions in Bhakkar</h3>
 <p>Read today's card with the season in mind, not as one number alone. A mild winter afternoon can end in a cold desert night, and fog near the river side can slow an early journey. In May and June, sun and dust protection matter as much as the temperature itself.</p>
-<h3 class="wt2-seo-h3">Ten-day view for Bhakkar</h3>
+<h3 class="wtcp-seo-h3">Ten-day view for Bhakkar</h3>
 <p>The ten-day view helps you see whether dry heat will hold or a passing system may cool the nights. Trust the first days most and treat the far end as a hint only. Dust on hot wind can trouble roads even on days when no rain is shown at all.</p>
-<h3 class="wt2-seo-h3">Frequently Asked Questions About Bhakkar Weather</h3>
-<article class="wt2-faq-item">
-<h4 class="wt2-faq-q">Why do afternoons feel so fierce near the Thal edge?</h4>
+<h3 class="wtcp-seo-h3">Frequently Asked Questions About Bhakkar Weather</h3>
+<article class="wtcp-faq-item">
+<h4 class="wtcp-faq-q">Why do afternoons feel so fierce near the Thal edge?</h4>
 <p>Sandy ground heats very fast in summer, and hot wind can carry dust through town and across roads. Early morning is the safest time for outdoor work.</p>
 </article>
-<article class="wt2-faq-item">
-<h4 class="wt2-faq-q">Can families here count on regular rain?</h4>
+<article class="wtcp-faq-item">
+<h4 class="wtcp-faq-q">Can families here count on regular rain?</h4>
 <p>No. Rain is usually low and dry spells are long, so canals, tube wells and stored water carry farms and homes through many weeks.</p>
 </article>
-<article class="wt2-faq-item">
-<h4 class="wt2-faq-q">How cold can a winter night feel after a mild day?</h4>
+<article class="wtcp-faq-item">
+<h4 class="wtcp-faq-q">How cold can a winter night feel after a mild day?</h4>
 <p>Winter days can be mild, but nights turn cold and some mornings bring fog near the river side. Keep a warm layer ready for early travel.</p>
 </article>
-<article class="wt2-faq-item">
-<h4 class="wt2-faq-q">When is a summer drive least punishing?</h4>
+<article class="wtcp-faq-item">
+<h4 class="wtcp-faq-q">When is a summer drive least punishing?</h4>
 <p>Early morning, before heat and dust build up. Carry water, and check visibility if wind is lifting sand.</p>
 </article>
       </section>
@@ -340,7 +424,7 @@ main.wt-atf-main{margin-top:10px}
           <div class="footer-brand-title">Weather<span>Tomorrow</span></div>
           <p class="footer-desc">City weather forecasts and simple weather guides for listed places.</p>
           <div class="footer-attribution">Data from MET Norway (api.met.no, CC BY 4.0)</div>
-          <div class="wt2-search-note">Search data © OpenStreetMap contributors</div>
+          <div class="wtcp-search-note">Search data © OpenStreetMap contributors</div>
         </div>
         <div>
           <h4 class="footer-col-title">Navigation</h4>
@@ -363,7 +447,7 @@ main.wt-atf-main{margin-top:10px}
         </div>
         <div>
           <h4 class="footer-col-title">Worldwide Coverage</h4>
-          <div class="footer-desc wt2-footer-desc">Forecast pages for listed cities in Pakistan and other countries.</div>
+          <div class="footer-desc wtcp-footer-desc">Forecast pages for listed cities in Pakistan and other countries.</div>
         </div>
       </div>
       <div class="footer-bottom"><div>© 2026 Weather Tomorrow. All rights reserved.</div></div>
